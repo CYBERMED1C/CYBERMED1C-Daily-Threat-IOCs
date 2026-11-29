@@ -1,0 +1,1325 @@
+[
+  {
+    "ioc": "aldi.kindredmart.shop",
+    "ioc_type": "domain",
+    "original_ioc": "aldi.kindredmart.shop",
+    "hunt_ioc": "aldi.kindredmart.shop",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Rotating fake-shop storefronts",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "CloudSEK"
+    ],
+    "source_article": [
+      "Rotating Storefronts: Inside a Fake-Shop Network Gearing Up for Black Friday 2026"
+    ],
+    "source_url": [
+      "https://www.cloudsek.com/blog/black-friday-2026-fake-shopping-websites-scam-network"
+    ],
+    "article_published_date": [
+      "2026-11-23"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:14:45Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Publisher-assessed malicious storefront: Aldi lure, store 239704; loads an image from aldi[.]noblehart[.]shop. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Exact publisher-assessed fraudulent hostname only; shared hosting IPs and shared checkout-code hashes are excluded. The source describes historical November observations; present availability is unknown. Source cites a November 4 scan; no broader parent domain is included. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "CloudSEK",
+        "article_title": "Rotating Storefronts: Inside a Fake-Shop Network Gearing Up for Black Friday 2026",
+        "url": "https://www.cloudsek.com/blog/black-friday-2026-fake-shopping-websites-scam-network",
+        "published_at": "2026-11-23",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:14:44Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "The source explicitly assesses the eight appendix domains as malicious, while distinguishing shared infrastructure and code. Investigation includes October–November scans through November 22. A separate outlet network has no established technical link to the rotating store-builder network."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "aldi.noblehart.shop",
+    "ioc_type": "domain",
+    "original_ioc": "aldi.noblehart.shop",
+    "hunt_ioc": "aldi.noblehart.shop",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Rotating fake-shop storefronts",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "CloudSEK"
+    ],
+    "source_article": [
+      "Rotating Storefronts: Inside a Fake-Shop Network Gearing Up for Black Friday 2026"
+    ],
+    "source_url": [
+      "https://www.cloudsek.com/blog/black-friday-2026-fake-shopping-websites-scam-network"
+    ],
+    "article_published_date": [
+      "2026-11-23"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:14:45Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Publisher-assessed malicious storefront: Aldi lure on an unrelated domain's subdomain. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Exact publisher-assessed fraudulent hostname only; shared hosting IPs and shared checkout-code hashes are excluded. The source describes historical November observations; present availability is unknown. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "CloudSEK",
+        "article_title": "Rotating Storefronts: Inside a Fake-Shop Network Gearing Up for Black Friday 2026",
+        "url": "https://www.cloudsek.com/blog/black-friday-2026-fake-shopping-websites-scam-network",
+        "published_at": "2026-11-23",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:14:44Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "The source explicitly assesses the eight appendix domains as malicious, while distinguishing shared infrastructure and code. Investigation includes October–November scans through November 22. A separate outlet network has no established technical link to the rotating store-builder network."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "beta666888.cc",
+    "ioc_type": "domain",
+    "original_ioc": "beta666888.cc",
+    "hunt_ioc": "beta666888.cc",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Godfather Tech Android fraud toolkit",
+    "malware_family": "Flying Eagle-derived Android RAT",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "CloudSEK"
+    ],
+    "source_article": [
+      "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal"
+    ],
+    "source_url": [
+      "https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:14:09Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Configured C2 hostname in malicious Android loader builds. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. This is not the separately named Godfather banking malware. The source documents malicious Android capabilities and configuration; it does not establish a fresh infection on the collection date. Exact configured C2 hostname only; no parent-domain or subdomain expansion. Current activity and ownership were not probed. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "CloudSEK",
+        "article_title": "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+        "url": "https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:14:08Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "The source examines an Android fraud toolkit through static analysis and isolated sandbox behavior. Material spans older development and sales activity; individual hash and hostname observation dates are unknown. This is distinct from the malware family usually named Godfather."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "coacsaleuk.com",
+    "ioc_type": "domain",
+    "original_ioc": "coacsaleuk.com",
+    "hunt_ioc": "coacsaleuk.com",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Independent premium-brand outlet impersonation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "CloudSEK"
+    ],
+    "source_article": [
+      "Rotating Storefronts: Inside a Fake-Shop Network Gearing Up for Black Friday 2026"
+    ],
+    "source_url": [
+      "https://www.cloudsek.com/blog/black-friday-2026-fake-shopping-websites-scam-network"
+    ],
+    "article_published_date": [
+      "2026-11-23"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:14:45Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Publisher-assessed malicious storefront: Outlet network; Coach \"Black Friday Sale\" lure. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Exact publisher-assessed fraudulent hostname only; shared hosting IPs and shared checkout-code hashes are excluded. The source describes historical November observations; present availability is unknown. The source treats this as a separate outlet network, without a technical link to the rotating store-builder network. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "CloudSEK",
+        "article_title": "Rotating Storefronts: Inside a Fake-Shop Network Gearing Up for Black Friday 2026",
+        "url": "https://www.cloudsek.com/blog/black-friday-2026-fake-shopping-websites-scam-network",
+        "published_at": "2026-11-23",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:14:44Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "The source explicitly assesses the eight appendix domains as malicious, while distinguishing shared infrastructure and code. Investigation includes October–November scans through November 22. A separate outlet network has no established technical link to the rotating store-builder network."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "pitbulldiscount.shop",
+    "ioc_type": "domain",
+    "original_ioc": "pitbulldiscount.shop",
+    "hunt_ioc": "pitbulldiscount.shop",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Rotating fake-shop storefronts",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "CloudSEK"
+    ],
+    "source_article": [
+      "Rotating Storefronts: Inside a Fake-Shop Network Gearing Up for Black Friday 2026"
+    ],
+    "source_url": [
+      "https://www.cloudsek.com/blog/black-friday-2026-fake-shopping-websites-scam-network"
+    ],
+    "article_published_date": [
+      "2026-11-23"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:14:45Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Publisher-assessed malicious storefront: Store 183272; \"Log In - Shoes-7\" page. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Exact publisher-assessed fraudulent hostname only; shared hosting IPs and shared checkout-code hashes are excluded. The source describes historical November observations; present availability is unknown. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "CloudSEK",
+        "article_title": "Rotating Storefronts: Inside a Fake-Shop Network Gearing Up for Black Friday 2026",
+        "url": "https://www.cloudsek.com/blog/black-friday-2026-fake-shopping-websites-scam-network",
+        "published_at": "2026-11-23",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:14:44Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "The source explicitly assesses the eight appendix domains as malicious, while distinguishing shared infrastructure and code. Investigation includes October–November scans through November 22. A separate outlet network has no established technical link to the rotating store-builder network."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "pitbullstreet.shop",
+    "ioc_type": "domain",
+    "original_ioc": "pitbullstreet.shop",
+    "hunt_ioc": "pitbullstreet.shop",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Rotating fake-shop storefronts",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "CloudSEK"
+    ],
+    "source_article": [
+      "Rotating Storefronts: Inside a Fake-Shop Network Gearing Up for Black Friday 2026"
+    ],
+    "source_url": [
+      "https://www.cloudsek.com/blog/black-friday-2026-fake-shopping-websites-scam-network"
+    ],
+    "article_published_date": [
+      "2026-11-23"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:14:45Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Publisher-assessed malicious storefront: Store 183272; certificate issued 13 Nov 2026. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Exact publisher-assessed fraudulent hostname only; shared hosting IPs and shared checkout-code hashes are excluded. The source describes historical November observations; present availability is unknown. Publisher inspected the checkout with dummy details on November 13; a payment endpoint was not observed. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "CloudSEK",
+        "article_title": "Rotating Storefronts: Inside a Fake-Shop Network Gearing Up for Black Friday 2026",
+        "url": "https://www.cloudsek.com/blog/black-friday-2026-fake-shopping-websites-scam-network",
+        "published_at": "2026-11-23",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:14:44Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "The source explicitly assesses the eight appendix domains as malicious, while distinguishing shared infrastructure and code. Investigation includes October–November scans through November 22. A separate outlet network has no established technical link to the rotating store-builder network."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "pitbullstyle.shop",
+    "ioc_type": "domain",
+    "original_ioc": "pitbullstyle.shop",
+    "hunt_ioc": "pitbullstyle.shop",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Rotating fake-shop storefronts",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "CloudSEK"
+    ],
+    "source_article": [
+      "Rotating Storefronts: Inside a Fake-Shop Network Gearing Up for Black Friday 2026"
+    ],
+    "source_url": [
+      "https://www.cloudsek.com/blog/black-friday-2026-fake-shopping-websites-scam-network"
+    ],
+    "article_published_date": [
+      "2026-11-23"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:14:45Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Publisher-assessed malicious storefront: Store 183272; stopped responding on 13 Nov 2026. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Exact publisher-assessed fraudulent hostname only; shared hosting IPs and shared checkout-code hashes are excluded. The source describes historical November observations; present availability is unknown. Publisher observed the store November 12–13 and reports it stopped responding on November 13. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "CloudSEK",
+        "article_title": "Rotating Storefronts: Inside a Fake-Shop Network Gearing Up for Black Friday 2026",
+        "url": "https://www.cloudsek.com/blog/black-friday-2026-fake-shopping-websites-scam-network",
+        "published_at": "2026-11-23",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:14:44Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "The source explicitly assesses the eight appendix domains as malicious, while distinguishing shared infrastructure and code. Investigation includes October–November scans through November 22. A separate outlet network has no established technical link to the rotating store-builder network."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "toppersaleclub.shop",
+    "ioc_type": "domain",
+    "original_ioc": "toppersaleclub.shop",
+    "hunt_ioc": "toppersaleclub.shop",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Rotating fake-shop storefronts",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "CloudSEK"
+    ],
+    "source_article": [
+      "Rotating Storefronts: Inside a Fake-Shop Network Gearing Up for Black Friday 2026"
+    ],
+    "source_url": [
+      "https://www.cloudsek.com/blog/black-friday-2026-fake-shopping-websites-scam-network"
+    ],
+    "article_published_date": [
+      "2026-11-23"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:14:45Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Publisher-assessed malicious storefront: Store 183272; initial discovery. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Exact publisher-assessed fraudulent hostname only; shared hosting IPs and shared checkout-code hashes are excluded. The source describes historical November observations; present availability is unknown. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "CloudSEK",
+        "article_title": "Rotating Storefronts: Inside a Fake-Shop Network Gearing Up for Black Friday 2026",
+        "url": "https://www.cloudsek.com/blog/black-friday-2026-fake-shopping-websites-scam-network",
+        "published_at": "2026-11-23",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:14:44Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "The source explicitly assesses the eight appendix domains as malicious, while distinguishing shared infrastructure and code. Investigation includes October–November scans through November 22. A separate outlet network has no established technical link to the rotating store-builder network."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "ts5025.cc",
+    "ioc_type": "domain",
+    "original_ioc": "ts5025.cc",
+    "hunt_ioc": "ts5025.cc",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Godfather Tech Android fraud toolkit",
+    "malware_family": "Flying Eagle-derived Android RAT",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "CloudSEK"
+    ],
+    "source_article": [
+      "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal"
+    ],
+    "source_url": [
+      "https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:14:09Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Configured Flying Eagle-family C2 and panel hostname. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. This is not the separately named Godfather banking malware. The source documents malicious Android capabilities and configuration; it does not establish a fresh infection on the collection date. Exact configured C2 hostname only; no parent-domain or subdomain expansion. Current activity and ownership were not probed. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "CloudSEK",
+        "article_title": "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+        "url": "https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:14:08Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "The source examines an Android fraud toolkit through static analysis and isolated sandbox behavior. Material spans older development and sales activity; individual hash and hostname observation dates are unknown. This is distinct from the malware family usually named Godfather."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "zhqparlids.shop",
+    "ioc_type": "domain",
+    "original_ioc": "zhqparlids.shop",
+    "hunt_ioc": "zhqparlids.shop",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Rotating fake-shop storefronts",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "CloudSEK"
+    ],
+    "source_article": [
+      "Rotating Storefronts: Inside a Fake-Shop Network Gearing Up for Black Friday 2026"
+    ],
+    "source_url": [
+      "https://www.cloudsek.com/blog/black-friday-2026-fake-shopping-websites-scam-network"
+    ],
+    "article_published_date": [
+      "2026-11-23"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:14:45Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Publisher-assessed malicious storefront: Lidl lure, store 223748; masked \"Warning - L***L\" page on 14 Nov 2026. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Exact publisher-assessed fraudulent hostname only; shared hosting IPs and shared checkout-code hashes are excluded. The source describes historical November observations; present availability is unknown. The November 14 captured page stated the store was unavailable; an active credential or card collection session is not established. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "CloudSEK",
+        "article_title": "Rotating Storefronts: Inside a Fake-Shop Network Gearing Up for Black Friday 2026",
+        "url": "https://www.cloudsek.com/blog/black-friday-2026-fake-shopping-websites-scam-network",
+        "published_at": "2026-11-23",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:14:44Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "The source explicitly assesses the eight appendix domains as malicious, while distinguishing shared infrastructure and code. Investigation includes October–November scans through November 22. A separate outlet network has no established technical link to the rotating store-builder network."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "172.235.245.49",
+    "ioc_type": "ip",
+    "original_ioc": "172.235.245.49",
+    "hunt_ioc": "172.235.245.49",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "RedOps / WeaveLotus",
+    "malware_family": "unknown",
+    "threat_actor": "WeaveLotus (SOCRadar assessment)",
+    "source_organization": [
+      "SOCRadar Threat Research Unit"
+    ],
+    "source_article": [
+      "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence"
+    ],
+    "source_url": [
+      "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": "2026-09-20",
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:09:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "C2, staging and reverse-tunnel destination from September 20. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Documented campaign period is August–September 2026, outside the default 30-day hunt. Exact artifact observation dates are unknown. Hunt covers documented destination ports 80, 443, 4444 and 7779. The first VPS also originated exploit traffic; this query does not cover that separate inbound role. Historical VPS use does not establish current malicious ownership; investigate a match before taking action. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "SOCRadar Threat Research Unit",
+        "article_title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
+        "url": "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:08:58Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "Campaign observations are August–September 2026. The later report and record submission do not establish November activity or present ownership of VPS addresses."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "172.235.255.195",
+    "ioc_type": "ip",
+    "original_ioc": "172.235.255.195",
+    "hunt_ioc": "172.235.255.195",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "RedOps / WeaveLotus",
+    "malware_family": "unknown",
+    "threat_actor": "WeaveLotus (SOCRadar assessment)",
+    "source_organization": [
+      "SOCRadar Threat Research Unit"
+    ],
+    "source_article": [
+      "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence"
+    ],
+    "source_url": [
+      "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:09:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Campaign C2, staging and reverse-tunnel destination; also reported as initial exploit source. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Documented campaign period is August–September 2026, outside the default 30-day hunt. Exact artifact observation dates are unknown. Hunt covers documented destination ports 80, 443, 4444 and 7779. The first VPS also originated exploit traffic; this query does not cover that separate inbound role. Historical VPS use does not establish current malicious ownership; investigate a match before taking action. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "SOCRadar Threat Research Unit",
+        "article_title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
+        "url": "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:08:58Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "Campaign observations are August–September 2026. The later report and record submission do not establish November activity or present ownership of VPS addresses."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "45.61.144.206",
+    "ioc_type": "ip",
+    "original_ioc": "45.61.144.206",
+    "hunt_ioc": "45.61.144.206",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "RedOps / WeaveLotus",
+    "malware_family": "unknown",
+    "threat_actor": "WeaveLotus (SOCRadar assessment)",
+    "source_organization": [
+      "SOCRadar Threat Research Unit",
+      "SOCRadar Threat Research Unit"
+    ],
+    "source_article": [
+      "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
+      "ThreatFox contextual record 2053962"
+    ],
+    "source_url": [
+      "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/",
+      "https://threatfox.abuse.ch/ioc/2053962/"
+    ],
+    "article_published_date": [
+      "2026-11-26",
+      "2026-11-26T15:08:20Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:09:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "MinIO exfiltration destination. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Documented campaign period is August–September 2026, outside the default 30-day hunt. Exact artifact observation dates are unknown. Primary evidence confirms an exfiltration destination, without an exact transfer port. The hunt does not infer a MinIO port. Historical VPS use does not establish current malicious ownership; investigate a match before taking action. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "SOCRadar Threat Research Unit",
+        "article_title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
+        "url": "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:08:58Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "Campaign observations are August–September 2026. The later report and record submission do not establish November activity or present ownership of VPS addresses."
+        ]
+      },
+      {
+        "organization": "SOCRadar Threat Research Unit",
+        "article_title": "ThreatFox contextual record 2053962",
+        "url": "https://threatfox.abuse.ch/ioc/2053962/",
+        "published_at": "2026-11-26T15:08:20Z",
+        "updated_at": null,
+        "source_role": "contextual republication; same SOCRadar investigation",
+        "retrieval_method": "Public ThreatFox record text; no infrastructure or sample access",
+        "collection_start": "2026-11-29T14:02:22Z",
+        "discovery_context": [
+          "Record submission timestamp is not an observed attack timestamp",
+          "Same SOCRadar reporter and primary report; generic botnet label does not replace the primary exfiltration role. Port 80 is record metadata, not a confirmed MinIO transfer port."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "010d16abdf45a544ae192a4eae1c5d11cfa690a827d7e6ba39e457cc774ee26d",
+    "ioc_type": "sha256",
+    "original_ioc": "010d16abdf45a544ae192a4eae1c5d11cfa690a827d7e6ba39e457cc774ee26d",
+    "hunt_ioc": "010d16abdf45a544ae192a4eae1c5d11cfa690a827d7e6ba39e457cc774ee26d",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "RedOps / WeaveLotus",
+    "malware_family": "RedOps operator tooling",
+    "threat_actor": "WeaveLotus (SOCRadar assessment)",
+    "source_organization": [
+      "SOCRadar Threat Research Unit"
+    ],
+    "source_article": [
+      "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence"
+    ],
+    "source_url": [
+      "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:09:05Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "RedOps operator artifact socks.py. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Documented campaign period is August–September 2026, outside the default 30-day hunt. Exact artifact observation dates are unknown. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "SOCRadar Threat Research Unit",
+        "article_title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
+        "url": "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:09:04Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "Campaign observations are August–September 2026. The later report and record submission do not establish November activity or present ownership of VPS addresses."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "67bf04460b177873bf52a5548df9c258f973ae9e41ab25a6fed26ae9b3790cd1",
+    "ioc_type": "sha256",
+    "original_ioc": "67bf04460b177873bf52a5548df9c258f973ae9e41ab25a6fed26ae9b3790cd1",
+    "hunt_ioc": "67bf04460b177873bf52a5548df9c258f973ae9e41ab25a6fed26ae9b3790cd1",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "RedOps / WeaveLotus",
+    "malware_family": "RedOps operator tooling",
+    "threat_actor": "WeaveLotus (SOCRadar assessment)",
+    "source_organization": [
+      "SOCRadar Threat Research Unit"
+    ],
+    "source_article": [
+      "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence"
+    ],
+    "source_url": [
+      "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:09:05Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "RedOps operator artifact r95final.sh. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Documented campaign period is August–September 2026, outside the default 30-day hunt. Exact artifact observation dates are unknown. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "SOCRadar Threat Research Unit",
+        "article_title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
+        "url": "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:09:04Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "Campaign observations are August–September 2026. The later report and record submission do not establish November activity or present ownership of VPS addresses."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "749a7ad0e6135b08ec594a1b909563e850b443bf6a20c3f890b6296bbb77b7ca",
+    "ioc_type": "sha256",
+    "original_ioc": "749a7ad0e6135b08ec594a1b909563e850b443bf6a20c3f890b6296bbb77b7ca",
+    "hunt_ioc": "749a7ad0e6135b08ec594a1b909563e850b443bf6a20c3f890b6296bbb77b7ca",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Godfather Tech Android fraud toolkit",
+    "malware_family": "Flying Eagle-derived Android RAT",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "CloudSEK"
+    ],
+    "source_article": [
+      "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal"
+    ],
+    "source_url": [
+      "https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:14:09Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Light Android RAT template kiss_template.apk. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. This is not the separately named Godfather banking malware. The source documents malicious Android capabilities and configuration; it does not establish a fresh infection on the collection date. Exact APK digest; mobile runtime detection requires appropriate Android telemetry. Generic desktop hunts may only find staged or downloaded APK files. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "CloudSEK",
+        "article_title": "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+        "url": "https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:14:08Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "The source examines an Android fraud toolkit through static analysis and isolated sandbox behavior. Material spans older development and sales activity; individual hash and hostname observation dates are unknown. This is distinct from the malware family usually named Godfather."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "835e644ea7034a7e45db2d8089363b582e49eb99707776e5fc1a920f049b30e2",
+    "ioc_type": "sha256",
+    "original_ioc": "835e644ea7034a7e45db2d8089363b582e49eb99707776e5fc1a920f049b30e2",
+    "hunt_ioc": "835e644ea7034a7e45db2d8089363b582e49eb99707776e5fc1a920f049b30e2",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "RedOps / WeaveLotus",
+    "malware_family": "RedOps operator tooling",
+    "threat_actor": "WeaveLotus (SOCRadar assessment)",
+    "source_organization": [
+      "SOCRadar Threat Research Unit"
+    ],
+    "source_article": [
+      "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence"
+    ],
+    "source_url": [
+      "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:09:05Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "RedOps operator artifact watch.sh. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Documented campaign period is August–September 2026, outside the default 30-day hunt. Exact artifact observation dates are unknown. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "SOCRadar Threat Research Unit",
+        "article_title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
+        "url": "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:09:04Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "Campaign observations are August–September 2026. The later report and record submission do not establish November activity or present ownership of VPS addresses."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "92686BAC718B5853BC26ABEAFE3BD0D5A542060C94A8715E76DC1A62834F6691",
+    "ioc_type": "sha256",
+    "original_ioc": "92686BAC718B5853BC26ABEAFE3BD0D5A542060C94A8715E76DC1A62834F6691",
+    "hunt_ioc": "92686bac718b5853bc26abeafe3bd0d5a542060c94a8715e76dc1a62834f6691",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "SYS010 browser extension compromise",
+    "malware_family": "SYS010",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Bitdefender Labs"
+    ],
+    "source_article": [
+      "SYS010 Reloaded: The new malvertising campaign targeting Meta Business Accounts"
+    ],
+    "source_url": [
+      "https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:02:42Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Malicious Docs Helper Chrome extension package. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Exact package: docs-helper-1.0.25.crx, the Chrome extension in the campaign. The publication is November 26; per-file observation dates are unknown. Different components and archive builds are not separate new threats. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "Bitdefender Labs",
+        "article_title": "SYS010 Reloaded: The new malvertising campaign targeting Meta Business Accounts",
+        "url": "https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:02:41Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "The first campaign advertisement was identified October 16. Exact first/last observations for this extension package and when its hash was added are unspecified."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "97630da7a0d17e94ab5db44c1fe6ddd52ac975d8df0d160bfca6102bdb4be265",
+    "ioc_type": "sha256",
+    "original_ioc": "97630da7a0d17e94ab5db44c1fe6ddd52ac975d8df0d160bfca6102bdb4be265",
+    "hunt_ioc": "97630da7a0d17e94ab5db44c1fe6ddd52ac975d8df0d160bfca6102bdb4be265",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "RedOps / WeaveLotus",
+    "malware_family": "RedOps operator tooling",
+    "threat_actor": "WeaveLotus (SOCRadar assessment)",
+    "source_organization": [
+      "SOCRadar Threat Research Unit"
+    ],
+    "source_article": [
+      "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence"
+    ],
+    "source_url": [
+      "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:09:05Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "RedOps operator artifact r93final.sh. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Documented campaign period is August–September 2026, outside the default 30-day hunt. Exact artifact observation dates are unknown. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "SOCRadar Threat Research Unit",
+        "article_title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
+        "url": "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:09:04Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "Campaign observations are August–September 2026. The later report and record submission do not establish November activity or present ownership of VPS addresses."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "9ea20d46bb9939382c6c63548890239d0285b0c60b2f63f59f9a667373d5aef9",
+    "ioc_type": "sha256",
+    "original_ioc": "9ea20d46bb9939382c6c63548890239d0285b0c60b2f63f59f9a667373d5aef9",
+    "hunt_ioc": "9ea20d46bb9939382c6c63548890239d0285b0c60b2f63f59f9a667373d5aef9",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "RedOps / WeaveLotus",
+    "malware_family": "RedOps operator tooling",
+    "threat_actor": "WeaveLotus (SOCRadar assessment)",
+    "source_organization": [
+      "SOCRadar Threat Research Unit"
+    ],
+    "source_article": [
+      "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence"
+    ],
+    "source_url": [
+      "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:09:05Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "RedOps operator artifact rp3.sh. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Documented campaign period is August–September 2026, outside the default 30-day hunt. Exact artifact observation dates are unknown. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "SOCRadar Threat Research Unit",
+        "article_title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
+        "url": "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:09:04Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "Campaign observations are August–September 2026. The later report and record submission do not establish November activity or present ownership of VPS addresses."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "b0396c1e8a88004c678b603a92d4bf85d44c04a2f7d381f14fedcd2f5ce428f0",
+    "ioc_type": "sha256",
+    "original_ioc": "b0396c1e8a88004c678b603a92d4bf85d44c04a2f7d381f14fedcd2f5ce428f0",
+    "hunt_ioc": "b0396c1e8a88004c678b603a92d4bf85d44c04a2f7d381f14fedcd2f5ce428f0",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "RedOps / WeaveLotus",
+    "malware_family": "RedOps operator tooling",
+    "threat_actor": "WeaveLotus (SOCRadar assessment)",
+    "source_organization": [
+      "SOCRadar Threat Research Unit"
+    ],
+    "source_article": [
+      "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence"
+    ],
+    "source_url": [
+      "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:09:05Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "RedOps operator artifact jrs_c2v3.py. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Documented campaign period is August–September 2026, outside the default 30-day hunt. Exact artifact observation dates are unknown. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "SOCRadar Threat Research Unit",
+        "article_title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
+        "url": "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:09:04Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "Campaign observations are August–September 2026. The later report and record submission do not establish November activity or present ownership of VPS addresses."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "b5c1612bb553597105ad39c2bdb8f29daf94563c54889731cd0b6ee2aff05a13",
+    "ioc_type": "sha256",
+    "original_ioc": "b5c1612bb553597105ad39c2bdb8f29daf94563c54889731cd0b6ee2aff05a13",
+    "hunt_ioc": "b5c1612bb553597105ad39c2bdb8f29daf94563c54889731cd0b6ee2aff05a13",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Godfather Tech Android fraud toolkit",
+    "malware_family": "Flying Eagle-derived Android RAT",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "CloudSEK"
+    ],
+    "source_article": [
+      "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal"
+    ],
+    "source_url": [
+      "https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:14:09Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Android dropper shell ghost_template.apk. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. This is not the separately named Godfather banking malware. The source documents malicious Android capabilities and configuration; it does not establish a fresh infection on the collection date. Exact APK digest; mobile runtime detection requires appropriate Android telemetry. Generic desktop hunts may only find staged or downloaded APK files. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "CloudSEK",
+        "article_title": "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+        "url": "https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:14:08Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "The source examines an Android fraud toolkit through static analysis and isolated sandbox behavior. Material spans older development and sales activity; individual hash and hostname observation dates are unknown. This is distinct from the malware family usually named Godfather."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "c4d6866c4003b92d4f996178198726ca9e702ecbd2c6ce66ee4ea311ffe336be",
+    "ioc_type": "sha256",
+    "original_ioc": "c4d6866c4003b92d4f996178198726ca9e702ecbd2c6ce66ee4ea311ffe336be",
+    "hunt_ioc": "c4d6866c4003b92d4f996178198726ca9e702ecbd2c6ce66ee4ea311ffe336be",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "RedOps / WeaveLotus",
+    "malware_family": "RedOps operator tooling",
+    "threat_actor": "WeaveLotus (SOCRadar assessment)",
+    "source_organization": [
+      "SOCRadar Threat Research Unit"
+    ],
+    "source_article": [
+      "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence"
+    ],
+    "source_url": [
+      "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:09:05Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "RedOps operator artifact r94final.sh. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Documented campaign period is August–September 2026, outside the default 30-day hunt. Exact artifact observation dates are unknown. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "SOCRadar Threat Research Unit",
+        "article_title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
+        "url": "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:09:04Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "Campaign observations are August–September 2026. The later report and record submission do not establish November activity or present ownership of VPS addresses."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "cf0bc5f91eb9013123669826e212b9ba2a6c0123bbd3942237a3d1cb7b4cdd93",
+    "ioc_type": "sha256",
+    "original_ioc": "cf0bc5f91eb9013123669826e212b9ba2a6c0123bbd3942237a3d1cb7b4cdd93",
+    "hunt_ioc": "cf0bc5f91eb9013123669826e212b9ba2a6c0123bbd3942237a3d1cb7b4cdd93",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "RedOps / WeaveLotus",
+    "malware_family": "RedOps operator tooling",
+    "threat_actor": "WeaveLotus (SOCRadar assessment)",
+    "source_organization": [
+      "SOCRadar Threat Research Unit"
+    ],
+    "source_article": [
+      "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence"
+    ],
+    "source_url": [
+      "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:09:05Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "RedOps operator artifact repoint5_sys.sql. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Documented campaign period is August–September 2026, outside the default 30-day hunt. Exact artifact observation dates are unknown. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "SOCRadar Threat Research Unit",
+        "article_title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
+        "url": "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:09:04Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "Campaign observations are August–September 2026. The later report and record submission do not establish November activity or present ownership of VPS addresses."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "d0ecc8020e9c7e56270ff4c926b926e0a045ebe5bac7007dbff04b1ec9fd5800",
+    "ioc_type": "sha256",
+    "original_ioc": "d0ecc8020e9c7e56270ff4c926b926e0a045ebe5bac7007dbff04b1ec9fd5800",
+    "hunt_ioc": "d0ecc8020e9c7e56270ff4c926b926e0a045ebe5bac7007dbff04b1ec9fd5800",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "RedOps / WeaveLotus",
+    "malware_family": "RedOps operator tooling",
+    "threat_actor": "WeaveLotus (SOCRadar assessment)",
+    "source_organization": [
+      "SOCRadar Threat Research Unit"
+    ],
+    "source_article": [
+      "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence"
+    ],
+    "source_url": [
+      "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:09:05Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "RedOps operator artifact ldapcap.py. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Documented campaign period is August–September 2026, outside the default 30-day hunt. Exact artifact observation dates are unknown. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "SOCRadar Threat Research Unit",
+        "article_title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
+        "url": "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:09:04Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "Campaign observations are August–September 2026. The later report and record submission do not establish November activity or present ownership of VPS addresses."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "d8a7dd1961d47068f87ef9c7d5021aec4febce1408bdf83023e5b47efece9ad6",
+    "ioc_type": "sha256",
+    "original_ioc": "d8a7dd1961d47068f87ef9c7d5021aec4febce1408bdf83023e5b47efece9ad6",
+    "hunt_ioc": "d8a7dd1961d47068f87ef9c7d5021aec4febce1408bdf83023e5b47efece9ad6",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "RedOps / WeaveLotus",
+    "malware_family": "RedOps operator tooling",
+    "threat_actor": "WeaveLotus (SOCRadar assessment)",
+    "source_organization": [
+      "SOCRadar Threat Research Unit"
+    ],
+    "source_article": [
+      "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence"
+    ],
+    "source_url": [
+      "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:09:05Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "RedOps operator artifact evil_vps3.xml. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Documented campaign period is August–September 2026, outside the default 30-day hunt. Exact artifact observation dates are unknown. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "SOCRadar Threat Research Unit",
+        "article_title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
+        "url": "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:09:04Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "Campaign observations are August–September 2026. The later report and record submission do not establish November activity or present ownership of VPS addresses."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "e7d5e0232799ccbd59890c05d1e2fe0a09308990fbc58380cc1efd87ad611493",
+    "ioc_type": "sha256",
+    "original_ioc": "e7d5e0232799ccbd59890c05d1e2fe0a09308990fbc58380cc1efd87ad611493",
+    "hunt_ioc": "e7d5e0232799ccbd59890c05d1e2fe0a09308990fbc58380cc1efd87ad611493",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "RedOps / WeaveLotus",
+    "malware_family": "RedOps operator tooling",
+    "threat_actor": "WeaveLotus (SOCRadar assessment)",
+    "source_organization": [
+      "SOCRadar Threat Research Unit"
+    ],
+    "source_article": [
+      "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence"
+    ],
+    "source_url": [
+      "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:09:05Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "RedOps operator artifact dl-zips.py. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. Documented campaign period is August–September 2026, outside the default 30-day hunt. Exact artifact observation dates are unknown. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "SOCRadar Threat Research Unit",
+        "article_title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence",
+        "url": "https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:09:04Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "Campaign observations are August–September 2026. The later report and record submission do not establish November activity or present ownership of VPS addresses."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "f55c4621bf09b497b71beb55da8fa16ed1a7c8b5f60b2274f9289f4de4166ffe",
+    "ioc_type": "sha256",
+    "original_ioc": "f55c4621bf09b497b71beb55da8fa16ed1a7c8b5f60b2274f9289f4de4166ffe",
+    "hunt_ioc": "f55c4621bf09b497b71beb55da8fa16ed1a7c8b5f60b2274f9289f4de4166ffe",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Godfather Tech Android fraud toolkit",
+    "malware_family": "Flying Eagle-derived Android RAT",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "CloudSEK"
+    ],
+    "source_article": [
+      "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal"
+    ],
+    "source_url": [
+      "https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:14:09Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Full Flying Eagle-derived Android RAT template source.apk. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. This is not the separately named Godfather banking malware. The source documents malicious Android capabilities and configuration; it does not establish a fresh infection on the collection date. Exact APK digest; mobile runtime detection requires appropriate Android telemetry. Generic desktop hunts may only find staged or downloaded APK files. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "CloudSEK",
+        "article_title": "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+        "url": "https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:14:08Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "The source examines an Android fraud toolkit through static analysis and isolated sandbox behavior. Material spans older development and sales activity; individual hash and hostname observation dates are unknown. This is distinct from the malware family usually named Godfather."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "fd813ab6570c596784b460e8d4006041b0480df29aef6b331c75d47f73d6b4d2",
+    "ioc_type": "sha256",
+    "original_ioc": "fd813ab6570c596784b460e8d4006041b0480df29aef6b331c75d47f73d6b4d2",
+    "hunt_ioc": "fd813ab6570c596784b460e8d4006041b0480df29aef6b331c75d47f73d6b4d2",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Godfather Tech Android fraud toolkit",
+    "malware_family": "Flying Eagle-derived Android RAT",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "CloudSEK"
+    ],
+    "source_article": [
+      "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal"
+    ],
+    "source_url": [
+      "https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal"
+    ],
+    "article_published_date": [
+      "2026-11-26"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-11-29T14:14:09Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Trojanized PicsArt Android RAT migrator_full.apk. Extended seven-day publication window. Single first-party investigation; no independent corroboration established. This is not the separately named Godfather banking malware. The source documents malicious Android capabilities and configuration; it does not establish a fresh infection on the collection date. Exact APK digest; mobile runtime detection requires appropriate Android telemetry. Generic desktop hunts may only find staged or downloaded APK files. NEW means newly collected to this repository after checking all 12 earlier structured daily sets, not newly active malware or worldwide novelty. A match alone does not confirm compromise.",
+    "sources": [
+      {
+        "organization": "CloudSEK",
+        "article_title": "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+        "url": "https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal",
+        "published_at": "2026-11-26",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original publisher report and exact IOC appendix; public text reviewed",
+        "collection_start": "2026-11-29T14:14:08Z",
+        "discovery_context": [
+          "Extended seven-day publication window",
+          "The source examines an Android fraud toolkit through static analysis and isolated sandbox behavior. Material spans older development and sales activity; individual hash and hostname observation dates are unknown. This is distinct from the malware family usually named Godfather."
+        ]
+      }
+    ]
+  }
+]
