@@ -5,7 +5,7 @@
 
 - **Publication health:** 🟢 Healthy — All five files were published and verified on GitHub.
 - **IOC validation health:** 🟢 Healthy — 29 validated IOCs passed source, format, duplicate and cross-file checks.
-- **Research collection health:** 🟠 Degraded
+- **Research collection health:** 🟡 Warning
 
 | Latest published files — November 29, 2026 | What to expect |
 |---|---|
@@ -16,6 +16,8 @@
 | [Elastic Security hunt — ES\|QL](2026/11/29/elastic-hunt.esql) | Searches across compatible ECS fields in `logs-*` |
 
 Hunting queries passed static checks. They weren’t executed on live platforms.
+
+The research status includes a follow-up review of the November 29 sources.
 
 **Last successful IOC publication:** November 29, 2026 UTC (November 29 Pacific report).
 
