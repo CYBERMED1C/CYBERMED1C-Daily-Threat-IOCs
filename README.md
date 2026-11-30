@@ -4,16 +4,16 @@
 **Latest published data:** November 30, 2026
 
 - **Publication health:** 🟢 Healthy — All five files were published and verified on GitHub.
-- **IOC validation health:** 🟢 Healthy — 3 validated IOCs passed source, format, duplicate and cross-file checks.
-- **Research collection health:** 🟡 Warning
+- **IOC validation health:** 🟢 Healthy — 138 validated IOCs passed source, format, duplicate and cross-file checks.
+- **Research collection health:** 🟠 Degraded
 
 | Latest published files — November 30, 2026 | What to expect |
 |---|---|
 | [Daily intelligence report](2026/11/30/11-30-26-iocs.md) | Campaign context, defanged IOCs, evidence links and research limitations |
 | [IOC table — CSV](2026/11/30/11-30-26-iocs.csv) | Flattened records for spreadsheets and security tools |
 | [Structured records — JSON](2026/11/30/11-30-26-iocs.json) | Original values, hunt mappings, source evidence and collection metadata |
-| [Microsoft Defender XDR hunt — KQL](2026/11/30/mde-hunt.kql) | Exact full-URL search in endpoint network events |
-| [Elastic Security hunt — ES\|QL](2026/11/30/elastic-hunt.esql) | Exact full-URL search in compatible ECS logs |
+| [Microsoft Defender XDR hunt — KQL](2026/11/30/mde-hunt.kql) | Exact full URLs and inbound SSH peers in endpoint network events |
+| [Elastic Security hunt — ES\|QL](2026/11/30/elastic-hunt.esql) | Exact full URLs and source IPs on TCP/22 in compatible ECS logs |
 
 Hunting queries passed static checks. They weren’t executed on live platforms.
 
