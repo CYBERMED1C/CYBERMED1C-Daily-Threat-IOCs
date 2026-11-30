@@ -1,0 +1,12 @@
+// CYBERMEDIC Daily-Threat-IOCs — 2026-11-30
+// Requires a full URL in DeviceNetworkEvents.RemoteUrl.
+// Exact URL literals preserve path case. Statically reviewed, not executed on a live platform.
+let URLIOCs = dynamic(["https://ff.garena.skin/", "https://prime-factu-342.com/index.php", "https://siyahi.top/ghost/"]);
+union
+(
+DeviceNetworkEvents
+| where Timestamp >= ago(30d)
+| where RemoteUrl in (URLIOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Network", RemoteIP, RemoteUrl, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256, SHA1 = InitiatingProcessSHA1, MD5 = InitiatingProcessMD5
+)
+| top 500 by Timestamp desc

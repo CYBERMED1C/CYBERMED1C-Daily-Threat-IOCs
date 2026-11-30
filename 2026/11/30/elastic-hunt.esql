@@ -1,0 +1,9 @@
+// CYBERMEDIC Daily-Threat-IOCs — 2026-11-30
+// Requires url.full in compatible ECS-mapped logs-* indexes.
+// Exact URL literals preserve path case. Statically reviewed, not executed on a live platform.
+FROM logs-*
+| WHERE @timestamp >= NOW() - 30 DAYS
+| WHERE url.full IN ("https://ff.garena.skin/", "https://prime-factu-342.com/index.php", "https://siyahi.top/ghost/")
+| KEEP @timestamp, host.*, event.*, destination.*, dns.*, url.*, file.*, process.*
+| SORT @timestamp DESC
+| LIMIT 500
