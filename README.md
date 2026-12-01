@@ -2,6 +2,11 @@
 
 Public threat intelligence from **CYBERMEDIC** for defensive investigations.
 
+> [!IMPORTANT]
+> **TLP:CLEAR**
+>
+> Intelligence is drawn from publicly available sources. Use it for defensive investigation and assess every match in context.
+
 <!-- CYBERMEDIC-LIVE-STATUS:START -->
 ## Latest IOCs
 
@@ -14,6 +19,19 @@ Public threat intelligence from **CYBERMEDIC** for defensive investigations.
 - [Elastic Security hunt (ES|QL)](2026/11/30/elastic-hunt.esql)
 <!-- CYBERMEDIC-LIVE-STATUS:END -->
 
-[2026 archive](2026/README.md)
+## Overview
 
-**TLP:CLEAR** · Review the source evidence and query scope before acting on a match.
+Daily files are organized by Pacific report date.
+
+```text
+YYYY/MM/DD/
+├── MM-DD-YY-iocs.md
+├── MM-DD-YY-iocs.csv
+├── MM-DD-YY-iocs.json
+├── mde-hunt.kql
+└── elastic-hunt.esql
+```
+
+Read the report for source evidence and campaign context. Use CSV or JSON for imports, KQL for Microsoft Defender XDR, and ES|QL for Elastic Security.
+
+[2026 archive](2026/README.md)
