@@ -1,0 +1,1947 @@
+[
+  {
+    "ioc": "tefhvibe.com",
+    "ioc_type": "domain",
+    "original_ioc": "tefhvibe.com",
+    "hunt_ioc": "tefhvibe.com",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Fake game-cheat downloads",
+    "malware_family": "unassigned information stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "Game-cheat malware delivery investigation"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/"
+    ],
+    "article_published_date": [
+      "2026-12-01"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. JFrog observed this configured native-stealer routing destination in its November 30 registry lookup. Correlate a hostname hit with endpoint activity.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "Game-cheat malware delivery investigation",
+        "url": "https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/",
+        "published_at": "2026-12-01",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted public text",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Feeder lead from The Hacker News, followed to JFrog’s original research"
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30",
+          "window": "7d",
+          "detail": "The Where the payload communicates section shows this precise hostname as the recovered native stealer’s configured destination in a dated registry lookup."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "f6c97b1e2ed02578ca1066c8235ba4f991e645f89012406c639dbccc6582eec8",
+    "ioc_type": "sha256",
+    "original_ioc": "f6c97b1e2ed02578ca1066c8235ba4f991e645f89012406c639dbccc6582eec8",
+    "hunt_ioc": "f6c97b1e2ed02578ca1066c8235ba4f991e645f89012406c639dbccc6582eec8",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mozi distribution",
+    "malware_family": "Mozi",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Malware delivery record 4085330",
+      "Earlier malware delivery record 3908189"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4085330/",
+      "https://urlhaus.abuse.ch/url/3908189/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "URLhaus retrieved this exact ELF on December 1. The digest was circulating earlier. Match supported file telemetry.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Malware delivery record 4085330",
+        "url": "https://urlhaus.abuse.ch/url/4085330/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted public text",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "URLhaus public malware delivery index"
+        ],
+        "source_id": "4085330",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01",
+          "window": "48h",
+          "detail": "The December 1 Payload delivery row identifies the exact SHA-256 of the ELF retrieved from the malware URL.",
+          "timezone": "UTC"
+        }
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Earlier malware delivery record 3908189",
+        "url": "https://urlhaus.abuse.ch/url/3908189/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted public text",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Earlier delivery corroborates the exact digest and prior circulation."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "102.140.97.134",
+    "ioc_type": "ip",
+    "original_ioc": "102.140.97.134",
+    "hunt_ioc": "102.140.97.134",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH event report",
+      "DShield per-source port observations"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=102.140.97.134",
+      "https://isc.sans.edu/api/ipdetails/102.140.97.134?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in blocked SSH reports on December 1 and DShield TCP/22 observations on November 30. Hunt as an inbound TCP/22 peer.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH event report",
+        "url": "https://www.blocklist.de/en/view.html?ip=102.140.97.134",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted public text",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01",
+          "window": "48h",
+          "detail": "The dated table contains a blocked SSH event from the exact source address. Date is reported at calendar precision."
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observations",
+        "url": "https://isc.sans.edu/api/ipdetails/102.140.97.134?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted JSON",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "November 30 source-scoped TCP/22 event corroborates the service and peer role."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "104.129.54.73",
+    "ioc_type": "ip",
+    "original_ioc": "104.129.54.73",
+    "hunt_ioc": "104.129.54.73",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH event report",
+      "DShield per-source port observations"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=104.129.54.73",
+      "https://isc.sans.edu/api/ipdetails/104.129.54.73?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in blocked SSH reports on December 1 and DShield TCP/22 observations on November 30. Hunt as an inbound TCP/22 peer.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH event report",
+        "url": "https://www.blocklist.de/en/view.html?ip=104.129.54.73",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted public text",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01",
+          "window": "48h",
+          "detail": "The dated table contains a blocked SSH event from the exact source address. Date is reported at calendar precision."
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observations",
+        "url": "https://isc.sans.edu/api/ipdetails/104.129.54.73?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted JSON",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "November 30 source-scoped TCP/22 event corroborates the service and peer role."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "http://78.25.126.68:32799/i",
+    "ioc_type": "url",
+    "original_ioc": "http://78.25.126.68:32799/i",
+    "hunt_ioc": "http://78.25.126.68:32799/i",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Mozi distribution",
+    "malware_family": "Mozi",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Malware delivery record 4085330"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4085330/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "URLhaus recorded delivery of a Mozi-tagged ELF from the full URL on December 1. Match this scheme, port and path.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Malware delivery record 4085330",
+        "url": "https://urlhaus.abuse.ch/url/4085330/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted public text",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "URLhaus public malware delivery index"
+        ],
+        "source_id": "4085330",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01",
+          "window": "48h",
+          "detail": "URLhaus grouped the exact URL as malware delivery and its December 1 Payload delivery row shows the publisher retrieved a Mozi-tagged MIPS ELF there.",
+          "timezone": "UTC"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegro.0r92g-0392.beer",
+    "ioc_type": "url",
+    "original_ioc": "http://allegro.0r92g-0392.beer",
+    "hunt_ioc": "http://allegro.0r92g-0392.beer",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567025 verified 2026-11-30T03:51:47Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567025",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T03:51:47Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegro.93lk38rezerwacja.top/",
+    "ioc_type": "url",
+    "original_ioc": "http://allegro.93lk38rezerwacja.top/",
+    "hunt_ioc": "http://allegro.93lk38rezerwacja.top/",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567621 verified 2026-12-01T01:11:37Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567621",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01T01:11:37Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegro.dbbdbdd.sbs",
+    "ioc_type": "url",
+    "original_ioc": "http://allegro.dbbdbdd.sbs",
+    "hunt_ioc": "http://allegro.dbbdbdd.sbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567637 verified 2026-12-01T03:31:33Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567637",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01T03:31:33Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegro.irp3192-g40.help",
+    "ioc_type": "url",
+    "original_ioc": "http://allegro.irp3192-g40.help",
+    "hunt_ioc": "http://allegro.irp3192-g40.help",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9566956 verified 2026-11-29T19:31:34Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9566956",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-29T19:31:34Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegro.oferta-4902.sbs",
+    "ioc_type": "url",
+    "original_ioc": "http://allegro.oferta-4902.sbs",
+    "hunt_ioc": "http://allegro.oferta-4902.sbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567003 verified 2026-11-30T01:21:37Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567003",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T01:21:37Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegro.oplackoszyk.sbs",
+    "ioc_type": "url",
+    "original_ioc": "http://allegro.oplackoszyk.sbs",
+    "hunt_ioc": "http://allegro.oplackoszyk.sbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567534 verified 2026-11-30T20:02:08Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567534",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T20:02:08Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegro.smart-97482.cfd",
+    "ioc_type": "url",
+    "original_ioc": "http://allegro.smart-97482.cfd",
+    "hunt_ioc": "http://allegro.smart-97482.cfd",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567008 verified 2026-11-30T01:21:37Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567008",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T01:21:37Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegrolokalnie.93lk38rezerwacja.top",
+    "ioc_type": "url",
+    "original_ioc": "http://allegrolokalnie.93lk38rezerwacja.top",
+    "hunt_ioc": "http://allegrolokalnie.93lk38rezerwacja.top",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567626 verified 2026-12-01T01:41:31Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567626",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01T01:41:31Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegrolokalnie.dbbdbdd.sbs",
+    "ioc_type": "url",
+    "original_ioc": "http://allegrolokalnie.dbbdbdd.sbs",
+    "hunt_ioc": "http://allegrolokalnie.dbbdbdd.sbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567638 verified 2026-12-01T03:31:33Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567638",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01T03:31:33Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegrolokalnie.httls.sbs",
+    "ioc_type": "url",
+    "original_ioc": "http://allegrolokalnie.httls.sbs",
+    "hunt_ioc": "http://allegrolokalnie.httls.sbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567465 verified 2026-11-30T17:02:02Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567465",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T17:02:02Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegrolokalnie.oferta-4902.sbs",
+    "ioc_type": "url",
+    "original_ioc": "http://allegrolokalnie.oferta-4902.sbs",
+    "hunt_ioc": "http://allegrolokalnie.oferta-4902.sbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567010 verified 2026-11-30T01:41:48Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567010",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T01:41:48Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegrolokalnie.pl-oferta43534.sbs",
+    "ioc_type": "url",
+    "original_ioc": "http://allegrolokalnie.pl-oferta43534.sbs",
+    "hunt_ioc": "http://allegrolokalnie.pl-oferta43534.sbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9566978 verified 2026-11-29T22:41:36Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9566978",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-29T22:41:36Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegrolokalnie.postoffer.click",
+    "ioc_type": "url",
+    "original_ioc": "http://allegrolokalnie.postoffer.click",
+    "hunt_ioc": "http://allegrolokalnie.postoffer.click",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567568 verified 2026-11-30T21:31:52Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567568",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T21:31:52Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegrolokalnie.smart-97482.cfd",
+    "ioc_type": "url",
+    "original_ioc": "http://allegrolokalnie.smart-97482.cfd",
+    "hunt_ioc": "http://allegrolokalnie.smart-97482.cfd",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567007 verified 2026-11-30T01:21:37Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567007",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T01:21:37Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://maxis-es.one/max",
+    "ioc_type": "url",
+    "original_ioc": "http://maxis-es.one/max",
+    "hunt_ioc": "http://maxis-es.one/max",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567721 verified 2026-12-01T08:51:43Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567721",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01T08:51:43Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://maxis-yes.one/max",
+    "ioc_type": "url",
+    "original_ioc": "http://maxis-yes.one/max",
+    "hunt_ioc": "http://maxis-yes.one/max",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567642 verified 2026-12-01T06:21:43Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567642",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01T06:21:43Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://allegro.0r92g-0392.beer",
+    "ioc_type": "url",
+    "original_ioc": "https://allegro.0r92g-0392.beer",
+    "hunt_ioc": "https://allegro.0r92g-0392.beer",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567024 verified 2026-11-30T03:51:47Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567024",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T03:51:47Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://allegro.kuwp91291-2-129.click",
+    "ioc_type": "url",
+    "original_ioc": "https://allegro.kuwp91291-2-129.click",
+    "hunt_ioc": "https://allegro.kuwp91291-2-129.click",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567399 verified 2026-11-30T15:51:45Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567399",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T15:51:45Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://allegrolokalnie.28snb-28sn3.lat",
+    "ioc_type": "url",
+    "original_ioc": "https://allegrolokalnie.28snb-28sn3.lat",
+    "hunt_ioc": "https://allegrolokalnie.28snb-28sn3.lat",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567615 verified 2026-12-01T00:11:44Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567615",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01T00:11:44Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://allegrolokalnie.nr-32s93n422.click",
+    "ioc_type": "url",
+    "original_ioc": "https://allegrolokalnie.nr-32s93n422.click",
+    "hunt_ioc": "https://allegrolokalnie.nr-32s93n422.click",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9566977 verified 2026-11-29T22:41:36Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9566977",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-29T22:41:36Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://allegrolokalnie.oplackoszyk.sbs",
+    "ioc_type": "url",
+    "original_ioc": "https://allegrolokalnie.oplackoszyk.sbs",
+    "hunt_ioc": "https://allegrolokalnie.oplackoszyk.sbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567539 verified 2026-11-30T20:02:08Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567539",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T20:02:08Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://allegrolokalnie.pl-23847a7.sbs",
+    "ioc_type": "url",
+    "original_ioc": "https://allegrolokalnie.pl-23847a7.sbs",
+    "hunt_ioc": "https://allegrolokalnie.pl-23847a7.sbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9566952 verified 2026-11-29T19:11:44Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9566952",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-29T19:11:44Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://eprime-facturation-client.com/",
+    "ioc_type": "url",
+    "original_ioc": "https://eprime-facturation-client.com/",
+    "hunt_ioc": "https://eprime-facturation-client.com/",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567478 verified 2026-11-30T17:11:51Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567478",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T17:11:51Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://eprime-remboursements.com/",
+    "ioc_type": "url",
+    "original_ioc": "https://eprime-remboursements.com/",
+    "hunt_ioc": "https://eprime-remboursements.com/",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567468 verified 2026-11-30T17:02:02Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567468",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T17:02:02Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://eu-registre.pro/",
+    "ioc_type": "url",
+    "original_ioc": "https://eu-registre.pro/",
+    "hunt_ioc": "https://eu-registre.pro/",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567674 verified 2026-12-01T06:21:43Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567674",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01T06:21:43Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://legal-service-agreem-r1z2.bolt.host/",
+    "ioc_type": "url",
+    "original_ioc": "https://legal-service-agreem-r1z2.bolt.host/",
+    "hunt_ioc": "https://legal-service-agreem-r1z2.bolt.host/",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567513 verified 2026-11-30T18:41:39Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567513",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T18:41:39Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://official-access-token-website.vercel.app/",
+    "ioc_type": "url",
+    "original_ioc": "https://official-access-token-website.vercel.app/",
+    "hunt_ioc": "https://official-access-token-website.vercel.app/",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567221 verified 2026-11-30T11:51:34Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567221",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T11:51:34Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://remboursement-confirmation-vinted.bolt.host/",
+    "ioc_type": "url",
+    "original_ioc": "https://remboursement-confirmation-vinted.bolt.host/",
+    "hunt_ioc": "https://remboursement-confirmation-vinted.bolt.host/",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567433 verified 2026-11-30T16:02:02Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567433",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T16:02:02Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://remboursement-confirmation-vinted.bolt.host/index.html",
+    "ioc_type": "url",
+    "original_ioc": "https://remboursement-confirmation-vinted.bolt.host/index.html",
+    "hunt_ioc": "https://remboursement-confirmation-vinted.bolt.host/index.html",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567432 verified 2026-11-30T16:02:02Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567432",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T16:02:02Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://retrait-colis-poste-suisse.bolt.host/",
+    "ioc_type": "url",
+    "original_ioc": "https://retrait-colis-poste-suisse.bolt.host/",
+    "hunt_ioc": "https://retrait-colis-poste-suisse.bolt.host/",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567487 verified 2026-11-30T17:31:50Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567487",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T17:31:50Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://retrait-colis-poste-suisse.bolt.host/index.html",
+    "ioc_type": "url",
+    "original_ioc": "https://retrait-colis-poste-suisse.bolt.host/index.html",
+    "hunt_ioc": "https://retrait-colis-poste-suisse.bolt.host/index.html",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567485 verified 2026-11-30T17:31:50Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567485",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30T17:31:50Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://simplyhomesupport.com/",
+    "ioc_type": "url",
+    "original_ioc": "https://simplyhomesupport.com/",
+    "hunt_ioc": "https://simplyhomesupport.com/",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Phishing (campaign unassigned)",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-01T16:29:57Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank 9567788 verified 2026-12-01T11:21:37Z. Match the full URL. Online status applies to the publisher snapshot.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV",
+        "collection_start": "2026-12-01T13:58:33Z",
+        "discovery_context": [
+          "Checked original verification time and full URL scope"
+        ],
+        "source_id": "9567788",
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01T11:21:37Z",
+          "window": "48h",
+          "detail": "The exact URL appeared in this publisher record with verified and online flags and the stated verification time."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+// CYBERMEDIC Daily-Threat-IOCs hunt — 2026-12-01
+// Requires Microsoft Defender for Endpoint telemetry and the tables below.
+// Exact hostname/full-URL scope; no parent-domain or substring expansion.
+// IPIOCs have reviewed destination roles; SourceIPIOCs are observed SSH attacker peers.
+// Source-IP matching requires endpoint telemetry with the remote peer on local SSH port 22.
+// SHA256 and non-executable file hashes may be absent from endpoint telemetry.
+// Generated and statically reviewed; not executed in a live Defender tenant.
+let DomainIOCs = dynamic(["tefhvibe.com"]);
+let SourceIPIOCs = dynamic(["102.140.97.134", "104.129.54.73"]);
+let URLIOCs = dynamic(["http://78.25.126.68:32799/i", "http://allegro.0r92g-0392.beer", "http://allegro.93lk38rezerwacja.top/", "http://allegro.dbbdbdd.sbs", "http://allegro.irp3192-g40.help", "http://allegro.oferta-4902.sbs", "http://allegro.oplackoszyk.sbs", "http://allegro.smart-97482.cfd", "http://allegrolokalnie.93lk38rezerwacja.top", "http://allegrolokalnie.dbbdbdd.sbs", "http://allegrolokalnie.httls.sbs", "http://allegrolokalnie.oferta-4902.sbs", "http://allegrolokalnie.pl-oferta43534.sbs", "http://allegrolokalnie.postoffer.click", "http://allegrolokalnie.smart-97482.cfd", "http://maxis-es.one/max", "http://maxis-yes.one/max", "https://allegro.0r92g-0392.beer", "https://allegro.kuwp91291-2-129.click", "https://allegrolokalnie.28snb-28sn3.lat", "https://allegrolokalnie.nr-32s93n422.click", "https://allegrolokalnie.oplackoszyk.sbs", "https://allegrolokalnie.pl-23847a7.sbs", "https://eprime-facturation-client.com/", "https://eprime-remboursements.com/", "https://eu-registre.pro/", "https://legal-service-agreem-r1z2.bolt.host/", "https://official-access-token-website.vercel.app/", "https://remboursement-confirmation-vinted.bolt.host/", "https://remboursement-confirmation-vinted.bolt.host/index.html", "https://retrait-colis-poste-suisse.bolt.host/", "https://retrait-colis-poste-suisse.bolt.host/index.html", "https://simplyhomesupport.com/"]);
+let SHA256IOCs = dynamic(["f6c97b1e2ed02578ca1066c8235ba4f991e645f89012406c639dbccc6582eec8"]);
+union
+(
+DeviceNetworkEvents
+| where Timestamp >= ago(30d)
+// A scheme is added only for parsing bare FQDN telemetry; no network request occurs.
+| extend RemoteHost = tolower(tostring(parse_url(iff(RemoteUrl contains "://", RemoteUrl, strcat("https://", RemoteUrl))).Host))
+| extend RemoteHost = trim_end(@"\.$", RemoteHost)
+| where RemoteHost in (DomainIOCs) or ((RemoteIP in (SourceIPIOCs) and LocalPort == 22) and Protocol =~ "Tcp" and ActionType in ("InboundConnectionAccepted", "FirewallInboundConnectionBlocked")) or RemoteUrl in (URLIOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Network", RemoteIP, RemoteUrl, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256, SHA1 = InitiatingProcessSHA1, MD5 = InitiatingProcessMD5
+),
+(
+DeviceFileEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "File", RemoteIP = FileOriginIP, RemoteUrl = FileOriginUrl, FileName, SHA256, SHA1, MD5
+),
+(
+DeviceProcessEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Process", RemoteIP = "", RemoteUrl = "", FileName, SHA256, SHA1, MD5
+)
+| top 500 by Timestamp desc

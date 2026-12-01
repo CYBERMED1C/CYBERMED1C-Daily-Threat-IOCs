@@ -2,6 +2,7 @@
 
 ## Months
 
+- [12 — December](12/)
 - [11 — November](11/)
 
 [Repository overview](../README.md)

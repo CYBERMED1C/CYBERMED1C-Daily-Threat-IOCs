@@ -1,0 +1,19 @@
+// CYBERMEDIC Daily-Threat-IOCs hunt — 2026-12-01
+// Requires compatible ECS-mapped logs-* indexes and all fields used by WHERE.
+// Narrow FROM or adapt mappings if fields are absent, multivalued or conflict.
+// Exact hostnames and full URLs; no parent-domain or substring expansion.
+// Only reviewed destination-role IPs map to destination.ip.
+// Observed SSH attacker-source IPs map to source.ip with destination.port 22.
+// Generated and statically reviewed; not executed against a live Elastic cluster.
+FROM logs-*
+| WHERE @timestamp >= NOW() - 30 DAYS
+| WHERE TO_LOWER(dns.question.name) IN ("tefhvibe.com")
+    OR TO_LOWER(destination.domain) IN ("tefhvibe.com")
+    OR TO_LOWER(url.domain) IN ("tefhvibe.com")
+    OR ((source.ip IN (TO_IP("102.140.97.134"), TO_IP("104.129.54.73")) AND destination.port == 22) AND network.transport == "tcp")
+    OR url.full IN ("http://78.25.126.68:32799/i", "http://allegro.0r92g-0392.beer", "http://allegro.93lk38rezerwacja.top/", "http://allegro.dbbdbdd.sbs", "http://allegro.irp3192-g40.help", "http://allegro.oferta-4902.sbs", "http://allegro.oplackoszyk.sbs", "http://allegro.smart-97482.cfd", "http://allegrolokalnie.93lk38rezerwacja.top", "http://allegrolokalnie.dbbdbdd.sbs", "http://allegrolokalnie.httls.sbs", "http://allegrolokalnie.oferta-4902.sbs", "http://allegrolokalnie.pl-oferta43534.sbs", "http://allegrolokalnie.postoffer.click", "http://allegrolokalnie.smart-97482.cfd", "http://maxis-es.one/max", "http://maxis-yes.one/max", "https://allegro.0r92g-0392.beer", "https://allegro.kuwp91291-2-129.click", "https://allegrolokalnie.28snb-28sn3.lat", "https://allegrolokalnie.nr-32s93n422.click", "https://allegrolokalnie.oplackoszyk.sbs", "https://allegrolokalnie.pl-23847a7.sbs", "https://eprime-facturation-client.com/", "https://eprime-remboursements.com/", "https://eu-registre.pro/", "https://legal-service-agreem-r1z2.bolt.host/", "https://official-access-token-website.vercel.app/", "https://remboursement-confirmation-vinted.bolt.host/", "https://remboursement-confirmation-vinted.bolt.host/index.html", "https://retrait-colis-poste-suisse.bolt.host/", "https://retrait-colis-poste-suisse.bolt.host/index.html", "https://simplyhomesupport.com/")
+    OR TO_LOWER(file.hash.sha256) IN ("f6c97b1e2ed02578ca1066c8235ba4f991e645f89012406c639dbccc6582eec8")
+    OR TO_LOWER(process.hash.sha256) IN ("f6c97b1e2ed02578ca1066c8235ba4f991e645f89012406c639dbccc6582eec8")
+| KEEP @timestamp, host.*, event.*, source.*, destination.*, dns.*, url.*, file.*, process.*
+| SORT @timestamp DESC
+| LIMIT 500
