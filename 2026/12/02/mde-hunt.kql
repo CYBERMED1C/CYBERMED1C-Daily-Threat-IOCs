@@ -1,0 +1,33 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-02
+// Requires Microsoft Defender for Endpoint telemetry and the tables below.
+// Exact hostname/full-URL scope; no parent-domain or substring expansion.
+// IPIOCs have reviewed destination roles; SourceIPIOCs are observed SSH attacker peers.
+// SSH source matches require the remote peer, TCP transport and local port 22.
+// SHA256 and non-executable file hashes may be absent from endpoint telemetry.
+// Generated and statically reviewed; not executed in a live Defender tenant.
+let DomainIOCs = dynamic(["cashappstore.store", "ccc-specialoffer.shop", "ebay-app.com", "exodus.ltd", "pancake-finance.org", "polymarket.deal", "swapdaypro-40.shop", "tron-stake.org", "trust-account.su", "web-binance-binance.cn"]);
+let SourceIPIOCs = dynamic(["103.176.20.115", "103.70.40.36", "138.226.239.233", "138.226.239.234", "192.253.248.229", "195.178.110.232", "2.57.121.112", "2.57.121.25", "2.57.122.166", "202.165.25.8", "202.46.28.140", "40.117.97.0", "62.60.130.148", "62.60.130.219", "80.94.95.115", "80.94.95.116", "92.118.39.49", "92.118.39.77"]);
+let SHA256IOCs = dynamic(["12013662c71da69de977c04cd7021f13a70cf7bed4ca6c82acbc100464d4b0ef", "4293c1d8574dc87c58360d6bac3daa182f64f7785c9d41da5e0741d2b1817fc7"]);
+union
+(
+DeviceNetworkEvents
+| where Timestamp >= ago(30d)
+// A scheme is added only for parsing bare FQDN telemetry; no network request occurs.
+| extend RemoteHost = tolower(tostring(parse_url(iff(RemoteUrl contains "://", RemoteUrl, strcat("https://", RemoteUrl))).Host))
+| extend RemoteHost = trim_end(@"\.$", RemoteHost)
+| where RemoteHost in (DomainIOCs) or (RemoteIP in (SourceIPIOCs) and LocalPort == 22 and Protocol =~ "Tcp")
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Network", RemoteIP, RemoteUrl, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256, SHA1 = InitiatingProcessSHA1, MD5 = InitiatingProcessMD5
+),
+(
+DeviceFileEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "File", RemoteIP = FileOriginIP, RemoteUrl = FileOriginUrl, FileName, SHA256, SHA1, MD5
+),
+(
+DeviceProcessEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Process", RemoteIP = "", RemoteUrl = "", FileName, SHA256, SHA1, MD5
+)
+| top 500 by Timestamp desc

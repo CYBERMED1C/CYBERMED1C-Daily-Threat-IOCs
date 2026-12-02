@@ -1,0 +1,1917 @@
+[
+  {
+    "ioc": "cashappstore.store",
+    "ioc_type": "domain",
+    "original_ioc": "cashappstore.store",
+    "hunt_ioc": "cashappstore.store",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Phishing infrastructure",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishDestroy"
+    ],
+    "source_article": [
+      "Stored phishing-domain detection report"
+    ],
+    "source_url": [
+      "https://phishdestroy.io/domain/cashappstore.store/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. PhishDestroy first detected this exact phishing hostname on 2026-11-30. Match the hostname in DNS or web telemetry and check the surrounding session.",
+    "sources": [
+      {
+        "organization": "PhishDestroy",
+        "article_title": "Stored phishing-domain detection report",
+        "url": "https://phishdestroy.io/domain/cashappstore.store/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted stored report, read as text",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30",
+          "detail": "The report header classifies this exact hostname as a phishing site. First Detected supplies the observation date. The retrieval and registration dates are separate.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "ccc-specialoffer.shop",
+    "ioc_type": "domain",
+    "original_ioc": "ccc-specialoffer.shop",
+    "hunt_ioc": "ccc-specialoffer.shop",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Phishing infrastructure",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishDestroy"
+    ],
+    "source_article": [
+      "Stored phishing-domain detection report"
+    ],
+    "source_url": [
+      "https://phishdestroy.io/domain/ccc-specialoffer.shop/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishDestroy first detected this exact phishing hostname on 2026-12-02. Match the hostname in DNS or web telemetry and check the surrounding session.",
+    "sources": [
+      {
+        "organization": "PhishDestroy",
+        "article_title": "Stored phishing-domain detection report",
+        "url": "https://phishdestroy.io/domain/ccc-specialoffer.shop/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted stored report, read as text",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The report header classifies this exact hostname as a phishing site. First Detected supplies the observation date. The retrieval and registration dates are separate.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "ebay-app.com",
+    "ioc_type": "domain",
+    "original_ioc": "ebay-app.com",
+    "hunt_ioc": "ebay-app.com",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Phishing infrastructure",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishDestroy"
+    ],
+    "source_article": [
+      "Stored phishing-domain detection report"
+    ],
+    "source_url": [
+      "https://phishdestroy.io/domain/ebay-app.com/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishDestroy first detected this exact phishing hostname on 2026-12-02. Match the hostname in DNS or web telemetry and check the surrounding session.",
+    "sources": [
+      {
+        "organization": "PhishDestroy",
+        "article_title": "Stored phishing-domain detection report",
+        "url": "https://phishdestroy.io/domain/ebay-app.com/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted stored report, read as text",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The report header classifies this exact hostname as a phishing site. First Detected supplies the observation date. The retrieval and registration dates are separate.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "exodus.ltd",
+    "ioc_type": "domain",
+    "original_ioc": "exodus.ltd",
+    "hunt_ioc": "exodus.ltd",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Phishing infrastructure",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishDestroy"
+    ],
+    "source_article": [
+      "Stored phishing-domain detection report"
+    ],
+    "source_url": [
+      "https://phishdestroy.io/domain/exodus.ltd/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. PhishDestroy first detected this exact phishing hostname on 2026-12-01. Match the hostname in DNS or web telemetry and check the surrounding session.",
+    "sources": [
+      {
+        "organization": "PhishDestroy",
+        "article_title": "Stored phishing-domain detection report",
+        "url": "https://phishdestroy.io/domain/exodus.ltd/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted stored report, read as text",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01",
+          "detail": "The report header classifies this exact hostname as a phishing site. First Detected supplies the observation date. The retrieval and registration dates are separate.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "pancake-finance.org",
+    "ioc_type": "domain",
+    "original_ioc": "pancake-finance.org",
+    "hunt_ioc": "pancake-finance.org",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Phishing infrastructure",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishDestroy"
+    ],
+    "source_article": [
+      "Stored phishing-domain detection report"
+    ],
+    "source_url": [
+      "https://phishdestroy.io/domain/pancake-finance.org/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishDestroy first detected this exact phishing hostname on 2026-12-02. Match the hostname in DNS or web telemetry and check the surrounding session.",
+    "sources": [
+      {
+        "organization": "PhishDestroy",
+        "article_title": "Stored phishing-domain detection report",
+        "url": "https://phishdestroy.io/domain/pancake-finance.org/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted stored report, read as text",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The report header classifies this exact hostname as a phishing site. First Detected supplies the observation date. The retrieval and registration dates are separate.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "polymarket.deal",
+    "ioc_type": "domain",
+    "original_ioc": "polymarket.deal",
+    "hunt_ioc": "polymarket.deal",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Phishing infrastructure",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishDestroy"
+    ],
+    "source_article": [
+      "Stored phishing-domain detection report"
+    ],
+    "source_url": [
+      "https://phishdestroy.io/domain/polymarket.deal/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishDestroy first detected this exact phishing hostname on 2026-12-02. Match the hostname in DNS or web telemetry and check the surrounding session.",
+    "sources": [
+      {
+        "organization": "PhishDestroy",
+        "article_title": "Stored phishing-domain detection report",
+        "url": "https://phishdestroy.io/domain/polymarket.deal/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted stored report, read as text",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The report header classifies this exact hostname as a phishing site. First Detected supplies the observation date. The retrieval and registration dates are separate.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "swapdaypro-40.shop",
+    "ioc_type": "domain",
+    "original_ioc": "swapdaypro-40.shop",
+    "hunt_ioc": "swapdaypro-40.shop",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Phishing infrastructure",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishDestroy"
+    ],
+    "source_article": [
+      "Stored phishing-domain detection report"
+    ],
+    "source_url": [
+      "https://phishdestroy.io/domain/swapdaypro-40.shop/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishDestroy first detected this exact phishing hostname on 2026-12-02. Match the hostname in DNS or web telemetry and check the surrounding session.",
+    "sources": [
+      {
+        "organization": "PhishDestroy",
+        "article_title": "Stored phishing-domain detection report",
+        "url": "https://phishdestroy.io/domain/swapdaypro-40.shop/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted stored report, read as text",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The report header classifies this exact hostname as a phishing site. First Detected supplies the observation date. The retrieval and registration dates are separate.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "tron-stake.org",
+    "ioc_type": "domain",
+    "original_ioc": "tron-stake.org",
+    "hunt_ioc": "tron-stake.org",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Phishing infrastructure",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishDestroy"
+    ],
+    "source_article": [
+      "Stored phishing-domain detection report"
+    ],
+    "source_url": [
+      "https://phishdestroy.io/domain/tron-stake.org/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishDestroy first detected this exact phishing hostname on 2026-12-02. Match the hostname in DNS or web telemetry and check the surrounding session.",
+    "sources": [
+      {
+        "organization": "PhishDestroy",
+        "article_title": "Stored phishing-domain detection report",
+        "url": "https://phishdestroy.io/domain/tron-stake.org/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted stored report, read as text",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The report header classifies this exact hostname as a phishing site. First Detected supplies the observation date. The retrieval and registration dates are separate.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "trust-account.su",
+    "ioc_type": "domain",
+    "original_ioc": "trust-account.su",
+    "hunt_ioc": "trust-account.su",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Phishing infrastructure",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishDestroy"
+    ],
+    "source_article": [
+      "Stored phishing-domain detection report"
+    ],
+    "source_url": [
+      "https://phishdestroy.io/domain/trust-account.su/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. PhishDestroy first detected this exact phishing hostname on 2026-11-30. Match the hostname in DNS or web telemetry and check the surrounding session.",
+    "sources": [
+      {
+        "organization": "PhishDestroy",
+        "article_title": "Stored phishing-domain detection report",
+        "url": "https://phishdestroy.io/domain/trust-account.su/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted stored report, read as text",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-11-30",
+          "detail": "The report header classifies this exact hostname as a phishing site. First Detected supplies the observation date. The retrieval and registration dates are separate.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "web-binance-binance.cn",
+    "ioc_type": "domain",
+    "original_ioc": "web-binance-binance.cn",
+    "hunt_ioc": "web-binance-binance.cn",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Phishing infrastructure",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishDestroy"
+    ],
+    "source_article": [
+      "Stored phishing-domain detection report"
+    ],
+    "source_url": [
+      "https://phishdestroy.io/domain/web-binance-binance.cn/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishDestroy first detected this exact phishing hostname on 2026-12-02. Match the hostname in DNS or web telemetry and check the surrounding session.",
+    "sources": [
+      {
+        "organization": "PhishDestroy",
+        "article_title": "Stored phishing-domain detection report",
+        "url": "https://phishdestroy.io/domain/web-binance-binance.cn/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted stored report, read as text",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The report header classifies this exact hostname as a phishing site. First Detected supplies the observation date. The retrieval and registration dates are separate.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "40.117.97.0",
+    "ioc_type": "ip",
+    "original_ioc": "40.117.97.0",
+    "hunt_ioc": "40.117.97.0",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=40.117.97.0",
+      "https://isc.sans.edu/api/ipdetails/40.117.97.0?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=40.117.97.0",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/40.117.97.0?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "202.46.28.140",
+    "ioc_type": "ip",
+    "original_ioc": "202.46.28.140",
+    "hunt_ioc": "202.46.28.140",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=202.46.28.140",
+      "https://isc.sans.edu/api/ipdetails/202.46.28.140?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=202.46.28.140",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/202.46.28.140?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "103.70.40.36",
+    "ioc_type": "ip",
+    "original_ioc": "103.70.40.36",
+    "hunt_ioc": "103.70.40.36",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=103.70.40.36",
+      "https://isc.sans.edu/api/ipdetails/103.70.40.36?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=103.70.40.36",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/103.70.40.36?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "103.176.20.115",
+    "ioc_type": "ip",
+    "original_ioc": "103.176.20.115",
+    "hunt_ioc": "103.176.20.115",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=103.176.20.115",
+      "https://isc.sans.edu/api/ipdetails/103.176.20.115?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=103.176.20.115",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/103.176.20.115?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "192.253.248.229",
+    "ioc_type": "ip",
+    "original_ioc": "192.253.248.229",
+    "hunt_ioc": "192.253.248.229",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=192.253.248.229",
+      "https://isc.sans.edu/api/ipdetails/192.253.248.229?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=192.253.248.229",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/192.253.248.229?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "92.118.39.77",
+    "ioc_type": "ip",
+    "original_ioc": "92.118.39.77",
+    "hunt_ioc": "92.118.39.77",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=92.118.39.77",
+      "https://isc.sans.edu/api/ipdetails/92.118.39.77?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=92.118.39.77",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/92.118.39.77?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "2.57.122.166",
+    "ioc_type": "ip",
+    "original_ioc": "2.57.122.166",
+    "hunt_ioc": "2.57.122.166",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=2.57.122.166",
+      "https://isc.sans.edu/api/ipdetails/2.57.122.166?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=2.57.122.166",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/2.57.122.166?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "92.118.39.49",
+    "ioc_type": "ip",
+    "original_ioc": "92.118.39.49",
+    "hunt_ioc": "92.118.39.49",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=92.118.39.49",
+      "https://isc.sans.edu/api/ipdetails/92.118.39.49?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=92.118.39.49",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/92.118.39.49?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "202.165.25.8",
+    "ioc_type": "ip",
+    "original_ioc": "202.165.25.8",
+    "hunt_ioc": "202.165.25.8",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=202.165.25.8",
+      "https://isc.sans.edu/api/ipdetails/202.165.25.8?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=202.165.25.8",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/202.165.25.8?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "2.57.121.112",
+    "ioc_type": "ip",
+    "original_ioc": "2.57.121.112",
+    "hunt_ioc": "2.57.121.112",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=2.57.121.112",
+      "https://isc.sans.edu/api/ipdetails/2.57.121.112?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=2.57.121.112",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/2.57.121.112?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "138.226.239.233",
+    "ioc_type": "ip",
+    "original_ioc": "138.226.239.233",
+    "hunt_ioc": "138.226.239.233",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=138.226.239.233",
+      "https://isc.sans.edu/api/ipdetails/138.226.239.233?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=138.226.239.233",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/138.226.239.233?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "80.94.95.115",
+    "ioc_type": "ip",
+    "original_ioc": "80.94.95.115",
+    "hunt_ioc": "80.94.95.115",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=80.94.95.115",
+      "https://isc.sans.edu/api/ipdetails/80.94.95.115?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=80.94.95.115",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/80.94.95.115?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "138.226.239.234",
+    "ioc_type": "ip",
+    "original_ioc": "138.226.239.234",
+    "hunt_ioc": "138.226.239.234",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=138.226.239.234",
+      "https://isc.sans.edu/api/ipdetails/138.226.239.234?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=138.226.239.234",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/138.226.239.234?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "2.57.121.25",
+    "ioc_type": "ip",
+    "original_ioc": "2.57.121.25",
+    "hunt_ioc": "2.57.121.25",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=2.57.121.25",
+      "https://isc.sans.edu/api/ipdetails/2.57.121.25?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=2.57.121.25",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/2.57.121.25?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "80.94.95.116",
+    "ioc_type": "ip",
+    "original_ioc": "80.94.95.116",
+    "hunt_ioc": "80.94.95.116",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=80.94.95.116",
+      "https://isc.sans.edu/api/ipdetails/80.94.95.116?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=80.94.95.116",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/80.94.95.116?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "62.60.130.219",
+    "ioc_type": "ip",
+    "original_ioc": "62.60.130.219",
+    "hunt_ioc": "62.60.130.219",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=62.60.130.219",
+      "https://isc.sans.edu/api/ipdetails/62.60.130.219?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=62.60.130.219",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/62.60.130.219?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "62.60.130.148",
+    "ioc_type": "ip",
+    "original_ioc": "62.60.130.148",
+    "hunt_ioc": "62.60.130.148",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=62.60.130.148",
+      "https://isc.sans.edu/api/ipdetails/62.60.130.148?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=62.60.130.148",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/62.60.130.148?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "195.178.110.232",
+    "ioc_type": "ip",
+    "original_ioc": "195.178.110.232",
+    "hunt_ioc": "195.178.110.232",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "DShield per-source port observation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=195.178.110.232",
+      "https://isc.sans.edu/api/ipdetails/195.178.110.232?json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Attacker source in a blocked SSH event on December 2. DShield observed the same source using TCP destination port 22 on December 1. Restrict the match to inbound SSH telemetry.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=195.178.110.232",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted event table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-02",
+          "detail": "The exact source address has a December 2 row with SSH in the service column and blocked in the status column.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield per-source port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/195.178.110.232?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted source-specific JSON",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [
+          "DShield reported TCP protocol 6 and destination port 22 for the same source on December 1."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      }
+    ]
+  },
+  {
+    "ioc": "12013662c71da69de977c04cd7021f13a70cf7bed4ca6c82acbc100464d4b0ef",
+    "ioc_type": "sha256",
+    "original_ioc": "12013662c71da69de977c04cd7021f13a70cf7bed4ca6c82acbc100464d4b0ef",
+    "hunt_ioc": "12013662c71da69de977c04cd7021f13a70cf7bed4ca6c82acbc100464d4b0ef",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai distribution",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Malware delivery record 4085493",
+      "Malware delivery record 4085480",
+      "Earlier delivery of the same file"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4085493/",
+      "https://urlhaus.abuse.ch/url/4085480/",
+      "https://urlhaus.abuse.ch/url/3912371/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. URLhaus retrieved the same Mirai ELF from two delivery URLs on December 1. Match the exact file hash. The delivery tables give the calendar date without a timezone. The same digest also appears in a September delivery record.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Malware delivery record 4085493",
+        "url": "https://urlhaus.abuse.ch/url/4085493/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Indexed publisher record text, including the complete dated payload-delivery row",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01",
+          "detail": "The December 1 Payload delivery table identifies the retrieved ELF, its exact SHA-256 and the Mirai signature.",
+          "window": "7d"
+        },
+        "source_id": "4085493"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Malware delivery record 4085480",
+        "url": "https://urlhaus.abuse.ch/url/4085480/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Indexed publisher record text, including the complete dated payload-delivery row",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01",
+          "detail": "The December 1 Payload delivery table identifies the retrieved ELF, its exact SHA-256 and the Mirai signature.",
+          "window": "7d"
+        },
+        "source_id": "4085480"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Earlier delivery of the same file",
+        "url": "https://urlhaus.abuse.ch/url/3912371/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Indexed publisher payload-delivery table",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "4293c1d8574dc87c58360d6bac3daa182f64f7785c9d41da5e0741d2b1817fc7",
+    "ioc_type": "sha256",
+    "original_ioc": "4293c1d8574dc87c58360d6bac3daa182f64f7785c9d41da5e0741d2b1817fc7",
+    "hunt_ioc": "4293c1d8574dc87c58360d6bac3daa182f64f7785c9d41da5e0741d2b1817fc7",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mozi distribution",
+    "malware_family": "Mozi",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Malware delivery record 4085483",
+      "Malware delivery record 4085405"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4085483/",
+      "https://urlhaus.abuse.ch/url/4085405/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-02T16:29:24Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. URLhaus retrieved the same Mozi ELF from two delivery URLs on December 1. Match the exact file hash. The delivery tables give the calendar date without a timezone.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Malware delivery record 4085483",
+        "url": "https://urlhaus.abuse.ch/url/4085483/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Indexed publisher record text, including the complete dated payload-delivery row",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01",
+          "detail": "The December 1 Payload delivery table identifies the retrieved ELF, its exact SHA-256 and the Mozi signature.",
+          "window": "7d"
+        },
+        "source_id": "4085483"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Malware delivery record 4085405",
+        "url": "https://urlhaus.abuse.ch/url/4085405/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Indexed publisher record text, including the complete dated payload-delivery row",
+        "collection_start": "2026-12-02T14:07:54Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-01",
+          "detail": "The December 1 Payload delivery table identifies the retrieved ELF, its exact SHA-256 and the Mozi signature.",
+          "window": "7d"
+        },
+        "source_id": "4085405"
+      }
+    ]
+  }
+]
