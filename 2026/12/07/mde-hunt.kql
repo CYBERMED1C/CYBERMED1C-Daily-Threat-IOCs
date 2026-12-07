@@ -1,0 +1,31 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-07
+// Requires Microsoft Defender for Endpoint telemetry and the tables below.
+// Exact hostname/full-URL scope; no parent-domain or substring expansion.
+// IPIOCs have reviewed destination roles; SourceIPIOCs are observed SSH attacker peers.
+// SSH source matches require the remote peer, TCP transport and local port 22.
+// SHA256 and non-executable file hashes may be absent from endpoint telemetry.
+// Generated and statically reviewed; not executed in a live Defender tenant.
+let SourceIPIOCs = dynamic(["152.32.186.39", "35.210.61.208"]);
+let URLIOCs = dynamic(["http://allegro.dk-oferta7309.sbs", "http://allegro.p1.lat/", "http://allegro.rezerwacja891673.click", "http://allegrolokalnie.dk-fk7231gc.sbs", "http://allegrolokalnie.dk-oferta7309.sbs", "http://allegrolokalnie.oferta83423.shop", "http://allegrolokalnie.panel-oferta8231.lol", "http://allegrolokalnie.pl0612.shop", "http://allegrolokalnie.pl9204.sbs", "http://olx.p1.lat/", "https://allegro.o09432.sbs", "https://allegro.ogloszenia.lol", "https://allegrolokalnie.o84932.sbs", "https://allegrolokalnie.pl-oferta194842.shop", "https://allegrolokalnie.pl6455ed.cyou", "https://aramex.qm-track-au.com/", "https://aramex.qx-track-au.com/"]);
+let MD5IOCs = dynamic(["355ca72748e466bbd467081c37502e14", "6835de73b11a807f08d06f4b014b0602", "8c3b89469d9d631db265e6a347c9ffa5"]);
+let SHA256IOCs = dynamic(["0dddd45720a190dd757fa19ce3961adec3166945d66b963bb2c9b84051c62691", "10500dbd4b5c1aa1ea56330813df103624046f987f237f0771e928b1e91dd683", "1268319a740299f9c09924e582effa11af08f7841ac1b2cdd2bab813d004590f", "1356008427c33edf59c8a55661f17a2dbc99e0e4e3082b65caf7d47cbf405d46", "15fd4088dc23c5ebbfb0a7cdf49eb87cc5eb1c6c8e5409d05b2d66a30b15564d", "1b2e40081f0f5b7f6717c3aebfa15de46a59f976a31a64c33041f0727ace693c", "204a5a74e5701eb04dcbade0b639c8508748b4064756fbba3860c54d0571f9cd", "219d8366a33b0ec14b202d196c2c2eb84afe925f070f14f59710e7deaadf289f", "23648f40ebf246169031eadc81fb130cf03b720ad5f897569ea06035e7d03429", "288e18f574440d78f5e2cbe1a5dc084b5b80ad50702d1592a8545a2091acd85d", "39f09e1c26471b38cf357335798f84ad91e4cdd8b9fa37e85c8306e782fb611b", "3d902429932f58d05041716f3dc6564cb0b3aa9dd9680f20284da0c609864bc3", "4cf104f43c33459083d08bf10ec32c04bbe0a9532c23593437de60546de09786", "4faad103e754c638d63ec8bb230736a16e3a8542ef8eb2e5a21a5cfc64b0a598", "57c777c4481278d89dc4d6bd63c49ccb216d0082468cb771b3f7a1c61fa3e1b3", "5a7404671bd5be776bd6f7c618b4d0acf41e7a59d84c95fc821941d39116ab75", "5d13c1ce020cd5359d362f155f3c24d2ed1860e7b624fcf1bf3cf9814699f1a5", "61cfe921dbea0df418d2ad2f2a472215caf8393f2e2868b7a934ebc3c54aeae2", "785380ee1e106c943a19c5b9f1d3b1d7178adb7e9650786f0d188d7564caee1f", "7f6f2f42679aa2a083d7f511091efd230571d4ff626aadeab93ee9829042ef14", "80e339335134455efad81ad4c6dec8d16823bb2c2af29aaed8755b0ce6866bd5", "87528134d7d9226046c3e823b003af69f8fde6a8ff07520afbf2170c2188a796", "8c070b6dd0df996300491653d2ba2d614d0fe2ad64d709a23a098d52a2129f81", "8f1c52a364aae208664b409b1567749c4714bd4bdecc2751690a2b4b88099099", "976fb12b15b903b0cba4e57fc01d8e7403c725b58c45f9857111a1dc41a1f6ed", "bbf5527a5666de34044741b3644633e7a47bacb9e7dcfa8051ae6b677d769950", "c079bb98cb363c0b12f18561a2188eb2f0c204d41793125e1afaaccec3242d4b", "ccc4d8f27a50fc57d8aed158ae20001bef4098787d85a55e6196422b674cd293", "d36f0db74cb66c2770de22c8fc8cb32cfb637b5f5b73fcf50c246004e20c0e13", "d78e25415e77b5c01d4d36a995bd949cedf51d17007f43bc40a358dccf5926d8", "d8db453a53e072c58e98136f0c5e13f9507c448b8ec366957dad53891ba54e6d", "da8f3ad99e2ee76ff8411e20514574cc41377de000f70b279f44647e165d08bf", "db28198ea29f5808fa736be7eee0ab16332f209649bdb0282c85633aecebe2ed", "e57d787a646e6c6cef1d8a3b3fe400f33d5bc94697c0e2d0fe8c21c746654bcc", "e7b76e9c881fef7d9413cbe7e5c946c7e56a49cc78387d912748fe9251e3e54d", "fa554ffd6266d1eaa64fa313d2e775caa50fd88d1169d3352cc812dd283084e9"]);
+union
+(
+DeviceNetworkEvents
+| where Timestamp >= ago(30d)
+| where (RemoteIP in (SourceIPIOCs) and LocalPort == 22 and Protocol =~ "Tcp") or RemoteUrl in (URLIOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Network", RemoteIP, RemoteUrl, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256, SHA1 = InitiatingProcessSHA1, MD5 = InitiatingProcessMD5
+),
+(
+DeviceFileEvents
+| where Timestamp >= ago(30d)
+| where tolower(MD5) in (MD5IOCs) or tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "File", RemoteIP = FileOriginIP, RemoteUrl = FileOriginUrl, FileName, SHA256, SHA1, MD5
+),
+(
+DeviceProcessEvents
+| where Timestamp >= ago(30d)
+| where tolower(MD5) in (MD5IOCs) or tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Process", RemoteIP = "", RemoteUrl = "", FileName, SHA256, SHA1, MD5
+)
+| top 500 by Timestamp desc
