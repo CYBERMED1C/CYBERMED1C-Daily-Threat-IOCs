@@ -1,0 +1,16 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-08
+// Requires compatible ECS-mapped logs-* indexes and all fields used by WHERE.
+// Narrow FROM or adapt mappings if fields are absent, multivalued or conflict.
+// Exact hostnames and full URLs; no parent-domain or substring expansion.
+// Only reviewed destination-role IPs map to destination.ip.
+// SSH source matches require source.ip, destination.port 22 and TCP network.transport.
+// Generated and statically reviewed; not executed against a live Elastic cluster.
+FROM logs-*
+| WHERE @timestamp >= NOW() - 30 DAYS
+| WHERE (source.ip IN (TO_IP("167.71.8.90")) AND destination.port == 22 AND network.transport == "tcp")
+    OR url.full IN ("http://allegro.allegrolokalnie.online/", "http://allegro.allegrolokalnie.xyz/", "http://allegrolokalnie.allegrolokalnie.online/", "http://olx.allegrolokalnie.online/", "http://olx.allegrolokalnie.xyz/")
+    OR TO_LOWER(file.hash.sha256) IN ("316a5f1c5dbee49d7f7d438131224669223e67ae0a8b300bc47d657dd6b330ef", "ef8a710960af85d659b691d75cf08066638dace4612ce85e2dbd147c5aefd967")
+    OR TO_LOWER(process.hash.sha256) IN ("316a5f1c5dbee49d7f7d438131224669223e67ae0a8b300bc47d657dd6b330ef", "ef8a710960af85d659b691d75cf08066638dace4612ce85e2dbd147c5aefd967")
+| KEEP @timestamp, host.*, event.*, source.*, destination.*, dns.*, url.*, file.*, process.*
+| SORT @timestamp DESC
+| LIMIT 500

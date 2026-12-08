@@ -1,0 +1,563 @@
+[
+  {
+    "ioc": "167.71.8.90",
+    "ioc_type": "ip",
+    "original_ioc": "167.71.8.90",
+    "hunt_ioc": "167.71.8.90",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center",
+      "DigitalOcean"
+    ],
+    "source_article": [
+      "Blocked inbound SSH source event",
+      "DShield source-specific port observation",
+      "Provider-published hosting ranges"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=167.71.8.90",
+      "https://isc.sans.edu/api/ipdetails/167.71.8.90?json",
+      "https://www.digitalocean.com/geo/google.csv"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-08T15:05:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer blocked inbound SSH from this source on 2026-12-08. DShield also recorded this source using TCP destination port 22. Match inbound SSH only.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked inbound SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=167.71.8.90",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Exact peer and dated blocked SSH service row in the issuer table",
+        "collection_start": "2026-12-08T14:01:04Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-08",
+          "detail": "The publisher identifies this peer in a blocked SSH event on the reported day.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "DShield source-specific port observation",
+        "url": "https://isc.sans.edu/api/ipdetails/167.71.8.90?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Existing publisher JSON for the same source",
+        "collection_start": "2026-12-08T14:01:04Z",
+        "discovery_context": [
+          "The same peer was recorded using TCP destination port 22 on 2026-12-07."
+        ],
+        "indicator_role": "attacker source",
+        "observed_service": "SSH",
+        "observed_port": 22
+      },
+      {
+        "organization": "DigitalOcean",
+        "article_title": "Provider-published hosting ranges",
+        "url": "https://www.digitalocean.com/geo/google.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Membership in the provider’s public service-specific range list",
+        "collection_start": "2026-12-08T14:01:04Z",
+        "discovery_context": [
+          "The hosting provider publishes the prefix. Its range alone supplies no activity date."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "316a5f1c5dbee49d7f7d438131224669223e67ae0a8b300bc47d657dd6b330ef",
+    "ioc_type": "sha256",
+    "original_ioc": "316a5f1c5dbee49d7f7d438131224669223e67ae0a8b300bc47d657dd6b330ef",
+    "hunt_ioc": "316a5f1c5dbee49d7f7d438131224669223e67ae0a8b300bc47d657dd6b330ef",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "WARDENStealer payload",
+    "malware_family": "WARDENStealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Whole-file payload capture",
+      "Timestamped malicious payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2081717/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-08T15:05:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exact whole-file SHA-256 for a WARDENStealer payload. Dated issuer evidence includes 2026-12-07T17:55:17Z. Match the full file hash.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Whole-file payload capture",
+        "url": "https://threatfox.abuse.ch/ioc/2081717/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted contributor statement",
+        "collection_start": "2026-12-08T14:01:04Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-08",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured WARDENStealer payload on 2026-12-08.",
+          "window": "48h"
+        },
+        "source_id": "2081717"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped malicious payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original issuer table with UTC first observation, exact file hash and signature in the same row",
+        "collection_start": "2026-12-08T14:01:04Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-07T17:55:17Z",
+          "detail": "The UTC payload table identifies this exact SHA-256 and its WARDENStealer signature. Its file role was also verified in a numbered publisher record.",
+          "window": "48h"
+        },
+        "source_id": "316a5f1c5dbee49d7f7d438131224669223e67ae0a8b300bc47d657dd6b330ef"
+      }
+    ]
+  },
+  {
+    "ioc": "ef8a710960af85d659b691d75cf08066638dace4612ce85e2dbd147c5aefd967",
+    "ioc_type": "sha256",
+    "original_ioc": "ef8a710960af85d659b691d75cf08066638dace4612ce85e2dbd147c5aefd967",
+    "hunt_ioc": "ef8a710960af85d659b691d75cf08066638dace4612ce85e2dbd147c5aefd967",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Whole-file payload capture",
+      "Timestamped malicious payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2081425/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-08T15:05:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exact whole-file SHA-256 for a Mirai payload. Dated issuer evidence includes 2026-12-07T19:19:07Z. Match the full file hash.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Whole-file payload capture",
+        "url": "https://threatfox.abuse.ch/ioc/2081425/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Publisher-hosted contributor statement",
+        "collection_start": "2026-12-08T14:01:04Z",
+        "discovery_context": [
+          "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-07."
+        ],
+        "source_id": "2081425"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped malicious payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original issuer table with UTC first observation, exact file hash and signature in the same row",
+        "collection_start": "2026-12-08T14:01:04Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-07T19:19:07Z",
+          "detail": "The UTC payload table identifies this exact SHA-256 and its Mirai signature. Its file role was also verified in a numbered publisher record.",
+          "window": "48h"
+        },
+        "source_id": "ef8a710960af85d659b691d75cf08066638dace4612ce85e2dbd147c5aefd967"
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegro.allegrolokalnie.online/",
+    "ioc_type": "url",
+    "original_ioc": "http://allegro.allegrolokalnie.online/",
+    "hunt_ioc": "http://allegro.allegrolokalnie.online/",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Verified phishing URL",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank",
+      "CERT Polska"
+    ],
+    "source_article": [
+      "Verified online phishing record",
+      "Current domain warning register"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv",
+      "https://hole.cert.pl/domains/v2/domains.json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-08T15:05:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank verified this exact URL on 2026-12-08. The verified-online export checked at 14:04 UTC listed this address as online with the stated verification time. Match the full URL. Report 9571337. The 15:04 UTC export confirmed the same exact URL and verification time. CERT Polska listed the exact hostname on 2026-12-08. Register entry 743546.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV, matched by exact report ID and URL",
+        "collection_start": "2026-12-08T14:01:04Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-08T03:41:36Z",
+          "detail": "This report ID is linked to the exact URL, a verified verdict, an online flag and the stated verification timestamp.",
+          "window": "48h"
+        },
+        "source_id": "9571337"
+      },
+      {
+        "organization": "CERT Polska",
+        "article_title": "Current domain warning register",
+        "url": "https://hole.cert.pl/domains/v2/domains.json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Issuer-hosted warning register filtered to undeleted entries",
+        "collection_start": "2026-12-08T14:01:04Z",
+        "discovery_context": [
+          "CERT Polska listed the exact hostname on 2026-12-08. Register entry 743546."
+        ],
+        "source_id": "743546"
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegro.allegrolokalnie.xyz/",
+    "ioc_type": "url",
+    "original_ioc": "http://allegro.allegrolokalnie.xyz/",
+    "hunt_ioc": "http://allegro.allegrolokalnie.xyz/",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Verified phishing URL",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank",
+      "CERT Polska"
+    ],
+    "source_article": [
+      "Verified online phishing record",
+      "Current domain warning register"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv",
+      "https://hole.cert.pl/domains/v2/domains.json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-08T15:05:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank verified this exact URL on 2026-12-08. The verified-online export checked at 14:04 UTC listed this address as online with the stated verification time. Match the full URL. Report 9571481. The 15:04 UTC export confirmed the same exact URL and verification time. CERT Polska listed the exact hostname on 2026-12-08. Register entry 743690.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV, matched by exact report ID and URL",
+        "collection_start": "2026-12-08T14:01:04Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-08T11:41:43Z",
+          "detail": "This report ID is linked to the exact URL, a verified verdict, an online flag and the stated verification timestamp.",
+          "window": "48h"
+        },
+        "source_id": "9571481"
+      },
+      {
+        "organization": "CERT Polska",
+        "article_title": "Current domain warning register",
+        "url": "https://hole.cert.pl/domains/v2/domains.json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Issuer-hosted warning register filtered to undeleted entries",
+        "collection_start": "2026-12-08T14:01:04Z",
+        "discovery_context": [
+          "CERT Polska listed the exact hostname on 2026-12-08. Register entry 743690."
+        ],
+        "source_id": "743690"
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegrolokalnie.allegrolokalnie.online/",
+    "ioc_type": "url",
+    "original_ioc": "http://allegrolokalnie.allegrolokalnie.online/",
+    "hunt_ioc": "http://allegrolokalnie.allegrolokalnie.online/",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Verified phishing URL",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank",
+      "CERT Polska"
+    ],
+    "source_article": [
+      "Verified online phishing record",
+      "Current domain warning register"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv",
+      "https://hole.cert.pl/domains/v2/domains.json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-08T15:05:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank verified this exact URL on 2026-12-08. The verified-online export checked at 14:04 UTC listed this address as online with the stated verification time. Match the full URL. Report 9571335. The 15:04 UTC export confirmed the same exact URL and verification time. CERT Polska listed the exact hostname on 2026-12-08. Register entry 743553.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV, matched by exact report ID and URL",
+        "collection_start": "2026-12-08T14:01:04Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-08T03:41:36Z",
+          "detail": "This report ID is linked to the exact URL, a verified verdict, an online flag and the stated verification timestamp.",
+          "window": "48h"
+        },
+        "source_id": "9571335"
+      },
+      {
+        "organization": "CERT Polska",
+        "article_title": "Current domain warning register",
+        "url": "https://hole.cert.pl/domains/v2/domains.json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Issuer-hosted warning register filtered to undeleted entries",
+        "collection_start": "2026-12-08T14:01:04Z",
+        "discovery_context": [
+          "CERT Polska listed the exact hostname on 2026-12-08. Register entry 743553."
+        ],
+        "source_id": "743553"
+      }
+    ]
+  },
+  {
+    "ioc": "http://olx.allegrolokalnie.online/",
+    "ioc_type": "url",
+    "original_ioc": "http://olx.allegrolokalnie.online/",
+    "hunt_ioc": "http://olx.allegrolokalnie.online/",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Verified phishing URL",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank",
+      "CERT Polska"
+    ],
+    "source_article": [
+      "Verified online phishing record",
+      "Current domain warning register"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv",
+      "https://hole.cert.pl/domains/v2/domains.json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-08T15:05:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank verified this exact URL on 2026-12-08. The verified-online export checked at 14:04 UTC listed this address as online with the stated verification time. Match the full URL. Report 9571336. The 15:04 UTC export confirmed the same exact URL and verification time. CERT Polska listed the exact hostname on 2026-12-08. Register entry 743549.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV, matched by exact report ID and URL",
+        "collection_start": "2026-12-08T14:01:04Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-08T03:41:36Z",
+          "detail": "This report ID is linked to the exact URL, a verified verdict, an online flag and the stated verification timestamp.",
+          "window": "48h"
+        },
+        "source_id": "9571336"
+      },
+      {
+        "organization": "CERT Polska",
+        "article_title": "Current domain warning register",
+        "url": "https://hole.cert.pl/domains/v2/domains.json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Issuer-hosted warning register filtered to undeleted entries",
+        "collection_start": "2026-12-08T14:01:04Z",
+        "discovery_context": [
+          "CERT Polska listed the exact hostname on 2026-12-08. Register entry 743549."
+        ],
+        "source_id": "743549"
+      }
+    ]
+  },
+  {
+    "ioc": "http://olx.allegrolokalnie.xyz/",
+    "ioc_type": "url",
+    "original_ioc": "http://olx.allegrolokalnie.xyz/",
+    "hunt_ioc": "http://olx.allegrolokalnie.xyz/",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Verified phishing URL",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank",
+      "CERT Polska"
+    ],
+    "source_article": [
+      "Verified online phishing record",
+      "Current domain warning register"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv",
+      "https://hole.cert.pl/domains/v2/domains.json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-08T15:05:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank verified this exact URL on 2026-12-08. The verified-online export checked at 14:04 UTC listed this address as online with the stated verification time. Match the full URL. Report 9571482. The 15:04 UTC export confirmed the same exact URL and verification time. CERT Polska listed the exact hostname on 2026-12-08. Register entry 743672.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV, matched by exact report ID and URL",
+        "collection_start": "2026-12-08T14:01:04Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-08T11:41:43Z",
+          "detail": "This report ID is linked to the exact URL, a verified verdict, an online flag and the stated verification timestamp.",
+          "window": "48h"
+        },
+        "source_id": "9571482"
+      },
+      {
+        "organization": "CERT Polska",
+        "article_title": "Current domain warning register",
+        "url": "https://hole.cert.pl/domains/v2/domains.json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Issuer-hosted warning register filtered to undeleted entries",
+        "collection_start": "2026-12-08T14:01:04Z",
+        "discovery_context": [
+          "CERT Polska listed the exact hostname on 2026-12-08. Register entry 743672."
+        ],
+        "source_id": "743672"
+      }
+    ]
+  }
+]
