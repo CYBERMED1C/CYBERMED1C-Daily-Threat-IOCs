@@ -1,0 +1,4152 @@
+[
+  {
+    "ioc": "003a4ad9dd68b134692632cd4393c8284f58c5162969ead31ef7b50c5adce003",
+    "ioc_type": "sha256",
+    "original_ioc": "003a4ad9dd68b134692632cd4393c8284f58c5162969ead31ef7b50c5adce003",
+    "hunt_ioc": "003a4ad9dd68b134692632cd4393c8284f58c5162969ead31ef7b50c5adce003",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086327/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086327/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086327"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:13:13Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "003a4ad9dd68b134692632cd4393c8284f58c5162969ead31ef7b50c5adce003"
+      }
+    ]
+  },
+  {
+    "ioc": "03197e92be237401e9601db5a2cb7ca8411ea8a82a9a8dcdfe9629e78af2a3eb",
+    "ioc_type": "sha256",
+    "original_ioc": "03197e92be237401e9601db5a2cb7ca8411ea8a82a9a8dcdfe9629e78af2a3eb",
+    "hunt_ioc": "03197e92be237401e9601db5a2cb7ca8411ea8a82a9a8dcdfe9629e78af2a3eb",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086313/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086313/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086313"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:19:52Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "03197e92be237401e9601db5a2cb7ca8411ea8a82a9a8dcdfe9629e78af2a3eb"
+      }
+    ]
+  },
+  {
+    "ioc": "0d446b3e7d9cacb67ed437bb16f9d58443eec1bc6783d6cd2ef062a17831e003",
+    "ioc_type": "sha256",
+    "original_ioc": "0d446b3e7d9cacb67ed437bb16f9d58443eec1bc6783d6cd2ef062a17831e003",
+    "hunt_ioc": "0d446b3e7d9cacb67ed437bb16f9d58443eec1bc6783d6cd2ef062a17831e003",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086364/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086364/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086364"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:19:57Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "0d446b3e7d9cacb67ed437bb16f9d58443eec1bc6783d6cd2ef062a17831e003"
+      }
+    ]
+  },
+  {
+    "ioc": "10d9310f04071f90916504fe7cf0017cb15fd9aa19b392a88f81c22c1114415e",
+    "ioc_type": "sha256",
+    "original_ioc": "10d9310f04071f90916504fe7cf0017cb15fd9aa19b392a88f81c22c1114415e",
+    "hunt_ioc": "10d9310f04071f90916504fe7cf0017cb15fd9aa19b392a88f81c22c1114415e",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086366/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086366/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086366"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:22:26Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "10d9310f04071f90916504fe7cf0017cb15fd9aa19b392a88f81c22c1114415e"
+      }
+    ]
+  },
+  {
+    "ioc": "18e4a8ff510e84d69e19f6c7e0dbdc2732de48673ff75a694c5b2389bb8b1218",
+    "ioc_type": "sha256",
+    "original_ioc": "18e4a8ff510e84d69e19f6c7e0dbdc2732de48673ff75a694c5b2389bb8b1218",
+    "hunt_ioc": "18e4a8ff510e84d69e19f6c7e0dbdc2732de48673ff75a694c5b2389bb8b1218",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086336/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086336/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086336"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:03:12Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "18e4a8ff510e84d69e19f6c7e0dbdc2732de48673ff75a694c5b2389bb8b1218"
+      }
+    ]
+  },
+  {
+    "ioc": "1e646325ebeb942ea01f90885ad723a81f47e9ea7dd4efc9e7f55fe9e65fc9d8",
+    "ioc_type": "sha256",
+    "original_ioc": "1e646325ebeb942ea01f90885ad723a81f47e9ea7dd4efc9e7f55fe9e65fc9d8",
+    "hunt_ioc": "1e646325ebeb942ea01f90885ad723a81f47e9ea7dd4efc9e7f55fe9e65fc9d8",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086319/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086319/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086319"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:09:49Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "1e646325ebeb942ea01f90885ad723a81f47e9ea7dd4efc9e7f55fe9e65fc9d8"
+      }
+    ]
+  },
+  {
+    "ioc": "1e6bf6ddf7f0e85dd3538bea189a644f434c98747e420cd8ffc1abe8b3ba1588",
+    "ioc_type": "sha256",
+    "original_ioc": "1e6bf6ddf7f0e85dd3538bea189a644f434c98747e420cd8ffc1abe8b3ba1588",
+    "hunt_ioc": "1e6bf6ddf7f0e85dd3538bea189a644f434c98747e420cd8ffc1abe8b3ba1588",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086334/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086334/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086334"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:18:50Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "1e6bf6ddf7f0e85dd3538bea189a644f434c98747e420cd8ffc1abe8b3ba1588"
+      }
+    ]
+  },
+  {
+    "ioc": "1e74305ec84a475a41c9922c840da317bd368082459683a12c56fcf010ee0095",
+    "ioc_type": "sha256",
+    "original_ioc": "1e74305ec84a475a41c9922c840da317bd368082459683a12c56fcf010ee0095",
+    "hunt_ioc": "1e74305ec84a475a41c9922c840da317bd368082459683a12c56fcf010ee0095",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086363/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086363/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086363"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:16:51Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "1e74305ec84a475a41c9922c840da317bd368082459683a12c56fcf010ee0095"
+      }
+    ]
+  },
+  {
+    "ioc": "22eb75dfc037517fc0f62570c77379a708a8769fe654bb7c58177ecb17f3c2ee",
+    "ioc_type": "sha256",
+    "original_ioc": "22eb75dfc037517fc0f62570c77379a708a8769fe654bb7c58177ecb17f3c2ee",
+    "hunt_ioc": "22eb75dfc037517fc0f62570c77379a708a8769fe654bb7c58177ecb17f3c2ee",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Hajime payload",
+    "malware_family": "Hajime",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox"
+    ],
+    "source_article": [
+      "Dated whole-file capture"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086626/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Hajime payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086626/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Hajime payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086626"
+      }
+    ]
+  },
+  {
+    "ioc": "28d4f628ac20258ac2b3e4768fe812d866b839a08fac340db11d451dbd86a4f6",
+    "ioc_type": "sha256",
+    "original_ioc": "28d4f628ac20258ac2b3e4768fe812d866b839a08fac340db11d451dbd86a4f6",
+    "hunt_ioc": "28d4f628ac20258ac2b3e4768fe812d866b839a08fac340db11d451dbd86a4f6",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086321/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086321/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086321"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T12:53:32Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "28d4f628ac20258ac2b3e4768fe812d866b839a08fac340db11d451dbd86a4f6"
+      }
+    ]
+  },
+  {
+    "ioc": "2a427457ad3bbe3f561fecf5db0ac7884041a6abfcd914dedc13a616ca73f17e",
+    "ioc_type": "sha256",
+    "original_ioc": "2a427457ad3bbe3f561fecf5db0ac7884041a6abfcd914dedc13a616ca73f17e",
+    "hunt_ioc": "2a427457ad3bbe3f561fecf5db0ac7884041a6abfcd914dedc13a616ca73f17e",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086333/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086333/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086333"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:32:22Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "2a427457ad3bbe3f561fecf5db0ac7884041a6abfcd914dedc13a616ca73f17e"
+      }
+    ]
+  },
+  {
+    "ioc": "2afa1e0e35c6c2663bec92935f8799a414c7cb576f2f303bf240a43ba8871a58",
+    "ioc_type": "sha256",
+    "original_ioc": "2afa1e0e35c6c2663bec92935f8799a414c7cb576f2f303bf240a43ba8871a58",
+    "hunt_ioc": "2afa1e0e35c6c2663bec92935f8799a414c7cb576f2f303bf240a43ba8871a58",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086331/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086331/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086331"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T12:43:26Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "2afa1e0e35c6c2663bec92935f8799a414c7cb576f2f303bf240a43ba8871a58"
+      }
+    ]
+  },
+  {
+    "ioc": "36b59c9a1f49f1ec91d591449e8fe8264427ef0437eab8d320c42f693236807b",
+    "ioc_type": "sha256",
+    "original_ioc": "36b59c9a1f49f1ec91d591449e8fe8264427ef0437eab8d320c42f693236807b",
+    "hunt_ioc": "36b59c9a1f49f1ec91d591449e8fe8264427ef0437eab8d320c42f693236807b",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086298/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086298/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086298"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:17:09Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "36b59c9a1f49f1ec91d591449e8fe8264427ef0437eab8d320c42f693236807b"
+      }
+    ]
+  },
+  {
+    "ioc": "39a843db8fa2f024527f25d7c2cf724215e2eccdc85ba9a17f2a599cce965afb",
+    "ioc_type": "sha256",
+    "original_ioc": "39a843db8fa2f024527f25d7c2cf724215e2eccdc85ba9a17f2a599cce965afb",
+    "hunt_ioc": "39a843db8fa2f024527f25d7c2cf724215e2eccdc85ba9a17f2a599cce965afb",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086312/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086312/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086312"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T12:47:44Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "39a843db8fa2f024527f25d7c2cf724215e2eccdc85ba9a17f2a599cce965afb"
+      }
+    ]
+  },
+  {
+    "ioc": "3a3a78d1f2fdcb5f3f538e3a687316002fa6d0fbbe809bb40ba30e1b33fc7f5d",
+    "ioc_type": "sha256",
+    "original_ioc": "3a3a78d1f2fdcb5f3f538e3a687316002fa6d0fbbe809bb40ba30e1b33fc7f5d",
+    "hunt_ioc": "3a3a78d1f2fdcb5f3f538e3a687316002fa6d0fbbe809bb40ba30e1b33fc7f5d",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086263/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086263/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086263"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:27:24Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "3a3a78d1f2fdcb5f3f538e3a687316002fa6d0fbbe809bb40ba30e1b33fc7f5d"
+      }
+    ]
+  },
+  {
+    "ioc": "3a49c783fc727d4df5b48f182f5f608ed07a81b79acd08da8db0500faf1e1853",
+    "ioc_type": "sha256",
+    "original_ioc": "3a49c783fc727d4df5b48f182f5f608ed07a81b79acd08da8db0500faf1e1853",
+    "hunt_ioc": "3a49c783fc727d4df5b48f182f5f608ed07a81b79acd08da8db0500faf1e1853",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086302/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086302/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086302"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T12:57:34Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "3a49c783fc727d4df5b48f182f5f608ed07a81b79acd08da8db0500faf1e1853"
+      }
+    ]
+  },
+  {
+    "ioc": "3ea65f3ba542250ff454865648668c931dda72143c707016677865852c556ea9",
+    "ioc_type": "sha256",
+    "original_ioc": "3ea65f3ba542250ff454865648668c931dda72143c707016677865852c556ea9",
+    "hunt_ioc": "3ea65f3ba542250ff454865648668c931dda72143c707016677865852c556ea9",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086301/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086301/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086301"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T12:54:26Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "3ea65f3ba542250ff454865648668c931dda72143c707016677865852c556ea9"
+      }
+    ]
+  },
+  {
+    "ioc": "416c7b8da9abc4df68a99e0fe19a9bbf4230c4318931d056ac0c079946206599",
+    "ioc_type": "sha256",
+    "original_ioc": "416c7b8da9abc4df68a99e0fe19a9bbf4230c4318931d056ac0c079946206599",
+    "hunt_ioc": "416c7b8da9abc4df68a99e0fe19a9bbf4230c4318931d056ac0c079946206599",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086362/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086362/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086362"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:07:58Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "416c7b8da9abc4df68a99e0fe19a9bbf4230c4318931d056ac0c079946206599"
+      }
+    ]
+  },
+  {
+    "ioc": "42e30931e342b7ff8d3650808c440195273d1504307a626c715d1c011a12ebfe",
+    "ioc_type": "sha256",
+    "original_ioc": "42e30931e342b7ff8d3650808c440195273d1504307a626c715d1c011a12ebfe",
+    "hunt_ioc": "42e30931e342b7ff8d3650808c440195273d1504307a626c715d1c011a12ebfe",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086318/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086318/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086318"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:09:00Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "42e30931e342b7ff8d3650808c440195273d1504307a626c715d1c011a12ebfe"
+      }
+    ]
+  },
+  {
+    "ioc": "50d500ad5785f32c868ca7f56136a48e6377cbf6cf7b65f99de3bdd0a4064d5a",
+    "ioc_type": "sha256",
+    "original_ioc": "50d500ad5785f32c868ca7f56136a48e6377cbf6cf7b65f99de3bdd0a4064d5a",
+    "hunt_ioc": "50d500ad5785f32c868ca7f56136a48e6377cbf6cf7b65f99de3bdd0a4064d5a",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086320/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086320/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086320"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:29:25Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "50d500ad5785f32c868ca7f56136a48e6377cbf6cf7b65f99de3bdd0a4064d5a"
+      }
+    ]
+  },
+  {
+    "ioc": "535add9357bb6ae316ff06e49b597bb75defeca218f3cc2c58969685fccc8237",
+    "ioc_type": "sha256",
+    "original_ioc": "535add9357bb6ae316ff06e49b597bb75defeca218f3cc2c58969685fccc8237",
+    "hunt_ioc": "535add9357bb6ae316ff06e49b597bb75defeca218f3cc2c58969685fccc8237",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086338/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086338/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086338"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:25:40Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "535add9357bb6ae316ff06e49b597bb75defeca218f3cc2c58969685fccc8237"
+      }
+    ]
+  },
+  {
+    "ioc": "5b0d743d482665d37bb95aa26f93fc78a415304fa83063a7032942903dbd4773",
+    "ioc_type": "sha256",
+    "original_ioc": "5b0d743d482665d37bb95aa26f93fc78a415304fa83063a7032942903dbd4773",
+    "hunt_ioc": "5b0d743d482665d37bb95aa26f93fc78a415304fa83063a7032942903dbd4773",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086328/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086328/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086328"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T12:57:46Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "5b0d743d482665d37bb95aa26f93fc78a415304fa83063a7032942903dbd4773"
+      }
+    ]
+  },
+  {
+    "ioc": "6038f09157e009e5846fc912e28acbc2f7adb3c14231253bed76295950d8c8ec",
+    "ioc_type": "sha256",
+    "original_ioc": "6038f09157e009e5846fc912e28acbc2f7adb3c14231253bed76295950d8c8ec",
+    "hunt_ioc": "6038f09157e009e5846fc912e28acbc2f7adb3c14231253bed76295950d8c8ec",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086332/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086332/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086332"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:14:19Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "6038f09157e009e5846fc912e28acbc2f7adb3c14231253bed76295950d8c8ec"
+      }
+    ]
+  },
+  {
+    "ioc": "6d50eb020ded104d9045918d95f7c80ebd4801c09e383a35a88ed90a50a79337",
+    "ioc_type": "sha256",
+    "original_ioc": "6d50eb020ded104d9045918d95f7c80ebd4801c09e383a35a88ed90a50a79337",
+    "hunt_ioc": "6d50eb020ded104d9045918d95f7c80ebd4801c09e383a35a88ed90a50a79337",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086337/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086337/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086337"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:21:47Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "6d50eb020ded104d9045918d95f7c80ebd4801c09e383a35a88ed90a50a79337"
+      }
+    ]
+  },
+  {
+    "ioc": "6dfbeac7855473a8d21271f49c318608684fd671acaa59962944b55f3a91b771",
+    "ioc_type": "sha256",
+    "original_ioc": "6dfbeac7855473a8d21271f49c318608684fd671acaa59962944b55f3a91b771",
+    "hunt_ioc": "6dfbeac7855473a8d21271f49c318608684fd671acaa59962944b55f3a91b771",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086477/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086477/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086477"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:06:34Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "6dfbeac7855473a8d21271f49c318608684fd671acaa59962944b55f3a91b771"
+      }
+    ]
+  },
+  {
+    "ioc": "6f34e8a29dfc04dd421468dcb731c325d1dc8454e46530fe5c4afc9b134d9c38",
+    "ioc_type": "sha256",
+    "original_ioc": "6f34e8a29dfc04dd421468dcb731c325d1dc8454e46530fe5c4afc9b134d9c38",
+    "hunt_ioc": "6f34e8a29dfc04dd421468dcb731c325d1dc8454e46530fe5c4afc9b134d9c38",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086303/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086303/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086303"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:13:36Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "6f34e8a29dfc04dd421468dcb731c325d1dc8454e46530fe5c4afc9b134d9c38"
+      }
+    ]
+  },
+  {
+    "ioc": "70d413eb688a362b4e2ff4bf5d39dad4edd3c4673aca0e40342e1bd283467df0",
+    "ioc_type": "sha256",
+    "original_ioc": "70d413eb688a362b4e2ff4bf5d39dad4edd3c4673aca0e40342e1bd283467df0",
+    "hunt_ioc": "70d413eb688a362b4e2ff4bf5d39dad4edd3c4673aca0e40342e1bd283467df0",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086361/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086361/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086361"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T12:58:33Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "70d413eb688a362b4e2ff4bf5d39dad4edd3c4673aca0e40342e1bd283467df0"
+      }
+    ]
+  },
+  {
+    "ioc": "728430fbf2152811b24c4bb80465f30aefbb40902935628100d00d60fdb0fc82",
+    "ioc_type": "sha256",
+    "original_ioc": "728430fbf2152811b24c4bb80465f30aefbb40902935628100d00d60fdb0fc82",
+    "hunt_ioc": "728430fbf2152811b24c4bb80465f30aefbb40902935628100d00d60fdb0fc82",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086306/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086306/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086306"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:30:40Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "728430fbf2152811b24c4bb80465f30aefbb40902935628100d00d60fdb0fc82"
+      }
+    ]
+  },
+  {
+    "ioc": "7d7396c868dade17e372087fe7f8e9b2a7e6bad5db816494a4bec51bab22cfe3",
+    "ioc_type": "sha256",
+    "original_ioc": "7d7396c868dade17e372087fe7f8e9b2a7e6bad5db816494a4bec51bab22cfe3",
+    "hunt_ioc": "7d7396c868dade17e372087fe7f8e9b2a7e6bad5db816494a4bec51bab22cfe3",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086330/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086330/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086330"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:21:05Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "7d7396c868dade17e372087fe7f8e9b2a7e6bad5db816494a4bec51bab22cfe3"
+      }
+    ]
+  },
+  {
+    "ioc": "898422a76dfd7c421149b7641b8390fa45dadd4f78661eb264ccab3621dbd98c",
+    "ioc_type": "sha256",
+    "original_ioc": "898422a76dfd7c421149b7641b8390fa45dadd4f78661eb264ccab3621dbd98c",
+    "hunt_ioc": "898422a76dfd7c421149b7641b8390fa45dadd4f78661eb264ccab3621dbd98c",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086317/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086317/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086317"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:04:57Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "898422a76dfd7c421149b7641b8390fa45dadd4f78661eb264ccab3621dbd98c"
+      }
+    ]
+  },
+  {
+    "ioc": "8a02b6ece9225541ea2ce98aae6c4f183e3fb57ed067ad90fa01fd6c6f1b6084",
+    "ioc_type": "sha256",
+    "original_ioc": "8a02b6ece9225541ea2ce98aae6c4f183e3fb57ed067ad90fa01fd6c6f1b6084",
+    "hunt_ioc": "8a02b6ece9225541ea2ce98aae6c4f183e3fb57ed067ad90fa01fd6c6f1b6084",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086304/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086304/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086304"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:33:58Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "8a02b6ece9225541ea2ce98aae6c4f183e3fb57ed067ad90fa01fd6c6f1b6084"
+      }
+    ]
+  },
+  {
+    "ioc": "8c0cafbad7617b919fee6ae768979eced8ba3b3b4fa91afb6ce9f66f5883176e",
+    "ioc_type": "sha256",
+    "original_ioc": "8c0cafbad7617b919fee6ae768979eced8ba3b3b4fa91afb6ce9f66f5883176e",
+    "hunt_ioc": "8c0cafbad7617b919fee6ae768979eced8ba3b3b4fa91afb6ce9f66f5883176e",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086265/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086265/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086265"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:23:52Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "8c0cafbad7617b919fee6ae768979eced8ba3b3b4fa91afb6ce9f66f5883176e"
+      }
+    ]
+  },
+  {
+    "ioc": "90ce13b7c86b8ce946b3eb76ac015f6a5ed57e227f1f8b0a67d88deb9f1f71a9",
+    "ioc_type": "sha256",
+    "original_ioc": "90ce13b7c86b8ce946b3eb76ac015f6a5ed57e227f1f8b0a67d88deb9f1f71a9",
+    "hunt_ioc": "90ce13b7c86b8ce946b3eb76ac015f6a5ed57e227f1f8b0a67d88deb9f1f71a9",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086365/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086365/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086365"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:08:12Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "90ce13b7c86b8ce946b3eb76ac015f6a5ed57e227f1f8b0a67d88deb9f1f71a9"
+      }
+    ]
+  },
+  {
+    "ioc": "958313a5d79f9746dfc993f86b27f14a5b1afde8828c4ce6b1a250317eb2a93e",
+    "ioc_type": "sha256",
+    "original_ioc": "958313a5d79f9746dfc993f86b27f14a5b1afde8828c4ce6b1a250317eb2a93e",
+    "hunt_ioc": "958313a5d79f9746dfc993f86b27f14a5b1afde8828c4ce6b1a250317eb2a93e",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Remote-access executable",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blackpoint Cyber"
+    ],
+    "source_article": [
+      "December 9 IIS investigation and recovered file indicators"
+    ],
+    "source_url": [
+      "https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/"
+    ],
+    "article_published_date": [
+      "2026-12-09"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Blackpoint Cyber linked this whole-file hash to the December 9 investigation. Remote-access executable. Match the complete executable.",
+    "sources": [
+      {
+        "organization": "Blackpoint Cyber",
+        "article_title": "December 9 IIS investigation and recovered file indicators",
+        "url": "https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/",
+        "published_at": "2026-12-09",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident account and file-specific SHA-256 row in the original report",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The December 9 evening investigation describes a second executable retrieved for analysis. Its remote-control functions and complete SHA-256 are identified in the report and IOC table.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "a0623eaef0e351f9f0072bfc170067deb35107f015f7d4a44f6d0ce56960eef8",
+    "ioc_type": "sha256",
+    "original_ioc": "a0623eaef0e351f9f0072bfc170067deb35107f015f7d4a44f6d0ce56960eef8",
+    "hunt_ioc": "a0623eaef0e351f9f0072bfc170067deb35107f015f7d4a44f6d0ce56960eef8",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086300/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086300/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086300"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T12:51:40Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "a0623eaef0e351f9f0072bfc170067deb35107f015f7d4a44f6d0ce56960eef8"
+      }
+    ]
+  },
+  {
+    "ioc": "a20a7b3f7a43bdbafdd4b979c3cbf93a50e8f543bfdcf5e15d631b52c85c5b5a",
+    "ioc_type": "sha256",
+    "original_ioc": "a20a7b3f7a43bdbafdd4b979c3cbf93a50e8f543bfdcf5e15d631b52c85c5b5a",
+    "hunt_ioc": "a20a7b3f7a43bdbafdd4b979c3cbf93a50e8f543bfdcf5e15d631b52c85c5b5a",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086314/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086314/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086314"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:03:52Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "a20a7b3f7a43bdbafdd4b979c3cbf93a50e8f543bfdcf5e15d631b52c85c5b5a"
+      }
+    ]
+  },
+  {
+    "ioc": "a3070e131ec1eaab2d7c3b226d659a11957d6775fa5060ed63b3e233758090a6",
+    "ioc_type": "sha256",
+    "original_ioc": "a3070e131ec1eaab2d7c3b226d659a11957d6775fa5060ed63b3e233758090a6",
+    "hunt_ioc": "a3070e131ec1eaab2d7c3b226d659a11957d6775fa5060ed63b3e233758090a6",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086305/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086305/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086305"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T12:49:12Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "a3070e131ec1eaab2d7c3b226d659a11957d6775fa5060ed63b3e233758090a6"
+      }
+    ]
+  },
+  {
+    "ioc": "a4253b3df495a006aaa28a8dd4590b2c4dbc104c6f215a9e93d1c42ddd78c811",
+    "ioc_type": "sha256",
+    "original_ioc": "a4253b3df495a006aaa28a8dd4590b2c4dbc104c6f215a9e93d1c42ddd78c811",
+    "hunt_ioc": "a4253b3df495a006aaa28a8dd4590b2c4dbc104c6f215a9e93d1c42ddd78c811",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086335/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086335/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086335"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:08:42Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "a4253b3df495a006aaa28a8dd4590b2c4dbc104c6f215a9e93d1c42ddd78c811"
+      }
+    ]
+  },
+  {
+    "ioc": "a4b3e72c4f8349352346ea669478fdbe16aa2692521b1450ec1129adbe21b06e",
+    "ioc_type": "sha256",
+    "original_ioc": "a4b3e72c4f8349352346ea669478fdbe16aa2692521b1450ec1129adbe21b06e",
+    "hunt_ioc": "a4b3e72c4f8349352346ea669478fdbe16aa2692521b1450ec1129adbe21b06e",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086359/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086359/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086359"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:03:18Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "a4b3e72c4f8349352346ea669478fdbe16aa2692521b1450ec1129adbe21b06e"
+      }
+    ]
+  },
+  {
+    "ioc": "af3ca9c9d5f96be03fdf8b4d1d43f3daa9aa0260e24827abcac57df4b191ae58",
+    "ioc_type": "sha256",
+    "original_ioc": "af3ca9c9d5f96be03fdf8b4d1d43f3daa9aa0260e24827abcac57df4b191ae58",
+    "hunt_ioc": "af3ca9c9d5f96be03fdf8b4d1d43f3daa9aa0260e24827abcac57df4b191ae58",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086322/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086322/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086322"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T12:45:11Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "af3ca9c9d5f96be03fdf8b4d1d43f3daa9aa0260e24827abcac57df4b191ae58"
+      }
+    ]
+  },
+  {
+    "ioc": "b966a211fabb8eaeadcc8f36a6558754f8f5bff42d516b45da9555ad0b6dde72",
+    "ioc_type": "sha256",
+    "original_ioc": "b966a211fabb8eaeadcc8f36a6558754f8f5bff42d516b45da9555ad0b6dde72",
+    "hunt_ioc": "b966a211fabb8eaeadcc8f36a6558754f8f5bff42d516b45da9555ad0b6dde72",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086325/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086325/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086325"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T12:34:51Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "b966a211fabb8eaeadcc8f36a6558754f8f5bff42d516b45da9555ad0b6dde72"
+      }
+    ]
+  },
+  {
+    "ioc": "bf94ddf4b1171262e52ba7cf8edd3721d4a4cfc80f7e80f22fa107e8a4e61a0a",
+    "ioc_type": "sha256",
+    "original_ioc": "bf94ddf4b1171262e52ba7cf8edd3721d4a4cfc80f7e80f22fa107e8a4e61a0a",
+    "hunt_ioc": "bf94ddf4b1171262e52ba7cf8edd3721d4a4cfc80f7e80f22fa107e8a4e61a0a",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox"
+    ],
+    "source_article": [
+      "Dated whole-file capture"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086360/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086360/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086360"
+      }
+    ]
+  },
+  {
+    "ioc": "c328f4faf73b6e4685568ce8114a03773aae20ec7395c10bb2c7d3683b62675f",
+    "ioc_type": "sha256",
+    "original_ioc": "c328f4faf73b6e4685568ce8114a03773aae20ec7395c10bb2c7d3683b62675f",
+    "hunt_ioc": "c328f4faf73b6e4685568ce8114a03773aae20ec7395c10bb2c7d3683b62675f",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Hajime payload",
+    "malware_family": "Hajime",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox"
+    ],
+    "source_article": [
+      "Dated whole-file capture"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086528/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Hajime payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086528/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Hajime payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086528"
+      }
+    ]
+  },
+  {
+    "ioc": "d09da9d3858388349c85e1321a9147e6c2a0b282985de3d1b554b4b60a3972a5",
+    "ioc_type": "sha256",
+    "original_ioc": "d09da9d3858388349c85e1321a9147e6c2a0b282985de3d1b554b4b60a3972a5",
+    "hunt_ioc": "d09da9d3858388349c85e1321a9147e6c2a0b282985de3d1b554b4b60a3972a5",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086307/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086307/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086307"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:14:03Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "d09da9d3858388349c85e1321a9147e6c2a0b282985de3d1b554b4b60a3972a5"
+      }
+    ]
+  },
+  {
+    "ioc": "d8f03d7d23df246e5ca866a1e65020815123374552839eda5f8a88f604d92a5c",
+    "ioc_type": "sha256",
+    "original_ioc": "d8f03d7d23df246e5ca866a1e65020815123374552839eda5f8a88f604d92a5c",
+    "hunt_ioc": "d8f03d7d23df246e5ca866a1e65020815123374552839eda5f8a88f604d92a5c",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086266/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086266/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086266"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:26:06Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "d8f03d7d23df246e5ca866a1e65020815123374552839eda5f8a88f604d92a5c"
+      }
+    ]
+  },
+  {
+    "ioc": "e377f3d87bd84ae52ec0002d9d7d1b5307ae2b7aa89b94806dd207eac6b3badd",
+    "ioc_type": "sha256",
+    "original_ioc": "e377f3d87bd84ae52ec0002d9d7d1b5307ae2b7aa89b94806dd207eac6b3badd",
+    "hunt_ioc": "e377f3d87bd84ae52ec0002d9d7d1b5307ae2b7aa89b94806dd207eac6b3badd",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086315/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086315/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086315"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:33:23Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "e377f3d87bd84ae52ec0002d9d7d1b5307ae2b7aa89b94806dd207eac6b3badd"
+      }
+    ]
+  },
+  {
+    "ioc": "ed26752320a3b23eefc5d65d9a2fd4d76e39b66b39a348d9161841ae4a3163ee",
+    "ioc_type": "sha256",
+    "original_ioc": "ed26752320a3b23eefc5d65d9a2fd4d76e39b66b39a348d9161841ae4a3163ee",
+    "hunt_ioc": "ed26752320a3b23eefc5d65d9a2fd4d76e39b66b39a348d9161841ae4a3163ee",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086329/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086329/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086329"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T12:44:36Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "ed26752320a3b23eefc5d65d9a2fd4d76e39b66b39a348d9161841ae4a3163ee"
+      }
+    ]
+  },
+  {
+    "ioc": "edc104b3cf769b5673f4a052dfea3b86301d371df32b292a50759b646a54e121",
+    "ioc_type": "sha256",
+    "original_ioc": "edc104b3cf769b5673f4a052dfea3b86301d371df32b292a50759b646a54e121",
+    "hunt_ioc": "edc104b3cf769b5673f4a052dfea3b86301d371df32b292a50759b646a54e121",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086264/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086264/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086264"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:09:26Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "edc104b3cf769b5673f4a052dfea3b86301d371df32b292a50759b646a54e121"
+      }
+    ]
+  },
+  {
+    "ioc": "ef5509f0ae6f49a3e047db65d19e31fdfabf18e4ab505b2c57ed8bb004cb78c9",
+    "ioc_type": "sha256",
+    "original_ioc": "ef5509f0ae6f49a3e047db65d19e31fdfabf18e4ab505b2c57ed8bb004cb78c9",
+    "hunt_ioc": "ef5509f0ae6f49a3e047db65d19e31fdfabf18e4ab505b2c57ed8bb004cb78c9",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086308/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086308/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086308"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:27:24Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "ef5509f0ae6f49a3e047db65d19e31fdfabf18e4ab505b2c57ed8bb004cb78c9"
+      }
+    ]
+  },
+  {
+    "ioc": "f004643fe2538eae4051661e0a567498d46c81c934bf0e0a8ea2ed454e39cc41",
+    "ioc_type": "sha256",
+    "original_ioc": "f004643fe2538eae4051661e0a567498d46c81c934bf0e0a8ea2ed454e39cc41",
+    "hunt_ioc": "f004643fe2538eae4051661e0a567498d46c81c934bf0e0a8ea2ed454e39cc41",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Remote-access executable",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blackpoint Cyber"
+    ],
+    "source_article": [
+      "December 9 IIS investigation and recovered file indicators"
+    ],
+    "source_url": [
+      "https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/"
+    ],
+    "article_published_date": [
+      "2026-12-09"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Blackpoint Cyber linked this whole-file hash to the December 9 investigation. Remote-access executable. Match the complete executable.",
+    "sources": [
+      {
+        "organization": "Blackpoint Cyber",
+        "article_title": "December 9 IIS investigation and recovered file indicators",
+        "url": "https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/",
+        "published_at": "2026-12-09",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident account and file-specific SHA-256 row in the original report",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The issuer describes a separate delivery attempt in the December 9 investigation and identifies the SHA-256 of the analyzed remote-access executable in its IOC table.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "f2e270e8b4cff2f48c0cfc35a7f25069a2fc131c6235194042b2a2c7ee2fc84b",
+    "ioc_type": "sha256",
+    "original_ioc": "f2e270e8b4cff2f48c0cfc35a7f25069a2fc131c6235194042b2a2c7ee2fc84b",
+    "hunt_ioc": "f2e270e8b4cff2f48c0cfc35a7f25069a2fc131c6235194042b2a2c7ee2fc84b",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086267/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086267/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086267"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T12:52:56Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "f2e270e8b4cff2f48c0cfc35a7f25069a2fc131c6235194042b2a2c7ee2fc84b"
+      }
+    ]
+  },
+  {
+    "ioc": "f7ad94dd80c54168eb486024dd143143543c0e930e4d6789d37b49c3d4088579",
+    "ioc_type": "sha256",
+    "original_ioc": "f7ad94dd80c54168eb486024dd143143543c0e930e4d6789d37b49c3d4088579",
+    "hunt_ioc": "f7ad94dd80c54168eb486024dd143143543c0e930e4d6789d37b49c3d4088579",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Recovered malware-delivery archive",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blackpoint Cyber"
+    ],
+    "source_article": [
+      "December 9 IIS investigation and recovered file indicators"
+    ],
+    "source_url": [
+      "https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/"
+    ],
+    "article_published_date": [
+      "2026-12-09"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Blackpoint Cyber linked this whole-file hash to the December 9 investigation. Recovered malware-delivery archive. Match the complete archive.",
+    "sources": [
+      {
+        "organization": "Blackpoint Cyber",
+        "article_title": "December 9 IIS investigation and recovered file indicators",
+        "url": "https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/",
+        "published_at": "2026-12-09",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident account and file-specific SHA-256 row in the original report",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The December 9 evening investigation describes attempted delivery of a software-impersonation archive. The issuer lists the SHA-256 of the complete recovered archive.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "f9c20ce7319ab61c98375d413d31a8f53b044f21677b4deaf65efdbdebe6a14e",
+    "ioc_type": "sha256",
+    "original_ioc": "f9c20ce7319ab61c98375d413d31a8f53b044f21677b4deaf65efdbdebe6a14e",
+    "hunt_ioc": "f9c20ce7319ab61c98375d413d31a8f53b044f21677b4deaf65efdbdebe6a14e",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086324/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086324/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086324"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:01:30Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "f9c20ce7319ab61c98375d413d31a8f53b044f21677b4deaf65efdbdebe6a14e"
+      }
+    ]
+  },
+  {
+    "ioc": "fe2e8046d565417af4d777defab8945660c0f0a4482e0cf74dd2b98e637b96eb",
+    "ioc_type": "sha256",
+    "original_ioc": "fe2e8046d565417af4d777defab8945660c0f0a4482e0cf74dd2b98e637b96eb",
+    "hunt_ioc": "fe2e8046d565417af4d777defab8945660c0f0a4482e0cf74dd2b98e637b96eb",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2086268/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The issuer identifies the complete file as a Mirai payload. The individual capture date is 2026-12-09. Match the full SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2086268/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Direct publisher-hosted contributor statement and exact SHA-256 in the record title",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09",
+          "detail": "The contributor identifies this exact whole-file SHA-256 as a captured Mirai payload on 2026-12-09.",
+          "window": "48h"
+        },
+        "source_id": "2086268"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with the exact digest, signature and first observation in UTC",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T13:27:24Z",
+          "detail": "The UTC payload row matches this whole-file SHA-256 and the Mirai signature in the individual capture record.",
+          "window": "48h"
+        },
+        "source_id": "fe2e8046d565417af4d777defab8945660c0f0a4482e0cf74dd2b98e637b96eb"
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegro.o89042.sbs",
+    "ioc_type": "url",
+    "original_ioc": "http://allegro.o89042.sbs",
+    "hunt_ioc": "http://allegro.o89042.sbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Verified phishing URL",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank",
+      "CERT Polska"
+    ],
+    "source_article": [
+      "Verified online phishing record",
+      "Current domain warning register"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv",
+      "https://hole.cert.pl/domains/v2/domains.json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank verified this exact URL on 2026-12-08. The verified-online export checked at 05:09 UTC listed this address as online with the stated verification time. Match the full URL. Report 9571614. The 06:09 UTC export confirmed the same exact URL and verification time. CERT Polska listed the exact hostname on 2026-12-08. Register entry 743871.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV, matched by exact report ID and URL",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-08T14:21:44Z",
+          "detail": "This report ID is linked to the exact URL, a verified verdict, an online flag and the stated verification timestamp.",
+          "window": "48h"
+        },
+        "source_id": "9571614"
+      },
+      {
+        "organization": "CERT Polska",
+        "article_title": "Current domain warning register",
+        "url": "https://hole.cert.pl/domains/v2/domains.json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Issuer-hosted warning register filtered to undeleted entries",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [
+          "CERT Polska listed the exact hostname on 2026-12-08. Register entry 743871."
+        ],
+        "source_id": "743871"
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegrolokalnie.o89042.sbs",
+    "ioc_type": "url",
+    "original_ioc": "http://allegrolokalnie.o89042.sbs",
+    "hunt_ioc": "http://allegrolokalnie.o89042.sbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Verified phishing URL",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank",
+      "CERT Polska"
+    ],
+    "source_article": [
+      "Verified online phishing record",
+      "Current domain warning register"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv",
+      "https://hole.cert.pl/domains/v2/domains.json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank verified this exact URL on 2026-12-08. The verified-online export checked at 05:09 UTC listed this address as online with the stated verification time. Match the full URL. Report 9571615. The 06:09 UTC export confirmed the same exact URL and verification time. CERT Polska listed the exact hostname on 2026-12-08. Register entry 743869.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV, matched by exact report ID and URL",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-08T14:21:44Z",
+          "detail": "This report ID is linked to the exact URL, a verified verdict, an online flag and the stated verification timestamp.",
+          "window": "48h"
+        },
+        "source_id": "9571615"
+      },
+      {
+        "organization": "CERT Polska",
+        "article_title": "Current domain warning register",
+        "url": "https://hole.cert.pl/domains/v2/domains.json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Issuer-hosted warning register filtered to undeleted entries",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [
+          "CERT Polska listed the exact hostname on 2026-12-08. Register entry 743869."
+        ],
+        "source_id": "743869"
+      }
+    ]
+  },
+  {
+    "ioc": "http://allegrolokalnie.pl7739.click",
+    "ioc_type": "url",
+    "original_ioc": "http://allegrolokalnie.pl7739.click",
+    "hunt_ioc": "http://allegrolokalnie.pl7739.click",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Verified phishing URL",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank",
+      "CERT Polska"
+    ],
+    "source_article": [
+      "Verified online phishing record",
+      "Current domain warning register"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv",
+      "https://hole.cert.pl/domains/v2/domains.json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank verified this exact URL on 2026-12-09. The verified-online export checked at 05:09 UTC listed this address as online with the stated verification time. Match the full URL. Report 9572004. The 06:09 UTC export confirmed the same exact URL and verification time. CERT Polska listed the exact hostname on 2026-12-09. Register entry 745271.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV, matched by exact report ID and URL",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T07:31:33Z",
+          "detail": "This report ID is linked to the exact URL, a verified verdict, an online flag and the stated verification timestamp.",
+          "window": "48h"
+        },
+        "source_id": "9572004"
+      },
+      {
+        "organization": "CERT Polska",
+        "article_title": "Current domain warning register",
+        "url": "https://hole.cert.pl/domains/v2/domains.json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Issuer-hosted warning register filtered to undeleted entries",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [
+          "CERT Polska listed the exact hostname on 2026-12-09. Register entry 745271."
+        ],
+        "source_id": "745271"
+      }
+    ]
+  },
+  {
+    "ioc": "http://olx.o89042.sbs",
+    "ioc_type": "url",
+    "original_ioc": "http://olx.o89042.sbs",
+    "hunt_ioc": "http://olx.o89042.sbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Verified phishing URL",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank",
+      "CERT Polska"
+    ],
+    "source_article": [
+      "Verified online phishing record",
+      "Current domain warning register"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv",
+      "https://hole.cert.pl/domains/v2/domains.json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank verified this exact URL on 2026-12-08. The verified-online export checked at 05:09 UTC listed this address as online with the stated verification time. Match the full URL. Report 9571622. The 06:09 UTC export confirmed the same exact URL and verification time. CERT Polska listed the exact hostname on 2026-12-08. Register entry 743866.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV, matched by exact report ID and URL",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-08T14:41:33Z",
+          "detail": "This report ID is linked to the exact URL, a verified verdict, an online flag and the stated verification timestamp.",
+          "window": "48h"
+        },
+        "source_id": "9571622"
+      },
+      {
+        "organization": "CERT Polska",
+        "article_title": "Current domain warning register",
+        "url": "https://hole.cert.pl/domains/v2/domains.json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Issuer-hosted warning register filtered to undeleted entries",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [
+          "CERT Polska listed the exact hostname on 2026-12-08. Register entry 743866."
+        ],
+        "source_id": "743866"
+      }
+    ]
+  },
+  {
+    "ioc": "https://allegro.pl-oferta712205.sbs",
+    "ioc_type": "url",
+    "original_ioc": "https://allegro.pl-oferta712205.sbs",
+    "hunt_ioc": "https://allegro.pl-oferta712205.sbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Verified phishing URL",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank",
+      "CERT Polska"
+    ],
+    "source_article": [
+      "Verified online phishing record",
+      "Current domain warning register"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv",
+      "https://hole.cert.pl/domains/v2/domains.json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank verified this exact URL on 2026-12-09. The verified-online export checked at 05:09 UTC listed this address as online with the stated verification time. Match the full URL. Report 9572446. The 06:09 UTC export confirmed the same exact URL and verification time. CERT Polska listed the exact hostname on 2026-12-09. Register entry 747045.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV, matched by exact report ID and URL",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T21:01:55Z",
+          "detail": "This report ID is linked to the exact URL, a verified verdict, an online flag and the stated verification timestamp.",
+          "window": "48h"
+        },
+        "source_id": "9572446"
+      },
+      {
+        "organization": "CERT Polska",
+        "article_title": "Current domain warning register",
+        "url": "https://hole.cert.pl/domains/v2/domains.json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Issuer-hosted warning register filtered to undeleted entries",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [
+          "CERT Polska listed the exact hostname on 2026-12-09. Register entry 747045."
+        ],
+        "source_id": "747045"
+      }
+    ]
+  },
+  {
+    "ioc": "https://allegrolokalnie.pl-oferta712205.sbs",
+    "ioc_type": "url",
+    "original_ioc": "https://allegrolokalnie.pl-oferta712205.sbs",
+    "hunt_ioc": "https://allegrolokalnie.pl-oferta712205.sbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Verified phishing URL",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank",
+      "CERT Polska"
+    ],
+    "source_article": [
+      "Verified online phishing record",
+      "Current domain warning register"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv",
+      "https://hole.cert.pl/domains/v2/domains.json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank verified this exact URL on 2026-12-09. The verified-online export checked at 05:09 UTC listed this address as online with the stated verification time. Match the full URL. Report 9572448. The 06:09 UTC export confirmed the same exact URL and verification time. CERT Polska listed the exact hostname on 2026-12-09. Register entry 747043.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV, matched by exact report ID and URL",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T21:01:55Z",
+          "detail": "This report ID is linked to the exact URL, a verified verdict, an online flag and the stated verification timestamp.",
+          "window": "48h"
+        },
+        "source_id": "9572448"
+      },
+      {
+        "organization": "CERT Polska",
+        "article_title": "Current domain warning register",
+        "url": "https://hole.cert.pl/domains/v2/domains.json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Issuer-hosted warning register filtered to undeleted entries",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [
+          "CERT Polska listed the exact hostname on 2026-12-09. Register entry 747043."
+        ],
+        "source_id": "747043"
+      }
+    ]
+  },
+  {
+    "ioc": "https://gov-pt.lol/",
+    "ioc_type": "url",
+    "original_ioc": "https://gov-pt.lol/",
+    "hunt_ioc": "https://gov-pt.lol/",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Verified phishing URL",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank"
+    ],
+    "source_article": [
+      "Verified online phishing record"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-10T06:16:02Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank verified this exact URL on 2026-12-09. The verified-online export checked at 05:09 UTC listed this address as online with the stated verification time. Match the full URL. Report 9572085. The 06:09 UTC export confirmed the same exact URL and verification time.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV, matched by exact report ID and URL",
+        "collection_start": "2026-12-10T05:03:49Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-09T10:51:48Z",
+          "detail": "This report ID is linked to the exact URL, a verified verdict, an online flag and the stated verification timestamp.",
+          "window": "48h"
+        },
+        "source_id": "9572085"
+      }
+    ]
+  }
+]
