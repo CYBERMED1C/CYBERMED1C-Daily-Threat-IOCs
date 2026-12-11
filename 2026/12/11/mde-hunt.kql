@@ -1,0 +1,29 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-11
+// Requires Microsoft Defender for Endpoint telemetry and the tables below.
+// Exact hostname/full-URL scope; no parent-domain or substring expansion.
+// IPIOCs have reviewed destination roles; SourceIPIOCs are observed SSH attacker peers.
+// SSH source matches require the remote peer, TCP transport and local port 22.
+// SHA256 and non-executable file hashes may be absent from endpoint telemetry.
+// Generated and statically reviewed; not executed in a live Defender tenant.
+let URLIOCs = dynamic(["https://allegro.authorization-payment.sbs", "https://allegrolokalnie.authorization-payment.sbs", "https://allegrolokalnie.ogloszenie.top"]);
+let SHA256IOCs = dynamic(["52579605c381d1b9495d09883ff49f566dcc24a7fd07c5d9bd04c6ea54f5fc3f", "64d8ece263b6797df17486c5ea5f0a08848d12ce7ba7652a710b699f5c61abb0", "95b1bdcb4af3fece098e382e7a9ed476214a977997cd4fcf0c10f49e11ea5a3a", "9919b152361283ef20e19acdb17b7fa2831c89cecb8f0b38607dda84fcc72073", "aa7d04e4d1e18d50878f79d17c1858f51ac5df51aff6f9fec472a75d5d5a4bfc", "c30db997a89d9f87e3e1ff4ee0f4cc94deb5d07147e612e60871a9406a1d89ca"]);
+union
+(
+DeviceNetworkEvents
+| where Timestamp >= ago(30d)
+| where RemoteUrl in (URLIOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Network", RemoteIP, RemoteUrl, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256, SHA1 = InitiatingProcessSHA1, MD5 = InitiatingProcessMD5
+),
+(
+DeviceFileEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "File", RemoteIP = FileOriginIP, RemoteUrl = FileOriginUrl, FileName, SHA256, SHA1, MD5
+),
+(
+DeviceProcessEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Process", RemoteIP = "", RemoteUrl = "", FileName, SHA256, SHA1, MD5
+)
+| top 500 by Timestamp desc

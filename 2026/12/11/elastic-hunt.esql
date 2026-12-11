@@ -1,0 +1,15 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-11
+// Requires compatible ECS-mapped logs-* indexes and all fields used by WHERE.
+// Narrow FROM or adapt mappings if fields are absent, multivalued or conflict.
+// Exact hostnames and full URLs; no parent-domain or substring expansion.
+// Only reviewed destination-role IPs map to destination.ip.
+// SSH source matches require source.ip, destination.port 22 and TCP network.transport.
+// Generated and statically reviewed; not executed against a live Elastic cluster.
+FROM logs-*
+| WHERE @timestamp >= NOW() - 30 DAYS
+| WHERE url.full IN ("https://allegro.authorization-payment.sbs", "https://allegrolokalnie.authorization-payment.sbs", "https://allegrolokalnie.ogloszenie.top")
+    OR TO_LOWER(file.hash.sha256) IN ("52579605c381d1b9495d09883ff49f566dcc24a7fd07c5d9bd04c6ea54f5fc3f", "64d8ece263b6797df17486c5ea5f0a08848d12ce7ba7652a710b699f5c61abb0", "95b1bdcb4af3fece098e382e7a9ed476214a977997cd4fcf0c10f49e11ea5a3a", "9919b152361283ef20e19acdb17b7fa2831c89cecb8f0b38607dda84fcc72073", "aa7d04e4d1e18d50878f79d17c1858f51ac5df51aff6f9fec472a75d5d5a4bfc", "c30db997a89d9f87e3e1ff4ee0f4cc94deb5d07147e612e60871a9406a1d89ca")
+    OR TO_LOWER(process.hash.sha256) IN ("52579605c381d1b9495d09883ff49f566dcc24a7fd07c5d9bd04c6ea54f5fc3f", "64d8ece263b6797df17486c5ea5f0a08848d12ce7ba7652a710b699f5c61abb0", "95b1bdcb4af3fece098e382e7a9ed476214a977997cd4fcf0c10f49e11ea5a3a", "9919b152361283ef20e19acdb17b7fa2831c89cecb8f0b38607dda84fcc72073", "aa7d04e4d1e18d50878f79d17c1858f51ac5df51aff6f9fec472a75d5d5a4bfc", "c30db997a89d9f87e3e1ff4ee0f4cc94deb5d07147e612e60871a9406a1d89ca")
+| KEEP @timestamp, host.*, event.*, destination.*, dns.*, url.*, file.*, process.*
+| SORT @timestamp DESC
+| LIMIT 500

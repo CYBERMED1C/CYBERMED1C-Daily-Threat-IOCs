@@ -1,0 +1,531 @@
+[
+  {
+    "ioc": "52579605c381d1b9495d09883ff49f566dcc24a7fd07c5d9bd04c6ea54f5fc3f",
+    "ioc_type": "sha256",
+    "original_ioc": "52579605c381d1b9495d09883ff49f566dcc24a7fd07c5d9bd04c6ea54f5fc3f",
+    "hunt_ioc": "52579605c381d1b9495d09883ff49f566dcc24a7fd07c5d9bd04c6ea54f5fc3f",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Compromised Python package release",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "SafeDep"
+    ],
+    "source_article": [
+      "Compromised zotero-mcp-server release"
+    ],
+    "source_url": [
+      "https://safedep.io/blog/zotero-mcp-server-pypi-compromise"
+    ],
+    "article_published_date": [
+      "2026-12-10"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-11T15:09:20Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The wheel distributed for compromised zotero-mcp-server 0.18.1 has this exact SHA-256. A hash match identifies the package artifact. Execution requires separate endpoint evidence.",
+    "sources": [
+      {
+        "organization": "SafeDep",
+        "article_title": "Compromised zotero-mcp-server release",
+        "url": "https://safedep.io/blog/zotero-mcp-server-pypi-compromise",
+        "published_at": "2026-12-10",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original UTC release timeline and the two-row PyPI artifact table",
+        "collection_start": "2026-12-11T13:57:52Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-10T17:06:00Z",
+          "detail": "The timeline records publication of compromised version 0.18.1 to PyPI at 17:06 UTC on December 10. The PyPI package table identifies this exact wheel by its whole-file SHA-256.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "64d8ece263b6797df17486c5ea5f0a08848d12ce7ba7652a710b699f5c61abb0",
+    "ioc_type": "sha256",
+    "original_ioc": "64d8ece263b6797df17486c5ea5f0a08848d12ce7ba7652a710b699f5c61abb0",
+    "hunt_ioc": "64d8ece263b6797df17486c5ea5f0a08848d12ce7ba7652a710b699f5c61abb0",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AsyncRAT payload",
+    "malware_family": "AsyncRAT",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox"
+    ],
+    "source_article": [
+      "Dated whole-file capture"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2090706/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-11T15:09:20Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The capture statement names this whole-file SHA-256, the AsyncRAT file classification and the capture date 2026-12-11. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2090706/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual contributor capture statement and exact digest in the publisher record title",
+        "collection_start": "2026-12-11T13:57:52Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-11",
+          "detail": "The capture statement names this whole-file SHA-256, the AsyncRAT file classification and the capture date 2026-12-11.",
+          "window": "48h"
+        },
+        "source_id": "2090706"
+      }
+    ]
+  },
+  {
+    "ioc": "95b1bdcb4af3fece098e382e7a9ed476214a977997cd4fcf0c10f49e11ea5a3a",
+    "ioc_type": "sha256",
+    "original_ioc": "95b1bdcb4af3fece098e382e7a9ed476214a977997cd4fcf0c10f49e11ea5a3a",
+    "hunt_ioc": "95b1bdcb4af3fece098e382e7a9ed476214a977997cd4fcf0c10f49e11ea5a3a",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4184115/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-11T15:09:20Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-11T06:39:10Z. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4184115/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-11T13:57:52Z",
+        "discovery_context": [
+          "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-10."
+        ],
+        "source_id": "4184115"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-11T13:57:52Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-11T06:39:10Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-11T06:39:10Z.",
+          "window": "48h"
+        },
+        "source_id": "95b1bdcb4af3fece098e382e7a9ed476214a977997cd4fcf0c10f49e11ea5a3a"
+      }
+    ]
+  },
+  {
+    "ioc": "9919b152361283ef20e19acdb17b7fa2831c89cecb8f0b38607dda84fcc72073",
+    "ioc_type": "sha256",
+    "original_ioc": "9919b152361283ef20e19acdb17b7fa2831c89cecb8f0b38607dda84fcc72073",
+    "hunt_ioc": "9919b152361283ef20e19acdb17b7fa2831c89cecb8f0b38607dda84fcc72073",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "njrat payload",
+    "malware_family": "njrat",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2089635/",
+      "https://urlhaus.abuse.ch/browse/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-11T15:09:20Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The payload table lists this exact njrat file digest with a Firstseen (UTC) timestamp of 2026-12-10T16:27:16Z. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2089635/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Individual contributor capture statement and exact digest in the publisher record title",
+        "collection_start": "2026-12-11T13:57:52Z",
+        "discovery_context": [
+          "The capture statement names this whole-file SHA-256, the njrat file classification and the capture date 2026-12-10."
+        ],
+        "source_id": "2089635"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-11T13:57:52Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-10T16:27:16Z",
+          "detail": "The payload table lists this exact njrat file digest with a Firstseen (UTC) timestamp of 2026-12-10T16:27:16Z.",
+          "window": "48h"
+        },
+        "source_id": "9919b152361283ef20e19acdb17b7fa2831c89cecb8f0b38607dda84fcc72073"
+      }
+    ]
+  },
+  {
+    "ioc": "aa7d04e4d1e18d50878f79d17c1858f51ac5df51aff6f9fec472a75d5d5a4bfc",
+    "ioc_type": "sha256",
+    "original_ioc": "aa7d04e4d1e18d50878f79d17c1858f51ac5df51aff6f9fec472a75d5d5a4bfc",
+    "hunt_ioc": "aa7d04e4d1e18d50878f79d17c1858f51ac5df51aff6f9fec472a75d5d5a4bfc",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AsyncRAT payload",
+    "malware_family": "AsyncRAT",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox"
+    ],
+    "source_article": [
+      "Dated whole-file capture"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2090707/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-11T15:09:20Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The capture statement names this whole-file SHA-256, the AsyncRAT file classification and the capture date 2026-12-11. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2090707/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual contributor capture statement and exact digest in the publisher record title",
+        "collection_start": "2026-12-11T13:57:52Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-11",
+          "detail": "The capture statement names this whole-file SHA-256, the AsyncRAT file classification and the capture date 2026-12-11.",
+          "window": "48h"
+        },
+        "source_id": "2090707"
+      }
+    ]
+  },
+  {
+    "ioc": "c30db997a89d9f87e3e1ff4ee0f4cc94deb5d07147e612e60871a9406a1d89ca",
+    "ioc_type": "sha256",
+    "original_ioc": "c30db997a89d9f87e3e1ff4ee0f4cc94deb5d07147e612e60871a9406a1d89ca",
+    "hunt_ioc": "c30db997a89d9f87e3e1ff4ee0f4cc94deb5d07147e612e60871a9406a1d89ca",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Compromised Python package release",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "SafeDep"
+    ],
+    "source_article": [
+      "Compromised zotero-mcp-server release"
+    ],
+    "source_url": [
+      "https://safedep.io/blog/zotero-mcp-server-pypi-compromise"
+    ],
+    "article_published_date": [
+      "2026-12-10"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-11T15:09:20Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The source archive distributed for compromised zotero-mcp-server 0.18.1 has this exact SHA-256. A hash match identifies the package artifact. Execution requires separate endpoint evidence.",
+    "sources": [
+      {
+        "organization": "SafeDep",
+        "article_title": "Compromised zotero-mcp-server release",
+        "url": "https://safedep.io/blog/zotero-mcp-server-pypi-compromise",
+        "published_at": "2026-12-10",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Original UTC release timeline and the two-row PyPI artifact table",
+        "collection_start": "2026-12-11T13:57:52Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-10T17:06:00Z",
+          "detail": "The timeline records publication of compromised version 0.18.1 to PyPI at 17:06 UTC on December 10. The PyPI package table identifies this exact source archive by its whole-file SHA-256.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://allegro.authorization-payment.sbs",
+    "ioc_type": "url",
+    "original_ioc": "https://allegro.authorization-payment.sbs",
+    "hunt_ioc": "https://allegro.authorization-payment.sbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Verified phishing URL",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank",
+      "CERT Polska"
+    ],
+    "source_article": [
+      "Verified online phishing record",
+      "Current domain warning register"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv",
+      "https://hole.cert.pl/domains/v2/domains.json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-11T15:09:20Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank verified this exact URL on 2026-12-11. The verified-online export checked at 14:00 UTC listed this address as online with the stated verification time. Match the full URL. Report 9573160. The 15:00 UTC export confirmed the same exact URL and verification time. CERT Polska listed the exact hostname on 2026-12-10. Register entry 748227.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV, matched by exact report ID and URL",
+        "collection_start": "2026-12-11T13:57:52Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-11T01:21:46Z",
+          "detail": "This report ID is linked to the exact URL, a verified verdict, an online flag and the stated verification timestamp.",
+          "window": "48h"
+        },
+        "source_id": "9573160"
+      },
+      {
+        "organization": "CERT Polska",
+        "article_title": "Current domain warning register",
+        "url": "https://hole.cert.pl/domains/v2/domains.json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Issuer-hosted warning register filtered to undeleted entries",
+        "collection_start": "2026-12-11T13:57:52Z",
+        "discovery_context": [
+          "CERT Polska listed the exact hostname on 2026-12-10. Register entry 748227."
+        ],
+        "source_id": "748227"
+      }
+    ]
+  },
+  {
+    "ioc": "https://allegrolokalnie.authorization-payment.sbs",
+    "ioc_type": "url",
+    "original_ioc": "https://allegrolokalnie.authorization-payment.sbs",
+    "hunt_ioc": "https://allegrolokalnie.authorization-payment.sbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Verified phishing URL",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank",
+      "CERT Polska"
+    ],
+    "source_article": [
+      "Verified online phishing record",
+      "Current domain warning register"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv",
+      "https://hole.cert.pl/domains/v2/domains.json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-11T15:09:20Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank verified this exact URL on 2026-12-11. The verified-online export checked at 14:00 UTC listed this address as online with the stated verification time. Match the full URL. Report 9573162. The 15:00 UTC export confirmed the same exact URL and verification time. CERT Polska listed the exact hostname on 2026-12-10. Register entry 748224.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV, matched by exact report ID and URL",
+        "collection_start": "2026-12-11T13:57:52Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-11T01:21:46Z",
+          "detail": "This report ID is linked to the exact URL, a verified verdict, an online flag and the stated verification timestamp.",
+          "window": "48h"
+        },
+        "source_id": "9573162"
+      },
+      {
+        "organization": "CERT Polska",
+        "article_title": "Current domain warning register",
+        "url": "https://hole.cert.pl/domains/v2/domains.json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Issuer-hosted warning register filtered to undeleted entries",
+        "collection_start": "2026-12-11T13:57:52Z",
+        "discovery_context": [
+          "CERT Polska listed the exact hostname on 2026-12-10. Register entry 748224."
+        ],
+        "source_id": "748224"
+      }
+    ]
+  },
+  {
+    "ioc": "https://allegrolokalnie.ogloszenie.top",
+    "ioc_type": "url",
+    "original_ioc": "https://allegrolokalnie.ogloszenie.top",
+    "hunt_ioc": "https://allegrolokalnie.ogloszenie.top",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Verified phishing URL",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PhishTank",
+      "CERT Polska"
+    ],
+    "source_article": [
+      "Verified online phishing record",
+      "Current domain warning register"
+    ],
+    "source_url": [
+      "https://data.phishtank.com/data/online-valid.csv",
+      "https://hole.cert.pl/domains/v2/domains.json"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-11T15:09:20Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PhishTank verified this exact URL on 2026-12-10. The verified-online export checked at 14:00 UTC listed this address as online with the stated verification time. Match the full URL. Report 9573114. The 15:00 UTC export confirmed the same exact URL and verification time. CERT Polska listed the exact hostname on 2026-12-10. Register entry 748090.",
+    "sources": [
+      {
+        "organization": "PhishTank",
+        "article_title": "Verified online phishing record",
+        "url": "https://data.phishtank.com/data/online-valid.csv",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher-hosted verified-online CSV, matched by exact report ID and URL",
+        "collection_start": "2026-12-11T13:57:52Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-10T21:52:35Z",
+          "detail": "This report ID is linked to the exact URL, a verified verdict, an online flag and the stated verification timestamp.",
+          "window": "48h"
+        },
+        "source_id": "9573114"
+      },
+      {
+        "organization": "CERT Polska",
+        "article_title": "Current domain warning register",
+        "url": "https://hole.cert.pl/domains/v2/domains.json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Issuer-hosted warning register filtered to undeleted entries",
+        "collection_start": "2026-12-11T13:57:52Z",
+        "discovery_context": [
+          "CERT Polska listed the exact hostname on 2026-12-10. Register entry 748090."
+        ],
+        "source_id": "748090"
+      }
+    ]
+  }
+]

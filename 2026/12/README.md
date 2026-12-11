@@ -11,5 +11,6 @@
 - [08 — December 8, 2026](08/)
 - [09 — December 9, 2026](09/)
 - [10 — December 10, 2026](10/)
+- [11 — December 11, 2026](11/)
 
 [2026 archive](../README.md)
