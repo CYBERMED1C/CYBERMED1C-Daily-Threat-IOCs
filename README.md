@@ -10,13 +10,13 @@ Public threat intelligence from **CYBERMEDIC** for defensive investigations.
 <!-- CYBERMEDIC-LIVE-STATUS:START -->
 ## Latest IOCs
 
-**December 12, 2026**
+**December 13, 2026**
 
-- [Daily report](2026/12/12/12-12-26-iocs.md)
-- [IOC data (CSV)](2026/12/12/12-12-26-iocs.csv)
-- [IOC data (JSON)](2026/12/12/12-12-26-iocs.json)
-- [Microsoft Defender XDR hunt (KQL)](2026/12/12/mde-hunt.kql)
-- [Elastic Security hunt (ES|QL)](2026/12/12/elastic-hunt.esql)
+- [Daily report](2026/12/13/12-13-26-iocs.md)
+- [IOC data (CSV)](2026/12/13/12-13-26-iocs.csv)
+- [IOC data (JSON)](2026/12/13/12-13-26-iocs.json)
+- [Microsoft Defender XDR hunt (KQL)](2026/12/13/mde-hunt.kql)
+- [Elastic Security hunt (ES|QL)](2026/12/13/elastic-hunt.esql)
 <!-- CYBERMEDIC-LIVE-STATUS:END -->
 
 ## Overview

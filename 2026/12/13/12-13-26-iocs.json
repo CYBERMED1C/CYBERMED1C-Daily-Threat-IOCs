@@ -1,0 +1,4219 @@
+[
+  {
+    "ioc": "35.234.136.205",
+    "ioc_type": "ip",
+    "original_ioc": "35.234.136.205",
+    "hunt_ioc": "35.234.136.205",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Inbound SSH activity",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blocklist.de",
+      "SANS Internet Storm Center",
+      "Google Cloud",
+      "GreyNoise"
+    ],
+    "source_article": [
+      "Blocked SSH source event",
+      "Source-specific port history",
+      "Published cloud service prefixes",
+      "Community source reputation"
+    ],
+    "source_url": [
+      "https://www.blocklist.de/en/view.html?ip=35.234.136.205",
+      "https://isc.sans.edu/api/ipdetails/35.234.136.205?json",
+      "https://www.gstatic.com/ipranges/cloud.json",
+      "https://api.greynoise.io/v3/community/35.234.136.205"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Blocklist.de recorded this attacker source in blocked SSH events on 2026-12-13. SANS observed it for TCP port 22 on 2026-12-12. Match inbound connections to local TCP port 22.",
+    "sources": [
+      {
+        "organization": "Blocklist.de",
+        "article_title": "Blocked SSH source event",
+        "url": "https://www.blocklist.de/en/view.html?ip=35.234.136.205",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher event table identifying the source and the blocked SSH service",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The source-specific Blocklist.de event table shows this address as the source of blocked SSH on 2026-12-13. The public cloud service range and separate TCP port 22 history confirm the narrow hunt scope.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": 22,
+        "observed_service": "SSH"
+      },
+      {
+        "organization": "SANS Internet Storm Center",
+        "article_title": "Source-specific port history",
+        "url": "https://isc.sans.edu/api/ipdetails/35.234.136.205?json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Existing public IP history matched to the same source and TCP port",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The independent source record lists TCP destination port 22 on 2026-12-12."
+        ]
+      },
+      {
+        "organization": "Google Cloud",
+        "article_title": "Published cloud service prefixes",
+        "url": "https://www.gstatic.com/ipranges/cloud.json",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public provider prefix data restricted to hosted compute services",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The source address fell within a provider-published hosted service prefix at the time of review."
+        ]
+      },
+      {
+        "organization": "GreyNoise",
+        "article_title": "Community source reputation",
+        "url": "https://api.greynoise.io/v3/community/35.234.136.205",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Existing public reputation fields for the exact hosted source",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The publisher classified the address as malicious and its known-business-service flag was false during this review."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "014e687f5e236426664663fbba965445114e40c97a3ce4cf714d97e581d76207",
+    "ioc_type": "sha256",
+    "original_ioc": "014e687f5e236426664663fbba965445114e40c97a3ce4cf714d97e581d76207",
+    "hunt_ioc": "014e687f5e236426664663fbba965445114e40c97a3ce4cf714d97e581d76207",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4187129/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/014e687f5e236426664663fbba965445114e40c97a3ce4cf714d97e581d76207/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T07:34:33Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4187129/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4187129"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T07:34:33Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T07:34:33Z.",
+          "window": "48h"
+        },
+        "source_id": "014e687f5e236426664663fbba965445114e40c97a3ce4cf714d97e581d76207"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/014e687f5e236426664663fbba965445114e40c97a3ce4cf714d97e581d76207/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "014e687f5e236426664663fbba965445114e40c97a3ce4cf714d97e581d76207",
+        "alternate_hashes": {
+          "md5": "ab48f9a455257507fa0742bc730ab4d0",
+          "sha1": "d20cd1d7e95adb35f210ff177f392bc86b3e845d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "087d9dc79725480959ee5d92f2d55a1a5dd1984da6088784b9b1e32a0ce76d90",
+    "ioc_type": "sha256",
+    "original_ioc": "087d9dc79725480959ee5d92f2d55a1a5dd1984da6088784b9b1e32a0ce76d90",
+    "hunt_ioc": "087d9dc79725480959ee5d92f2d55a1a5dd1984da6088784b9b1e32a0ce76d90",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186086/",
+      "https://urlhaus.abuse.ch/browse/page/2/",
+      "https://bazaar.abuse.ch/sample/087d9dc79725480959ee5d92f2d55a1a5dd1984da6088784b9b1e32a0ce76d90/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T13:46:15Z. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186086/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-12."
+        ],
+        "source_id": "4186086"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/page/2/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T13:46:15Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T13:46:15Z.",
+          "window": "48h"
+        },
+        "source_id": "087d9dc79725480959ee5d92f2d55a1a5dd1984da6088784b9b1e32a0ce76d90"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/087d9dc79725480959ee5d92f2d55a1a5dd1984da6088784b9b1e32a0ce76d90/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "087d9dc79725480959ee5d92f2d55a1a5dd1984da6088784b9b1e32a0ce76d90",
+        "alternate_hashes": {
+          "md5": "2c091a50b9e1ea4b7b966a3001c141be",
+          "sha1": "bc3efdd00e03b597ce8693234ee36707bc8eb29b"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "0df8ee7e72ca4d6041c52c6731b67a4ea8fc7372b7873882f47446755ea240bd",
+    "ioc_type": "sha256",
+    "original_ioc": "0df8ee7e72ca4d6041c52c6731b67a4ea8fc7372b7873882f47446755ea240bd",
+    "hunt_ioc": "0df8ee7e72ca4d6041c52c6731b67a4ea8fc7372b7873882f47446755ea240bd",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186541/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/0df8ee7e72ca4d6041c52c6731b67a4ea8fc7372b7873882f47446755ea240bd/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T05:53:06Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186541/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4186541"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T05:53:06Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T05:53:06Z.",
+          "window": "48h"
+        },
+        "source_id": "0df8ee7e72ca4d6041c52c6731b67a4ea8fc7372b7873882f47446755ea240bd"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/0df8ee7e72ca4d6041c52c6731b67a4ea8fc7372b7873882f47446755ea240bd/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "0df8ee7e72ca4d6041c52c6731b67a4ea8fc7372b7873882f47446755ea240bd",
+        "alternate_hashes": {
+          "md5": "fbd4a57f7954c1f8e44550f1d3b2b9fd",
+          "sha1": "9b3019013cd4f99f34bf0bb589333547bf35b787"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "12c64e18523032ed4f94aa16c24741470bcf999264bae1ebac3c9e3afbf11034",
+    "ioc_type": "sha256",
+    "original_ioc": "12c64e18523032ed4f94aa16c24741470bcf999264bae1ebac3c9e3afbf11034",
+    "hunt_ioc": "12c64e18523032ed4f94aa16c24741470bcf999264bae1ebac3c9e3afbf11034",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2093733/",
+      "https://bazaar.abuse.ch/sample/12c64e18523032ed4f94aa16c24741470bcf999264bae1ebac3c9e3afbf11034/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The capture statement names this whole-file SHA-256, the Mirai file classification and the capture date 2026-12-13. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2093733/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual contributor capture statement and exact digest in the publisher record title",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The capture statement names this whole-file SHA-256, the Mirai file classification and the capture date 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "2093733"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/12c64e18523032ed4f94aa16c24741470bcf999264bae1ebac3c9e3afbf11034/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "12c64e18523032ed4f94aa16c24741470bcf999264bae1ebac3c9e3afbf11034",
+        "alternate_hashes": {
+          "md5": "50dcbfadb915e8d583e0b05d2b8b5047",
+          "sha1": "9f73fc5871211ebee6a17230d7f2184b33b772eb"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "1939c86f65e229bc589a620571216cff91e47e5b07a4992cfa9c9c3aa147c4a0",
+    "ioc_type": "sha256",
+    "original_ioc": "1939c86f65e229bc589a620571216cff91e47e5b07a4992cfa9c9c3aa147c4a0",
+    "hunt_ioc": "1939c86f65e229bc589a620571216cff91e47e5b07a4992cfa9c9c3aa147c4a0",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186089/",
+      "https://urlhaus.abuse.ch/browse/page/2/",
+      "https://bazaar.abuse.ch/sample/1939c86f65e229bc589a620571216cff91e47e5b07a4992cfa9c9c3aa147c4a0/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T13:46:15Z. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186089/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-12."
+        ],
+        "source_id": "4186089"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/page/2/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T13:46:15Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T13:46:15Z.",
+          "window": "48h"
+        },
+        "source_id": "1939c86f65e229bc589a620571216cff91e47e5b07a4992cfa9c9c3aa147c4a0"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/1939c86f65e229bc589a620571216cff91e47e5b07a4992cfa9c9c3aa147c4a0/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "1939c86f65e229bc589a620571216cff91e47e5b07a4992cfa9c9c3aa147c4a0",
+        "alternate_hashes": {
+          "md5": "5a6040b4561c5a1ba02402c822acd7b1",
+          "sha1": "bbb23e59058334cf4ada5f57548c2001f3491881"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "1b6834e4d66c96a4bdf02b6bdf479508d883604da0f2d7efb1ada9c6c9523ab3",
+    "ioc_type": "sha256",
+    "original_ioc": "1b6834e4d66c96a4bdf02b6bdf479508d883604da0f2d7efb1ada9c6c9523ab3",
+    "hunt_ioc": "1b6834e4d66c96a4bdf02b6bdf479508d883604da0f2d7efb1ada9c6c9523ab3",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186090/",
+      "https://urlhaus.abuse.ch/browse/page/2/",
+      "https://bazaar.abuse.ch/sample/1b6834e4d66c96a4bdf02b6bdf479508d883604da0f2d7efb1ada9c6c9523ab3/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T13:46:15Z. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186090/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-12."
+        ],
+        "source_id": "4186090"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/page/2/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T13:46:15Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T13:46:15Z.",
+          "window": "48h"
+        },
+        "source_id": "1b6834e4d66c96a4bdf02b6bdf479508d883604da0f2d7efb1ada9c6c9523ab3"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/1b6834e4d66c96a4bdf02b6bdf479508d883604da0f2d7efb1ada9c6c9523ab3/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "1b6834e4d66c96a4bdf02b6bdf479508d883604da0f2d7efb1ada9c6c9523ab3",
+        "alternate_hashes": {
+          "md5": "6c00b3e936ed99b4c13366fd1e058336",
+          "sha1": "0c2663fc2156d12b1ddcb777df65c87d2eb821b4"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "1fdbf83d28fa1ebed5a3d7fb879cf461b07a6acd645bc033fa185ce1fc032dde",
+    "ioc_type": "sha256",
+    "original_ioc": "1fdbf83d28fa1ebed5a3d7fb879cf461b07a6acd645bc033fa185ce1fc032dde",
+    "hunt_ioc": "1fdbf83d28fa1ebed5a3d7fb879cf461b07a6acd645bc033fa185ce1fc032dde",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4187118/",
+      "https://bazaar.abuse.ch/sample/1fdbf83d28fa1ebed5a3d7fb879cf461b07a6acd645bc033fa185ce1fc032dde/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4187118/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4187118"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/1fdbf83d28fa1ebed5a3d7fb879cf461b07a6acd645bc033fa185ce1fc032dde/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "1fdbf83d28fa1ebed5a3d7fb879cf461b07a6acd645bc033fa185ce1fc032dde",
+        "alternate_hashes": {
+          "md5": "9bad6b3c73600c8099b89dc9c0bc2f0a",
+          "sha1": "5dd2c995fe9d5fa289ae91e530090ff9b2238121"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "2e118cbad2c8ba3066f0eee2baf1820c25da4d57366202155c428e42ded5d9c2",
+    "ioc_type": "sha256",
+    "original_ioc": "2e118cbad2c8ba3066f0eee2baf1820c25da4d57366202155c428e42ded5d9c2",
+    "hunt_ioc": "2e118cbad2c8ba3066f0eee2baf1820c25da4d57366202155c428e42ded5d9c2",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4187169/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/2e118cbad2c8ba3066f0eee2baf1820c25da4d57366202155c428e42ded5d9c2/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T07:34:45Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4187169/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4187169"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T07:34:45Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T07:34:45Z.",
+          "window": "48h"
+        },
+        "source_id": "2e118cbad2c8ba3066f0eee2baf1820c25da4d57366202155c428e42ded5d9c2"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/2e118cbad2c8ba3066f0eee2baf1820c25da4d57366202155c428e42ded5d9c2/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "2e118cbad2c8ba3066f0eee2baf1820c25da4d57366202155c428e42ded5d9c2",
+        "alternate_hashes": {
+          "md5": "7909a143410856c70f49f792dad464db",
+          "sha1": "e5764429d5d825fa7516daeb07f2893d929d80dd"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "2f6eb9424e5d3a88c9d4184ed938214f3f25ec49af76b62d6cc73a6adf31a1ed",
+    "ioc_type": "sha256",
+    "original_ioc": "2f6eb9424e5d3a88c9d4184ed938214f3f25ec49af76b62d6cc73a6adf31a1ed",
+    "hunt_ioc": "2f6eb9424e5d3a88c9d4184ed938214f3f25ec49af76b62d6cc73a6adf31a1ed",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186064/",
+      "https://urlhaus.abuse.ch/browse/page/2/",
+      "https://bazaar.abuse.ch/sample/2f6eb9424e5d3a88c9d4184ed938214f3f25ec49af76b62d6cc73a6adf31a1ed/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T11:49:14Z. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186064/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-12."
+        ],
+        "source_id": "4186064"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/page/2/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T11:49:14Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T11:49:14Z.",
+          "window": "48h"
+        },
+        "source_id": "2f6eb9424e5d3a88c9d4184ed938214f3f25ec49af76b62d6cc73a6adf31a1ed"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/2f6eb9424e5d3a88c9d4184ed938214f3f25ec49af76b62d6cc73a6adf31a1ed/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "2f6eb9424e5d3a88c9d4184ed938214f3f25ec49af76b62d6cc73a6adf31a1ed",
+        "alternate_hashes": {
+          "md5": "405e4cbb84e92631752e668b18d67d67",
+          "sha1": "c39add9955a463e08a4ac818b6582106f8581309"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "322b90f10b37308962f48369bccfb08f99b24ce07f230c7b327a6d162c008b52",
+    "ioc_type": "sha256",
+    "original_ioc": "322b90f10b37308962f48369bccfb08f99b24ce07f230c7b327a6d162c008b52",
+    "hunt_ioc": "322b90f10b37308962f48369bccfb08f99b24ce07f230c7b327a6d162c008b52",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186063/",
+      "https://urlhaus.abuse.ch/browse/page/2/",
+      "https://bazaar.abuse.ch/sample/322b90f10b37308962f48369bccfb08f99b24ce07f230c7b327a6d162c008b52/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T11:49:14Z. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186063/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-12."
+        ],
+        "source_id": "4186063"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/page/2/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T11:49:14Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T11:49:14Z.",
+          "window": "48h"
+        },
+        "source_id": "322b90f10b37308962f48369bccfb08f99b24ce07f230c7b327a6d162c008b52"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/322b90f10b37308962f48369bccfb08f99b24ce07f230c7b327a6d162c008b52/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "322b90f10b37308962f48369bccfb08f99b24ce07f230c7b327a6d162c008b52",
+        "alternate_hashes": {
+          "md5": "f5ae9e5e47d433e62870bb9cf461a18f",
+          "sha1": "36592c7ee91c7e611e8a57c6d37c77a6910b3427"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "361661de3d9e1436f83737397a1366f866b12a4ee2fcfec277c12487019204f7",
+    "ioc_type": "sha256",
+    "original_ioc": "361661de3d9e1436f83737397a1366f866b12a4ee2fcfec277c12487019204f7",
+    "hunt_ioc": "361661de3d9e1436f83737397a1366f866b12a4ee2fcfec277c12487019204f7",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186094/",
+      "https://urlhaus.abuse.ch/browse/page/2/",
+      "https://bazaar.abuse.ch/sample/361661de3d9e1436f83737397a1366f866b12a4ee2fcfec277c12487019204f7/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T13:46:15Z. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186094/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-12."
+        ],
+        "source_id": "4186094"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/page/2/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T13:46:15Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T13:46:15Z.",
+          "window": "48h"
+        },
+        "source_id": "361661de3d9e1436f83737397a1366f866b12a4ee2fcfec277c12487019204f7"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/361661de3d9e1436f83737397a1366f866b12a4ee2fcfec277c12487019204f7/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "361661de3d9e1436f83737397a1366f866b12a4ee2fcfec277c12487019204f7",
+        "alternate_hashes": {
+          "md5": "18e0bb5297b1bfbe5363d9d0b4110b87",
+          "sha1": "b9c456945fc5e57fee012936371bd6d762d28635"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "392f0ded0b881cd98a3d33cf75c2612318a94f674d64bb0d1c73e665d65755ef",
+    "ioc_type": "sha256",
+    "original_ioc": "392f0ded0b881cd98a3d33cf75c2612318a94f674d64bb0d1c73e665d65755ef",
+    "hunt_ioc": "392f0ded0b881cd98a3d33cf75c2612318a94f674d64bb0d1c73e665d65755ef",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "PyPI installation-time credential theft",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PyPI",
+      "OpenSSF"
+    ],
+    "source_article": [
+      "Exact source-distribution upload",
+      "Malicious package advisory MAL-2026-21797"
+    ],
+    "source_url": [
+      "https://pypi.org/pypi",
+      "https://api.osv.dev/v1/vulns/MAL-2026-21797"
+    ],
+    "article_published_date": [
+      "",
+      "2026-12-12T22:37:21Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PyPI journal serial 45011197 records the source archive upload at 2026-12-12T22:20:36+00:00. MAL-2026-21797 identifies its whole-file SHA-256 and documents installation-time credential theft. Match the complete source archive in package caches or download telemetry.",
+    "sources": [
+      {
+        "organization": "PyPI",
+        "article_title": "Exact source-distribution upload",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Public changelog_since_serial response joined by numeric upload serial, affected version and exact archive filename",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T22:20:36+00:00",
+          "detail": "The PyPI file-add event at 2026-12-12T22:20:36+00:00 names the exact affected version and source archive. The package_integrity entry in MAL-2026-21797 supplies its whole-archive SHA-256.",
+          "window": "48h"
+        },
+        "source_id": "45011197"
+      },
+      {
+        "organization": "OpenSSF",
+        "article_title": "Malicious package advisory MAL-2026-21797",
+        "url": "https://api.osv.dev/v1/vulns/MAL-2026-21797",
+        "published_at": "2026-12-12T22:37:21Z",
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Version-scoped source advisory checked against the immutable OpenSSF record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The package_integrity field gives the complete source archive checksum. The advisory describes credential theft during installation."
+        ],
+        "source_id": "MAL-2026-21797",
+        "alternate_hashes": {
+          "md5": "88678822f4ddcbaa1154f8ebd79d39f9"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "46e56e1b47848c416ef5c748226141b8e347a111eb6275036c65478ffe3eed7d",
+    "ioc_type": "sha256",
+    "original_ioc": "46e56e1b47848c416ef5c748226141b8e347a111eb6275036c65478ffe3eed7d",
+    "hunt_ioc": "46e56e1b47848c416ef5c748226141b8e347a111eb6275036c65478ffe3eed7d",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186474/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/46e56e1b47848c416ef5c748226141b8e347a111eb6275036c65478ffe3eed7d/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T02:17:12Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186474/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4186474"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T02:17:12Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T02:17:12Z.",
+          "window": "48h"
+        },
+        "source_id": "46e56e1b47848c416ef5c748226141b8e347a111eb6275036c65478ffe3eed7d"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/46e56e1b47848c416ef5c748226141b8e347a111eb6275036c65478ffe3eed7d/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "46e56e1b47848c416ef5c748226141b8e347a111eb6275036c65478ffe3eed7d",
+        "alternate_hashes": {
+          "md5": "e21427d7f642631334c16b14b973d2ad",
+          "sha1": "0bb4dd785bac4e09654f94fc991694bd01b5740d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "4b1d7f0de492597d36c47cd32b73377e8267c0d56b25ff6684f5526541b647b4",
+    "ioc_type": "sha256",
+    "original_ioc": "4b1d7f0de492597d36c47cd32b73377e8267c0d56b25ff6684f5526541b647b4",
+    "hunt_ioc": "4b1d7f0de492597d36c47cd32b73377e8267c0d56b25ff6684f5526541b647b4",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186545/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/4b1d7f0de492597d36c47cd32b73377e8267c0d56b25ff6684f5526541b647b4/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T05:53:06Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186545/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4186545"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T05:53:06Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T05:53:06Z.",
+          "window": "48h"
+        },
+        "source_id": "4b1d7f0de492597d36c47cd32b73377e8267c0d56b25ff6684f5526541b647b4"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/4b1d7f0de492597d36c47cd32b73377e8267c0d56b25ff6684f5526541b647b4/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "4b1d7f0de492597d36c47cd32b73377e8267c0d56b25ff6684f5526541b647b4",
+        "alternate_hashes": {
+          "md5": "d2f59eba7cdbc948d5177d739aadcacf",
+          "sha1": "f5191efc82f1d316347850a512e9e0ea82e3e53d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "4b63667d2da77fef76d78d92da32e21a858adc0f3e9cb757131a53b70c71ca5c",
+    "ioc_type": "sha256",
+    "original_ioc": "4b63667d2da77fef76d78d92da32e21a858adc0f3e9cb757131a53b70c71ca5c",
+    "hunt_ioc": "4b63667d2da77fef76d78d92da32e21a858adc0f3e9cb757131a53b70c71ca5c",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186553/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/4b63667d2da77fef76d78d92da32e21a858adc0f3e9cb757131a53b70c71ca5c/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T05:54:11Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186553/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4186553"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T05:54:11Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T05:54:11Z.",
+          "window": "48h"
+        },
+        "source_id": "4b63667d2da77fef76d78d92da32e21a858adc0f3e9cb757131a53b70c71ca5c"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/4b63667d2da77fef76d78d92da32e21a858adc0f3e9cb757131a53b70c71ca5c/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "4b63667d2da77fef76d78d92da32e21a858adc0f3e9cb757131a53b70c71ca5c",
+        "alternate_hashes": {
+          "md5": "7543a669715e8b3f103866f13c3dac95",
+          "sha1": "57ebe1ad7c1fcf6da3ea3383f472aaab254c108d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "4e8ebf225c95b30591ce2b7726a69a326dc6c24550e7f2aedeaec34838445095",
+    "ioc_type": "sha256",
+    "original_ioc": "4e8ebf225c95b30591ce2b7726a69a326dc6c24550e7f2aedeaec34838445095",
+    "hunt_ioc": "4e8ebf225c95b30591ce2b7726a69a326dc6c24550e7f2aedeaec34838445095",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4187141/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/4e8ebf225c95b30591ce2b7726a69a326dc6c24550e7f2aedeaec34838445095/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T07:34:36Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4187141/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4187141"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T07:34:36Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T07:34:36Z.",
+          "window": "48h"
+        },
+        "source_id": "4e8ebf225c95b30591ce2b7726a69a326dc6c24550e7f2aedeaec34838445095"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/4e8ebf225c95b30591ce2b7726a69a326dc6c24550e7f2aedeaec34838445095/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "4e8ebf225c95b30591ce2b7726a69a326dc6c24550e7f2aedeaec34838445095",
+        "alternate_hashes": {
+          "md5": "383d48e5093e832bc16b2486922b618c",
+          "sha1": "9cd10444791ab8e19c0d7bbeab5ab571beae170b"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "4fe6aea0d6ade11a6b891d8fcaf573ee133ebc4880dd35c6289cdd154dae5388",
+    "ioc_type": "sha256",
+    "original_ioc": "4fe6aea0d6ade11a6b891d8fcaf573ee133ebc4880dd35c6289cdd154dae5388",
+    "hunt_ioc": "4fe6aea0d6ade11a6b891d8fcaf573ee133ebc4880dd35c6289cdd154dae5388",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186552/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/4fe6aea0d6ade11a6b891d8fcaf573ee133ebc4880dd35c6289cdd154dae5388/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T05:53:12Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186552/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4186552"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T05:53:12Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T05:53:12Z.",
+          "window": "48h"
+        },
+        "source_id": "4fe6aea0d6ade11a6b891d8fcaf573ee133ebc4880dd35c6289cdd154dae5388"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/4fe6aea0d6ade11a6b891d8fcaf573ee133ebc4880dd35c6289cdd154dae5388/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "4fe6aea0d6ade11a6b891d8fcaf573ee133ebc4880dd35c6289cdd154dae5388",
+        "alternate_hashes": {
+          "md5": "0b700e4e93b65c557e32e322b816aef5",
+          "sha1": "0f8dcc8e5382a5cfb9a0d58aa5d639e34bd9b18d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "530d7f4259a5af8f443b9e31277c7538d80aba2319d824af676288ee14468713",
+    "ioc_type": "sha256",
+    "original_ioc": "530d7f4259a5af8f443b9e31277c7538d80aba2319d824af676288ee14468713",
+    "hunt_ioc": "530d7f4259a5af8f443b9e31277c7538d80aba2319d824af676288ee14468713",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186549/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/530d7f4259a5af8f443b9e31277c7538d80aba2319d824af676288ee14468713/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T05:53:06Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186549/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4186549"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T05:53:06Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T05:53:06Z.",
+          "window": "48h"
+        },
+        "source_id": "530d7f4259a5af8f443b9e31277c7538d80aba2319d824af676288ee14468713"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/530d7f4259a5af8f443b9e31277c7538d80aba2319d824af676288ee14468713/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "530d7f4259a5af8f443b9e31277c7538d80aba2319d824af676288ee14468713",
+        "alternate_hashes": {
+          "md5": "eb41f75f5eb997d698fa9904ecaacaf8",
+          "sha1": "ebe8a12bb38745cf83e6136e5598684e36277475"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "59c8a81a2de9c5992b675df6a488291e79045b4535ec31ba4ce54c2940f7ea39",
+    "ioc_type": "sha256",
+    "original_ioc": "59c8a81a2de9c5992b675df6a488291e79045b4535ec31ba4ce54c2940f7ea39",
+    "hunt_ioc": "59c8a81a2de9c5992b675df6a488291e79045b4535ec31ba4ce54c2940f7ea39",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4187120/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/59c8a81a2de9c5992b675df6a488291e79045b4535ec31ba4ce54c2940f7ea39/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T07:34:45Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4187120/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4187120"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T07:34:45Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T07:34:45Z.",
+          "window": "48h"
+        },
+        "source_id": "59c8a81a2de9c5992b675df6a488291e79045b4535ec31ba4ce54c2940f7ea39"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/59c8a81a2de9c5992b675df6a488291e79045b4535ec31ba4ce54c2940f7ea39/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "59c8a81a2de9c5992b675df6a488291e79045b4535ec31ba4ce54c2940f7ea39",
+        "alternate_hashes": {
+          "md5": "86e677875fe4edf903f2d136fead39bf",
+          "sha1": "946a360fd048b9d8f465ff4b6390968b820ac8be"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "5b8eed9be22f7d07cbec3ae3b4a143d9bbc1148a315b39559701ca8bc1a608de",
+    "ioc_type": "sha256",
+    "original_ioc": "5b8eed9be22f7d07cbec3ae3b4a143d9bbc1148a315b39559701ca8bc1a608de",
+    "hunt_ioc": "5b8eed9be22f7d07cbec3ae3b4a143d9bbc1148a315b39559701ca8bc1a608de",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186548/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/5b8eed9be22f7d07cbec3ae3b4a143d9bbc1148a315b39559701ca8bc1a608de/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T05:53:06Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186548/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4186548"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T05:53:06Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T05:53:06Z.",
+          "window": "48h"
+        },
+        "source_id": "5b8eed9be22f7d07cbec3ae3b4a143d9bbc1148a315b39559701ca8bc1a608de"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/5b8eed9be22f7d07cbec3ae3b4a143d9bbc1148a315b39559701ca8bc1a608de/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "5b8eed9be22f7d07cbec3ae3b4a143d9bbc1148a315b39559701ca8bc1a608de",
+        "alternate_hashes": {
+          "md5": "33524681ee4f94db6e96d77e55733e35",
+          "sha1": "34635129f07cf6dbf73b8592e816906fe8b9d4af"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "60b684249f1debc0631d9d6304f0cbd1c8194efeb29c8efeac1b4c0970cdcd5a",
+    "ioc_type": "sha256",
+    "original_ioc": "60b684249f1debc0631d9d6304f0cbd1c8194efeb29c8efeac1b4c0970cdcd5a",
+    "hunt_ioc": "60b684249f1debc0631d9d6304f0cbd1c8194efeb29c8efeac1b4c0970cdcd5a",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4187103/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/60b684249f1debc0631d9d6304f0cbd1c8194efeb29c8efeac1b4c0970cdcd5a/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T07:34:27Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4187103/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4187103"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T07:34:27Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T07:34:27Z.",
+          "window": "48h"
+        },
+        "source_id": "60b684249f1debc0631d9d6304f0cbd1c8194efeb29c8efeac1b4c0970cdcd5a"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/60b684249f1debc0631d9d6304f0cbd1c8194efeb29c8efeac1b4c0970cdcd5a/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "60b684249f1debc0631d9d6304f0cbd1c8194efeb29c8efeac1b4c0970cdcd5a",
+        "alternate_hashes": {
+          "md5": "fa8fa0800639eec39da59c1f14f9bdda",
+          "sha1": "14c506e7cc895a21554f029b7b0323287f803ef1"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "79d695a9eed13919815ab2529347c9273708b3ff648f275af8f315ff1fbbb458",
+    "ioc_type": "sha256",
+    "original_ioc": "79d695a9eed13919815ab2529347c9273708b3ff648f275af8f315ff1fbbb458",
+    "hunt_ioc": "79d695a9eed13919815ab2529347c9273708b3ff648f275af8f315ff1fbbb458",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186096/",
+      "https://urlhaus.abuse.ch/browse/page/2/",
+      "https://bazaar.abuse.ch/sample/79d695a9eed13919815ab2529347c9273708b3ff648f275af8f315ff1fbbb458/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T13:46:15Z. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186096/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-12."
+        ],
+        "source_id": "4186096"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/page/2/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T13:46:15Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T13:46:15Z.",
+          "window": "48h"
+        },
+        "source_id": "79d695a9eed13919815ab2529347c9273708b3ff648f275af8f315ff1fbbb458"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/79d695a9eed13919815ab2529347c9273708b3ff648f275af8f315ff1fbbb458/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "79d695a9eed13919815ab2529347c9273708b3ff648f275af8f315ff1fbbb458",
+        "alternate_hashes": {
+          "md5": "4e7b06176af84965a4be2536b498eb98",
+          "sha1": "785e880f7f8d8aae54f493183015dd3121a0f1e8"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "838146f0e6dff484a47266d819c3453ff82259ad07fb2f6a2e119ffff3c25ff2",
+    "ioc_type": "sha256",
+    "original_ioc": "838146f0e6dff484a47266d819c3453ff82259ad07fb2f6a2e119ffff3c25ff2",
+    "hunt_ioc": "838146f0e6dff484a47266d819c3453ff82259ad07fb2f6a2e119ffff3c25ff2",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4187140/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/838146f0e6dff484a47266d819c3453ff82259ad07fb2f6a2e119ffff3c25ff2/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T07:34:36Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4187140/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4187140"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T07:34:36Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T07:34:36Z.",
+          "window": "48h"
+        },
+        "source_id": "838146f0e6dff484a47266d819c3453ff82259ad07fb2f6a2e119ffff3c25ff2"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/838146f0e6dff484a47266d819c3453ff82259ad07fb2f6a2e119ffff3c25ff2/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "838146f0e6dff484a47266d819c3453ff82259ad07fb2f6a2e119ffff3c25ff2",
+        "alternate_hashes": {
+          "md5": "c88444c162ed5af961b0f65baa7d796b",
+          "sha1": "993c65252d8c235e9beedb3f7468ee8fdee472d1"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "9005b6068017b208eaf81cef70e07fdf3e02c866b5671c42d4b52115b4ac42b7",
+    "ioc_type": "sha256",
+    "original_ioc": "9005b6068017b208eaf81cef70e07fdf3e02c866b5671c42d4b52115b4ac42b7",
+    "hunt_ioc": "9005b6068017b208eaf81cef70e07fdf3e02c866b5671c42d4b52115b4ac42b7",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4187166/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/9005b6068017b208eaf81cef70e07fdf3e02c866b5671c42d4b52115b4ac42b7/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T07:34:45Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4187166/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4187166"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T07:34:45Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T07:34:45Z.",
+          "window": "48h"
+        },
+        "source_id": "9005b6068017b208eaf81cef70e07fdf3e02c866b5671c42d4b52115b4ac42b7"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/9005b6068017b208eaf81cef70e07fdf3e02c866b5671c42d4b52115b4ac42b7/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "9005b6068017b208eaf81cef70e07fdf3e02c866b5671c42d4b52115b4ac42b7",
+        "alternate_hashes": {
+          "md5": "8bd782b5f28a4be608e4cd6c4376e90b",
+          "sha1": "a6ccdae73e4c9724da055fa9b80e4ba850badc27"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "94b87be422d4b9fad09ce2a96c98c0ed26b4048ef4f1a30024ff1c9a7f945d5d",
+    "ioc_type": "sha256",
+    "original_ioc": "94b87be422d4b9fad09ce2a96c98c0ed26b4048ef4f1a30024ff1c9a7f945d5d",
+    "hunt_ioc": "94b87be422d4b9fad09ce2a96c98c0ed26b4048ef4f1a30024ff1c9a7f945d5d",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186550/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/94b87be422d4b9fad09ce2a96c98c0ed26b4048ef4f1a30024ff1c9a7f945d5d/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T05:53:12Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186550/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4186550"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T05:53:12Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T05:53:12Z.",
+          "window": "48h"
+        },
+        "source_id": "94b87be422d4b9fad09ce2a96c98c0ed26b4048ef4f1a30024ff1c9a7f945d5d"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/94b87be422d4b9fad09ce2a96c98c0ed26b4048ef4f1a30024ff1c9a7f945d5d/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "94b87be422d4b9fad09ce2a96c98c0ed26b4048ef4f1a30024ff1c9a7f945d5d",
+        "alternate_hashes": {
+          "md5": "2fdecec3c4141107b96746921abbd2a4",
+          "sha1": "1a3e3b9a677ac1abea4b356190b2ff3659794680"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "a0543bdc4d62d19003d0b6f28d1e8bf36a283e56eaa7abe5a535dfdd72a6fb61",
+    "ioc_type": "sha256",
+    "original_ioc": "a0543bdc4d62d19003d0b6f28d1e8bf36a283e56eaa7abe5a535dfdd72a6fb61",
+    "hunt_ioc": "a0543bdc4d62d19003d0b6f28d1e8bf36a283e56eaa7abe5a535dfdd72a6fb61",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186091/",
+      "https://urlhaus.abuse.ch/browse/page/2/",
+      "https://bazaar.abuse.ch/sample/a0543bdc4d62d19003d0b6f28d1e8bf36a283e56eaa7abe5a535dfdd72a6fb61/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T13:46:15Z. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186091/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-12."
+        ],
+        "source_id": "4186091"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/page/2/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T13:46:15Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T13:46:15Z.",
+          "window": "48h"
+        },
+        "source_id": "a0543bdc4d62d19003d0b6f28d1e8bf36a283e56eaa7abe5a535dfdd72a6fb61"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/a0543bdc4d62d19003d0b6f28d1e8bf36a283e56eaa7abe5a535dfdd72a6fb61/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "a0543bdc4d62d19003d0b6f28d1e8bf36a283e56eaa7abe5a535dfdd72a6fb61",
+        "alternate_hashes": {
+          "md5": "5108994bb6df85a07b0340b833f60809",
+          "sha1": "57698c89fa0e6de8690e2e2268b65baa75823170"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "a180dd0622e961a1a3eacfd2bb6903e7a1607579b9c9d99c389672f391e490e6",
+    "ioc_type": "sha256",
+    "original_ioc": "a180dd0622e961a1a3eacfd2bb6903e7a1607579b9c9d99c389672f391e490e6",
+    "hunt_ioc": "a180dd0622e961a1a3eacfd2bb6903e7a1607579b9c9d99c389672f391e490e6",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "SalatStealer payload",
+    "malware_family": "SalatStealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Individual payload delivery record",
+      "Individual payload delivery record",
+      "Individual payload delivery record",
+      "Individual payload delivery record",
+      "Individual payload delivery record",
+      "Individual payload delivery record",
+      "Individual payload delivery record",
+      "Payload observation by UTC date",
+      "Payload observation by UTC date",
+      "Payload observation by UTC date",
+      "Whole-file signature metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4190866/",
+      "https://urlhaus.abuse.ch/url/4190856/",
+      "https://urlhaus.abuse.ch/url/4190881/",
+      "https://urlhaus.abuse.ch/url/4190851/",
+      "https://urlhaus.abuse.ch/url/4190810/",
+      "https://urlhaus.abuse.ch/url/4190860/",
+      "https://urlhaus.abuse.ch/url/4189832/",
+      "https://urlhaus.abuse.ch/url/4190872/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://urlhaus.abuse.ch/browse/page/1/",
+      "https://urlhaus.abuse.ch/browse/page/2/",
+      "https://bazaar.abuse.ch/sample/a180dd0622e961a1a3eacfd2bb6903e7a1607579b9c9d99c389672f391e490e6/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact EXE file and the SalatStealer signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4190866/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact EXE file and the SalatStealer signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4190866"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4190856/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact EXE file and the SalatStealer signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4190856"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4190881/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact EXE file and the SalatStealer signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4190881"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4190851/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact EXE file and the SalatStealer signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4190851"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4190810/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact EXE file and the SalatStealer signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4190810"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4190860/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact EXE file and the SalatStealer signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4190860"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4189832/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact EXE file and the SalatStealer signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4189832"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4190872/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact EXE file and the SalatStealer signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4190872"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Payload observation by UTC date",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Exact file and signature across the publisher’s dated payload tables",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher table dates this exact SalatStealer SHA-256 to 2026-12-13 UTC. The clock times differ across views. Only the common date is retained.",
+          "timezone": "UTC",
+          "window": "48h"
+        },
+        "source_id": "a180dd0622e961a1a3eacfd2bb6903e7a1607579b9c9d99c389672f391e490e6"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Payload observation by UTC date",
+        "url": "https://urlhaus.abuse.ch/browse/page/1/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Exact file and signature across the publisher’s dated payload tables",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher table dates this exact SalatStealer SHA-256 to 2026-12-13 UTC. The clock times differ across views. Only the common date is retained.",
+          "timezone": "UTC",
+          "window": "48h"
+        },
+        "source_id": "a180dd0622e961a1a3eacfd2bb6903e7a1607579b9c9d99c389672f391e490e6"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Payload observation by UTC date",
+        "url": "https://urlhaus.abuse.ch/browse/page/2/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Exact file and signature across the publisher’s dated payload tables",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher table dates this exact SalatStealer SHA-256 to 2026-12-13 UTC. The clock times differ across views. Only the common date is retained.",
+          "timezone": "UTC",
+          "window": "48h"
+        },
+        "source_id": "a180dd0622e961a1a3eacfd2bb6903e7a1607579b9c9d99c389672f391e490e6"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file signature metadata",
+        "url": "https://bazaar.abuse.ch/sample/a180dd0622e961a1a3eacfd2bb6903e7a1607579b9c9d99c389672f391e490e6/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Existing public file metadata and its explicit signature field",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the SalatStealer signature and its alternate whole-file checksums."
+        ],
+        "source_id": "a180dd0622e961a1a3eacfd2bb6903e7a1607579b9c9d99c389672f391e490e6",
+        "alternate_hashes": {
+          "md5": "696fe928a5a955e5267996faaa6c89ca",
+          "sha1": "01b4fc400446a9c6e50e9246439f528a83b5326b"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "acf4de90eb7468a2a1e47cf0be8b30afb2733e1acf9c6f9dd5cde4ca37733c58",
+    "ioc_type": "sha256",
+    "original_ioc": "acf4de90eb7468a2a1e47cf0be8b30afb2733e1acf9c6f9dd5cde4ca37733c58",
+    "hunt_ioc": "acf4de90eb7468a2a1e47cf0be8b30afb2733e1acf9c6f9dd5cde4ca37733c58",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "PyPI installation-time credential theft",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "PyPI",
+      "OpenSSF"
+    ],
+    "source_article": [
+      "Exact source-distribution upload",
+      "Malicious package advisory MAL-2026-21798"
+    ],
+    "source_url": [
+      "https://pypi.org/pypi",
+      "https://api.osv.dev/v1/vulns/MAL-2026-21798"
+    ],
+    "article_published_date": [
+      "",
+      "2026-12-12T22:40:12Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "PyPI journal serial 45011532 records the source archive upload at 2026-12-12T22:32:38+00:00. MAL-2026-21798 identifies its whole-file SHA-256 and documents installation-time credential theft. Match the complete source archive in package caches or download telemetry.",
+    "sources": [
+      {
+        "organization": "PyPI",
+        "article_title": "Exact source-distribution upload",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Public changelog_since_serial response joined by numeric upload serial, affected version and exact archive filename",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T22:32:38+00:00",
+          "detail": "The PyPI file-add event at 2026-12-12T22:32:38+00:00 names the exact affected version and source archive. The package_integrity entry in MAL-2026-21798 supplies its whole-archive SHA-256.",
+          "window": "48h"
+        },
+        "source_id": "45011532"
+      },
+      {
+        "organization": "OpenSSF",
+        "article_title": "Malicious package advisory MAL-2026-21798",
+        "url": "https://api.osv.dev/v1/vulns/MAL-2026-21798",
+        "published_at": "2026-12-12T22:40:12Z",
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Version-scoped source advisory checked against the immutable OpenSSF record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The package_integrity field gives the complete source archive checksum. The advisory describes credential theft during installation."
+        ],
+        "source_id": "MAL-2026-21798",
+        "alternate_hashes": {
+          "md5": "2dc01ddebac40e36f945c531cae68337"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "b401b16479b2f628eccd0687a88bde3cf47e0381364090b32108b28910236d2a",
+    "ioc_type": "sha256",
+    "original_ioc": "b401b16479b2f628eccd0687a88bde3cf47e0381364090b32108b28910236d2a",
+    "hunt_ioc": "b401b16479b2f628eccd0687a88bde3cf47e0381364090b32108b28910236d2a",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4187154/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/b401b16479b2f628eccd0687a88bde3cf47e0381364090b32108b28910236d2a/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T07:34:46Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4187154/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4187154"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T07:34:46Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T07:34:46Z.",
+          "window": "48h"
+        },
+        "source_id": "b401b16479b2f628eccd0687a88bde3cf47e0381364090b32108b28910236d2a"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/b401b16479b2f628eccd0687a88bde3cf47e0381364090b32108b28910236d2a/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "b401b16479b2f628eccd0687a88bde3cf47e0381364090b32108b28910236d2a",
+        "alternate_hashes": {
+          "md5": "c58f4fe5bbdb4888f81fff56ed448e07",
+          "sha1": "657801b92a7df02f7b9a3add49bb435e6c1969af"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "b7f64390041e2d91297bb70d6e8b8e58bb2d7b410f1f1bab7ac1dd8ff2773714",
+    "ioc_type": "sha256",
+    "original_ioc": "b7f64390041e2d91297bb70d6e8b8e58bb2d7b410f1f1bab7ac1dd8ff2773714",
+    "hunt_ioc": "b7f64390041e2d91297bb70d6e8b8e58bb2d7b410f1f1bab7ac1dd8ff2773714",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186546/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/b7f64390041e2d91297bb70d6e8b8e58bb2d7b410f1f1bab7ac1dd8ff2773714/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T05:53:06Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186546/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4186546"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T05:53:06Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T05:53:06Z.",
+          "window": "48h"
+        },
+        "source_id": "b7f64390041e2d91297bb70d6e8b8e58bb2d7b410f1f1bab7ac1dd8ff2773714"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/b7f64390041e2d91297bb70d6e8b8e58bb2d7b410f1f1bab7ac1dd8ff2773714/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "b7f64390041e2d91297bb70d6e8b8e58bb2d7b410f1f1bab7ac1dd8ff2773714",
+        "alternate_hashes": {
+          "md5": "1eaedb5bf7beced0551907b1c245de5e",
+          "sha1": "6fdd7ff0785be3c1911a8a4165fadbcaed7244dd"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "c71b2573790cdddd5a34d43dc9a4c29959bcedeef4dac7b51b194a3bb264ab52",
+    "ioc_type": "sha256",
+    "original_ioc": "c71b2573790cdddd5a34d43dc9a4c29959bcedeef4dac7b51b194a3bb264ab52",
+    "hunt_ioc": "c71b2573790cdddd5a34d43dc9a4c29959bcedeef4dac7b51b194a3bb264ab52",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186551/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/c71b2573790cdddd5a34d43dc9a4c29959bcedeef4dac7b51b194a3bb264ab52/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T05:53:12Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186551/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4186551"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T05:53:12Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T05:53:12Z.",
+          "window": "48h"
+        },
+        "source_id": "c71b2573790cdddd5a34d43dc9a4c29959bcedeef4dac7b51b194a3bb264ab52"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/c71b2573790cdddd5a34d43dc9a4c29959bcedeef4dac7b51b194a3bb264ab52/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "c71b2573790cdddd5a34d43dc9a4c29959bcedeef4dac7b51b194a3bb264ab52",
+        "alternate_hashes": {
+          "md5": "0ce91c0f6c37017f3a0c72a68d2f7bec",
+          "sha1": "be887883ec4d8362c9789e1612555e82bcd5f1b6"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "d0f631900bdc5e28541a74388b104ac4f4d34adc635f41def622887aa1ae348a",
+    "ioc_type": "sha256",
+    "original_ioc": "d0f631900bdc5e28541a74388b104ac4f4d34adc635f41def622887aa1ae348a",
+    "hunt_ioc": "d0f631900bdc5e28541a74388b104ac4f4d34adc635f41def622887aa1ae348a",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186087/",
+      "https://urlhaus.abuse.ch/browse/page/2/",
+      "https://bazaar.abuse.ch/sample/d0f631900bdc5e28541a74388b104ac4f4d34adc635f41def622887aa1ae348a/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T13:46:15Z. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186087/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-12."
+        ],
+        "source_id": "4186087"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/page/2/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T13:46:15Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T13:46:15Z.",
+          "window": "48h"
+        },
+        "source_id": "d0f631900bdc5e28541a74388b104ac4f4d34adc635f41def622887aa1ae348a"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/d0f631900bdc5e28541a74388b104ac4f4d34adc635f41def622887aa1ae348a/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "d0f631900bdc5e28541a74388b104ac4f4d34adc635f41def622887aa1ae348a",
+        "alternate_hashes": {
+          "md5": "4df5b0d1726e32b64b136831aff1baed",
+          "sha1": "4467da176b23d7e513c243105486fccac376de78"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "d3f9f19ff792554fe203224f6a8a677f29b9960d8f093a1c05f514cd2dcead34",
+    "ioc_type": "sha256",
+    "original_ioc": "d3f9f19ff792554fe203224f6a8a677f29b9960d8f093a1c05f514cd2dcead34",
+    "hunt_ioc": "d3f9f19ff792554fe203224f6a8a677f29b9960d8f093a1c05f514cd2dcead34",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186065/",
+      "https://urlhaus.abuse.ch/browse/page/2/",
+      "https://bazaar.abuse.ch/sample/d3f9f19ff792554fe203224f6a8a677f29b9960d8f093a1c05f514cd2dcead34/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T11:50:13Z. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186065/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-12."
+        ],
+        "source_id": "4186065"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/page/2/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T11:50:13Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T11:50:13Z.",
+          "window": "48h"
+        },
+        "source_id": "d3f9f19ff792554fe203224f6a8a677f29b9960d8f093a1c05f514cd2dcead34"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/d3f9f19ff792554fe203224f6a8a677f29b9960d8f093a1c05f514cd2dcead34/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "d3f9f19ff792554fe203224f6a8a677f29b9960d8f093a1c05f514cd2dcead34",
+        "alternate_hashes": {
+          "md5": "4abe1ab7cd3ba65213c4966aca23f36c",
+          "sha1": "010086945f1e35ce8d67b4e07ab96841a57c9db0"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "d649198619bc8a403ad81fda649a533e91375fbcb1efa9e9d97efdc44e570e7e",
+    "ioc_type": "sha256",
+    "original_ioc": "d649198619bc8a403ad81fda649a533e91375fbcb1efa9e9d97efdc44e570e7e",
+    "hunt_ioc": "d649198619bc8a403ad81fda649a533e91375fbcb1efa9e9d97efdc44e570e7e",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186544/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/d649198619bc8a403ad81fda649a533e91375fbcb1efa9e9d97efdc44e570e7e/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T05:53:06Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186544/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4186544"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T05:53:06Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T05:53:06Z.",
+          "window": "48h"
+        },
+        "source_id": "d649198619bc8a403ad81fda649a533e91375fbcb1efa9e9d97efdc44e570e7e"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/d649198619bc8a403ad81fda649a533e91375fbcb1efa9e9d97efdc44e570e7e/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "d649198619bc8a403ad81fda649a533e91375fbcb1efa9e9d97efdc44e570e7e",
+        "alternate_hashes": {
+          "md5": "3d5f312f8c8de43161d14196773bc158",
+          "sha1": "b1652a4715eb864b6c396fb1def720af8ee8a121"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "d70b2e89e7bd004aab1f53a2864419e5fe26020e6ef0ef79ed836fa987f08629",
+    "ioc_type": "sha256",
+    "original_ioc": "d70b2e89e7bd004aab1f53a2864419e5fe26020e6ef0ef79ed836fa987f08629",
+    "hunt_ioc": "d70b2e89e7bd004aab1f53a2864419e5fe26020e6ef0ef79ed836fa987f08629",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186543/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/d70b2e89e7bd004aab1f53a2864419e5fe26020e6ef0ef79ed836fa987f08629/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T05:53:06Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186543/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4186543"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T05:53:06Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T05:53:06Z.",
+          "window": "48h"
+        },
+        "source_id": "d70b2e89e7bd004aab1f53a2864419e5fe26020e6ef0ef79ed836fa987f08629"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/d70b2e89e7bd004aab1f53a2864419e5fe26020e6ef0ef79ed836fa987f08629/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "d70b2e89e7bd004aab1f53a2864419e5fe26020e6ef0ef79ed836fa987f08629",
+        "alternate_hashes": {
+          "md5": "54b781c03eb44940844a480392a24e98",
+          "sha1": "3418a8bccc440aa488375bf68103900bb4bab77c"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "d7c76aa582adf66df91c80b5b90f4c0dc419ae8b5770b3006f565f4c1ec71f7f",
+    "ioc_type": "sha256",
+    "original_ioc": "d7c76aa582adf66df91c80b5b90f4c0dc419ae8b5770b3006f565f4c1ec71f7f",
+    "hunt_ioc": "d7c76aa582adf66df91c80b5b90f4c0dc419ae8b5770b3006f565f4c1ec71f7f",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4187145/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/d7c76aa582adf66df91c80b5b90f4c0dc419ae8b5770b3006f565f4c1ec71f7f/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T07:34:36Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4187145/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4187145"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T07:34:36Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T07:34:36Z.",
+          "window": "48h"
+        },
+        "source_id": "d7c76aa582adf66df91c80b5b90f4c0dc419ae8b5770b3006f565f4c1ec71f7f"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/d7c76aa582adf66df91c80b5b90f4c0dc419ae8b5770b3006f565f4c1ec71f7f/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "d7c76aa582adf66df91c80b5b90f4c0dc419ae8b5770b3006f565f4c1ec71f7f",
+        "alternate_hashes": {
+          "md5": "8b1f1931505eded66182fe29fccf5107",
+          "sha1": "62c1bbe5d4998b69a6c45d6d8004cfeb3a70191b"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "d7d40a9d6bd0ce165528c0132d65773ad57db019a79918f3f490709fed1910e8",
+    "ioc_type": "sha256",
+    "original_ioc": "d7d40a9d6bd0ce165528c0132d65773ad57db019a79918f3f490709fed1910e8",
+    "hunt_ioc": "d7d40a9d6bd0ce165528c0132d65773ad57db019a79918f3f490709fed1910e8",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186542/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/d7d40a9d6bd0ce165528c0132d65773ad57db019a79918f3f490709fed1910e8/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T05:53:06Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186542/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4186542"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T05:53:06Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T05:53:06Z.",
+          "window": "48h"
+        },
+        "source_id": "d7d40a9d6bd0ce165528c0132d65773ad57db019a79918f3f490709fed1910e8"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/d7d40a9d6bd0ce165528c0132d65773ad57db019a79918f3f490709fed1910e8/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "d7d40a9d6bd0ce165528c0132d65773ad57db019a79918f3f490709fed1910e8",
+        "alternate_hashes": {
+          "md5": "f68814569d2f8912a214dd218c2a1012",
+          "sha1": "74f1728e71de96f9892389800a0d5490ecc2504c"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "d9c84663c1882dc356b018543c6a74b807eeca1af531aa6c419b19d4eda844b6",
+    "ioc_type": "sha256",
+    "original_ioc": "d9c84663c1882dc356b018543c6a74b807eeca1af531aa6c419b19d4eda844b6",
+    "hunt_ioc": "d9c84663c1882dc356b018543c6a74b807eeca1af531aa6c419b19d4eda844b6",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4187100/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/d9c84663c1882dc356b018543c6a74b807eeca1af531aa6c419b19d4eda844b6/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T07:34:27Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4187100/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4187100"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T07:34:27Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T07:34:27Z.",
+          "window": "48h"
+        },
+        "source_id": "d9c84663c1882dc356b018543c6a74b807eeca1af531aa6c419b19d4eda844b6"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/d9c84663c1882dc356b018543c6a74b807eeca1af531aa6c419b19d4eda844b6/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "d9c84663c1882dc356b018543c6a74b807eeca1af531aa6c419b19d4eda844b6",
+        "alternate_hashes": {
+          "md5": "161da18f6126ea0d79ca8f695fc77df5",
+          "sha1": "c202e5e77b78c616ecfd2a10a1e1d23709ea4924"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "dcea9fc79fa6306d7e03ff8509f178ab6d9c57bf1d41b8a1a9278d4dd70bd33e",
+    "ioc_type": "sha256",
+    "original_ioc": "dcea9fc79fa6306d7e03ff8509f178ab6d9c57bf1d41b8a1a9278d4dd70bd33e",
+    "hunt_ioc": "dcea9fc79fa6306d7e03ff8509f178ab6d9c57bf1d41b8a1a9278d4dd70bd33e",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2093730/",
+      "https://bazaar.abuse.ch/sample/dcea9fc79fa6306d7e03ff8509f178ab6d9c57bf1d41b8a1a9278d4dd70bd33e/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The capture statement names this whole-file SHA-256, the Mirai file classification and the capture date 2026-12-13. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2093730/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual contributor capture statement and exact digest in the publisher record title",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The capture statement names this whole-file SHA-256, the Mirai file classification and the capture date 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "2093730"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/dcea9fc79fa6306d7e03ff8509f178ab6d9c57bf1d41b8a1a9278d4dd70bd33e/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "dcea9fc79fa6306d7e03ff8509f178ab6d9c57bf1d41b8a1a9278d4dd70bd33e",
+        "alternate_hashes": {
+          "md5": "7b3c272d41a3a9b90e99448794100195",
+          "sha1": "1a44e563dc4d351d0d47eac99a140e0a72572481"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "e10584a01874df806b5f351ff36bf9e015c83e8a93c86f2d524d14cfab0572bd",
+    "ioc_type": "sha256",
+    "original_ioc": "e10584a01874df806b5f351ff36bf9e015c83e8a93c86f2d524d14cfab0572bd",
+    "hunt_ioc": "e10584a01874df806b5f351ff36bf9e015c83e8a93c86f2d524d14cfab0572bd",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch ThreatFox",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Dated whole-file capture",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://threatfox.abuse.ch/ioc/2093721/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/e10584a01874df806b5f351ff36bf9e015c83e8a93c86f2d524d14cfab0572bd/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The capture statement names this whole-file SHA-256, the Mirai file classification and the capture date 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T00:26:05Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch ThreatFox",
+        "article_title": "Dated whole-file capture",
+        "url": "https://threatfox.abuse.ch/ioc/2093721/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual contributor capture statement and exact digest in the publisher record title",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The capture statement names this whole-file SHA-256, the Mirai file classification and the capture date 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "2093721"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T00:26:05Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T00:26:05Z.",
+          "window": "48h"
+        },
+        "source_id": "e10584a01874df806b5f351ff36bf9e015c83e8a93c86f2d524d14cfab0572bd"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/e10584a01874df806b5f351ff36bf9e015c83e8a93c86f2d524d14cfab0572bd/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "e10584a01874df806b5f351ff36bf9e015c83e8a93c86f2d524d14cfab0572bd",
+        "alternate_hashes": {
+          "md5": "b68be0fdc04932ae1404d84ce423288c",
+          "sha1": "bdde9c2244b28c40f6fdea486fa3774c3484af0b"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "e406ce992ee7af628a105fa614e0ff30a3b2c6a85cfc03f5ca97b7345c5757a9",
+    "ioc_type": "sha256",
+    "original_ioc": "e406ce992ee7af628a105fa614e0ff30a3b2c6a85cfc03f5ca97b7345c5757a9",
+    "hunt_ioc": "e406ce992ee7af628a105fa614e0ff30a3b2c6a85cfc03f5ca97b7345c5757a9",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4187104/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/e406ce992ee7af628a105fa614e0ff30a3b2c6a85cfc03f5ca97b7345c5757a9/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T07:34:27Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4187104/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4187104"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T07:34:27Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T07:34:27Z.",
+          "window": "48h"
+        },
+        "source_id": "e406ce992ee7af628a105fa614e0ff30a3b2c6a85cfc03f5ca97b7345c5757a9"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/e406ce992ee7af628a105fa614e0ff30a3b2c6a85cfc03f5ca97b7345c5757a9/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "e406ce992ee7af628a105fa614e0ff30a3b2c6a85cfc03f5ca97b7345c5757a9",
+        "alternate_hashes": {
+          "md5": "f9f687fecb15000354a9850e9a7ecbc6",
+          "sha1": "e3c129b2fa82c58720ab1c28dd8ad12f1685466d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "ea577b052de561f6699a9f02dbecf6f9465683f84920636421c0e3edd1e60382",
+    "ioc_type": "sha256",
+    "original_ioc": "ea577b052de561f6699a9f02dbecf6f9465683f84920636421c0e3edd1e60382",
+    "hunt_ioc": "ea577b052de561f6699a9f02dbecf6f9465683f84920636421c0e3edd1e60382",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186067/",
+      "https://urlhaus.abuse.ch/browse/page/2/",
+      "https://bazaar.abuse.ch/sample/ea577b052de561f6699a9f02dbecf6f9465683f84920636421c0e3edd1e60382/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T11:51:08Z. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186067/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-12."
+        ],
+        "source_id": "4186067"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/page/2/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T11:51:08Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-12T11:51:08Z.",
+          "window": "48h"
+        },
+        "source_id": "ea577b052de561f6699a9f02dbecf6f9465683f84920636421c0e3edd1e60382"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/ea577b052de561f6699a9f02dbecf6f9465683f84920636421c0e3edd1e60382/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "ea577b052de561f6699a9f02dbecf6f9465683f84920636421c0e3edd1e60382",
+        "alternate_hashes": {
+          "md5": "3e9f7ae523cc4e5cb5fefe21b48b3642",
+          "sha1": "d2a0e6eec4050fa9537ba9a814d9e330c8d63298"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "ef758847a68cec9f06e1cc353579e716915a413ccec0d4d30a997c597174a680",
+    "ioc_type": "sha256",
+    "original_ioc": "ef758847a68cec9f06e1cc353579e716915a413ccec0d4d30a997c597174a680",
+    "hunt_ioc": "ef758847a68cec9f06e1cc353579e716915a413ccec0d4d30a997c597174a680",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4187150/",
+      "https://bazaar.abuse.ch/sample/ef758847a68cec9f06e1cc353579e716915a413ccec0d4d30a997c597174a680/"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4187150/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4187150"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/ef758847a68cec9f06e1cc353579e716915a413ccec0d4d30a997c597174a680/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "ef758847a68cec9f06e1cc353579e716915a413ccec0d4d30a997c597174a680",
+        "alternate_hashes": {
+          "md5": "ff874ec52c8a65235f02ae095010cb65",
+          "sha1": "51dd44e03b5debda56b394a66fe72d6db1438aab"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "fd1e5f7bf1f3239edb79d20ed5807505f03492f562ed11a40d6c9a29fea245a1",
+    "ioc_type": "sha256",
+    "original_ioc": "fd1e5f7bf1f3239edb79d20ed5807505f03492f562ed11a40d6c9a29fea245a1",
+    "hunt_ioc": "fd1e5f7bf1f3239edb79d20ed5807505f03492f562ed11a40d6c9a29fea245a1",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Mirai payload",
+    "malware_family": "Mirai",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "abuse.ch URLhaus",
+      "abuse.ch URLhaus",
+      "abuse.ch MalwareBazaar"
+    ],
+    "source_article": [
+      "Individual payload delivery record",
+      "Timestamped payload observation",
+      "Whole-file checksum metadata"
+    ],
+    "source_url": [
+      "https://urlhaus.abuse.ch/url/4186547/",
+      "https://urlhaus.abuse.ch/browse/",
+      "https://bazaar.abuse.ch/sample/fd1e5f7bf1f3239edb79d20ed5807505f03492f562ed11a40d6c9a29fea245a1/"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-13T15:19:38Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13. Match the complete SHA-256. The payload table records the first UTC observation at 2026-12-13T05:53:06Z.",
+    "sources": [
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Individual payload delivery record",
+        "url": "https://urlhaus.abuse.ch/url/4186547/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Individual publisher payload-delivery table, exact digest, file type, dated retrieval and signature",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "The publisher lists this exact ELF file and the Mirai signature on its payload delivery row dated 2026-12-13.",
+          "window": "48h"
+        },
+        "source_id": "4186547"
+      },
+      {
+        "organization": "abuse.ch URLhaus",
+        "article_title": "Timestamped payload observation",
+        "url": "https://urlhaus.abuse.ch/browse/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Publisher payload table with exact SHA-256, file signature and first observation in UTC",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T05:53:06Z",
+          "detail": "The payload table lists this exact Mirai file digest with a Firstseen (UTC) timestamp of 2026-12-13T05:53:06Z.",
+          "window": "48h"
+        },
+        "source_id": "fd1e5f7bf1f3239edb79d20ed5807505f03492f562ed11a40d6c9a29fea245a1"
+      },
+      {
+        "organization": "abuse.ch MalwareBazaar",
+        "article_title": "Whole-file checksum metadata",
+        "url": "https://bazaar.abuse.ch/sample/fd1e5f7bf1f3239edb79d20ed5807505f03492f562ed11a40d6c9a29fea245a1/",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Exact SHA-256 and alternate digest fields from the same issuer record",
+        "collection_start": "2026-12-13T14:03:08Z",
+        "discovery_context": [
+          "The exact file record supplies the Mirai signature and its alternate whole-file checksums."
+        ],
+        "source_id": "fd1e5f7bf1f3239edb79d20ed5807505f03492f562ed11a40d6c9a29fea245a1",
+        "alternate_hashes": {
+          "md5": "6af484c567d1576aa5a132637a513bd9",
+          "sha1": "584f86d081746ebd3a59d728ec1b66403f165f7e"
+        }
+      }
+    ]
+  }
+]
