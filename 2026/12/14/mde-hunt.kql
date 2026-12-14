@@ -1,0 +1,29 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-14
+// Requires Microsoft Defender for Endpoint telemetry and the tables below.
+// Exact hostname/full-URL scope; no parent-domain or substring expansion.
+// IPIOCs have reviewed destination roles; SourceIPIOCs are observed SSH attacker peers.
+// SSH source matches require the remote peer, TCP transport and local port 22.
+// SHA256 and non-executable file hashes may be absent from endpoint telemetry.
+// Generated and statically reviewed; not executed in a live Defender tenant.
+let URLIOCs = dynamic(["http://198.211.104.54/data.js", "https://inpost.web-portal.sbs/pl/paczka/"]);
+let SHA256IOCs = dynamic(["09e381dfbbfd5f7953fa3e01270024ec40a3b7a8346e81e23ea902ed8e41a881", "14c417bef688db57bf4a7f8c15be088f2bff0b942a46dfafc0e36e2cef6f62d5", "1a63ea7529827554b2089ecced0e25006cd2a4eac172839a9c4ecc7bb69f1b0d", "1ece6c5eb7929edd417f2bc82882a64970a79e3d751949053ed32362061b5bea", "259a8f7f7f6c81bee51e9bf0cf006bfa403ced59d8a97419299798d23114c311", "2d3e3c89585e39f2aede1a2c3331ad8425e7b06a410851a3072b8d0fb588a62b", "35bf1856b348f637264b7afb71134048321faa68704007d0290c9bd3d4e3a76d", "36e77119791a9bac2265c138fa55eb6f50bf0051d3703bcddafe3ea2c4a526ca", "6aa696669dfe321a28995af8bfb2d975365d8c3342f2abd64200624d216d0d9e", "767b56fceaa9283c70acc6b3e9a514c548a9fd351d6c5c664f164d6c3c18dc68", "950235be3b895175f95db6a8795d4f6b76603ddb85ac12888eda72eb5b647a78", "9631ae4f57a7189f891b6ae867b7b1722940105c033a3ac25387661c560c2b65", "a30bd1f65dea8738221614b08abdec14518eaf07e561bc74c07d434aeeb2d5f5", "cdcb891ba42497a2b95d221e031e2c57fb0e8f1f67889e8239b6024bc8a445db", "db10473b13a670f53e543dca8961e78b22b4daa72e35c1cbf49d5555a8506c4c", "db65d1fa45bbad86927d902c6fd55ebffd66cf86c8a44a235b760e8dfd2239fb", "e0a01ab56b51ac3d2d8259a16743d923c99e0ea56cfff2d29c00082bbcb6e2e6", "e77d7b129ba62f4e2c1e7f892273ef75a6b735a42775593a2e3457b6a563bca3", "f9233855d2f1ded530f916975f99acfd9995083ba7145f11ef853d12bf7e3000", "fae31ba0b4b413f577aaad9c2e103ce996e458b362991c8408f053228c6986b6", "fcfbad4532b74eeb3c13d139e2fdcf4b70e075c008eb42c26aad491c3e7b04f0"]);
+union
+(
+DeviceNetworkEvents
+| where Timestamp >= ago(30d)
+| where RemoteUrl in (URLIOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Network", RemoteIP, RemoteUrl, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256, SHA1 = InitiatingProcessSHA1, MD5 = InitiatingProcessMD5
+),
+(
+DeviceFileEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "File", RemoteIP = FileOriginIP, RemoteUrl = FileOriginUrl, FileName, SHA256, SHA1, MD5
+),
+(
+DeviceProcessEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Process", RemoteIP = "", RemoteUrl = "", FileName, SHA256, SHA1, MD5
+)
+| top 500 by Timestamp desc
