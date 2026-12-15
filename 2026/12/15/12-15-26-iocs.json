@@ -1,0 +1,1578 @@
+[
+  {
+    "ioc": "93b2fbc10a13f1ae7f7d2a7fca187e70ccf5724d",
+    "ioc_type": "sha1",
+    "original_ioc": "93b2fbc10a13f1ae7f7d2a7fca187e70ccf5724d",
+    "hunt_ioc": "93b2fbc10a13f1ae7f7d2a7fca187e70ccf5724d",
+    "hunt_ioc_type": "sha1",
+    "threat_campaign": "NemesIIS ransomware deployment",
+    "malware_family": "Sorry ransomware",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Sophos",
+      "Huntress"
+    ],
+    "source_article": [
+      "NemesIIS ransomware incident timelines",
+      "NemesIIS response and typed file appendix"
+    ],
+    "source_url": [
+      "https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware",
+      "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+    ],
+    "article_published_date": [
+      "2026-12-13",
+      "2026-12-09T16:00:00.000Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T15:00:14Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Decrypted ransomware DLL from the December 11 incident. The SHA-1 identifies the decrypted bytes. Huntress also pairs their SHA-256 and MD5.",
+    "sources": [
+      {
+        "organization": "Sophos",
+        "article_title": "NemesIIS ransomware incident timelines",
+        "url": "https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware",
+        "published_at": "2026-12-13",
+        "updated_at": null,
+        "retrieval_method": "Original incident timeline and typed indicator appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-11",
+          "detail": "Sophos dates the incident chain to December 11 and supplies this exact SHA-1 for the ransomware DLL decrypted from the encrypted payload. Huntress independently pairs three hashes for the decrypted DLL.",
+          "window": "7d"
+        }
+      },
+      {
+        "organization": "Huntress",
+        "article_title": "NemesIIS response and typed file appendix",
+        "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+        "published_at": "2026-12-09T16:00:00.000Z",
+        "updated_at": null,
+        "retrieval_method": "Independent file-role table and paired hashes",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "alternate_hashes": {
+          "sha256": "79b3b8b1760bb33a4040d6c4c7d23937492cc8805c0ed0d65bd0e942ebfe633d",
+          "md5": "616655b9a3f6735e58eaa828ef63c94f"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "0aae8fad53fd3712446a561b558dbfdefa174ff4ef5170383ecb8b549b24cac9",
+    "ioc_type": "sha256",
+    "original_ioc": "0aae8fad53fd3712446a561b558dbfdefa174ff4ef5170383ecb8b549b24cac9",
+    "hunt_ioc": "0aae8fad53fd3712446a561b558dbfdefa174ff4ef5170383ecb8b549b24cac9",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/2979126/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:44:23.996271+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 2.0.2 (31,461 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/2979126/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "2979126"
+      }
+    ]
+  },
+  {
+    "ioc": "0c1abd84493b0f6b8599c643fdfa448c3f48b50035f2df16e09f4d1f803e39b7",
+    "ioc_type": "sha256",
+    "original_ioc": "0c1abd84493b0f6b8599c643fdfa448c3f48b50035f2df16e09f4d1f803e39b7",
+    "hunt_ioc": "0c1abd84493b0f6b8599c643fdfa448c3f48b50035f2df16e09f4d1f803e39b7",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "NemesIIS ransomware deployment",
+    "malware_family": "Weaxor",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Sophos",
+      "Sophos"
+    ],
+    "source_article": [
+      "NemesIIS ransomware incident timelines",
+      "NemesIIS indicator appendix"
+    ],
+    "source_url": [
+      "https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware",
+      "https://github.com/SophosLabs/IoCs/blob/1ee04312944bb97be6e991126f1966302471159e/NemesIIS_IOCs_Dec2026.csv"
+    ],
+    "article_published_date": [
+      "2026-12-13",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T15:00:14Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Sophos recorded execution of this Weaxor encryptor at 12:57 UTC on December 10. Match the whole encryptor file.",
+    "sources": [
+      {
+        "organization": "Sophos",
+        "article_title": "NemesIIS ransomware incident timelines",
+        "url": "https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware",
+        "published_at": "2026-12-13",
+        "updated_at": null,
+        "retrieval_method": "Original incident timeline and typed indicator appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-10T12:57:00Z",
+          "detail": "The first incident timeline records launch of the Weaxor encryptor at 12:57 UTC on December 10. The case-specific indicator table gives its SHA-256.",
+          "window": "7d"
+        }
+      },
+      {
+        "organization": "Sophos",
+        "article_title": "NemesIIS indicator appendix",
+        "url": "https://github.com/SophosLabs/IoCs/blob/1ee04312944bb97be6e991126f1966302471159e/NemesIIS_IOCs_Dec2026.csv",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Issuer-maintained checksum and artifact-role table",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "1bb0a3ea921eab7e3ec94e99c44540cea31107324515739b73d9f1f1392b0190",
+    "ioc_type": "sha256",
+    "original_ioc": "1bb0a3ea921eab7e3ec94e99c44540cea31107324515739b73d9f1f1392b0190",
+    "hunt_ioc": "1bb0a3ea921eab7e3ec94e99c44540cea31107324515739b73d9f1f1392b0190",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/3118615/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:48:01.666557+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 1.0.5 (61,317 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/3118615/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "3118615"
+      }
+    ]
+  },
+  {
+    "ioc": "26a285d5e0adb25b7edce56f682267e3f3f95e5a6fa38242732137683e5cff9e",
+    "ioc_type": "sha256",
+    "original_ioc": "26a285d5e0adb25b7edce56f682267e3f3f95e5a6fa38242732137683e5cff9e",
+    "hunt_ioc": "26a285d5e0adb25b7edce56f682267e3f3f95e5a6fa38242732137683e5cff9e",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/3098974/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:45:36.538906+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 1.1.3 (40,398 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/3098974/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "3098974"
+      }
+    ]
+  },
+  {
+    "ioc": "28ad6d142b864e819c0081d17d34c98365884389526dcbdfc26b128a66aeebb7",
+    "ioc_type": "sha256",
+    "original_ioc": "28ad6d142b864e819c0081d17d34c98365884389526dcbdfc26b128a66aeebb7",
+    "hunt_ioc": "28ad6d142b864e819c0081d17d34c98365884389526dcbdfc26b128a66aeebb7",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Zotero MCP supply-chain compromise",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "Socket"
+    ],
+    "source_article": [
+      "Zotero MCP package compromise investigation",
+      "Zotero MCP compromise investigation"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+      "https://socket.dev/blog/zotero-mcp-compromise"
+    ],
+    "article_published_date": [
+      "2026-12-10",
+      "2026-12-11T22:14:47.608Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:54:41Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. macOS delivery ZIP referenced by the compromised release. StepSecurity documented its distribution on December 10 and attributed this SHA-256 to the whole file.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "Zotero MCP package compromise investigation",
+        "url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+        "published_at": "2026-12-10",
+        "updated_at": null,
+        "retrieval_method": "Dated issuer observation of both repository assets, with individual SHA-256 entries",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-10",
+          "detail": "The original investigation names both repository delivery files and dates the public tree observation December 10. Its indicator table identifies this macOS delivery ZIP by SHA-256. The evidence concerns distribution.",
+          "window": "7d"
+        }
+      },
+      {
+        "organization": "Socket",
+        "article_title": "Zotero MCP compromise investigation",
+        "url": "https://socket.dev/blog/zotero-mcp-compromise",
+        "published_at": "2026-12-11T22:14:47.608Z",
+        "updated_at": "2026-12-11T23:13:48.000Z",
+        "retrieval_method": "Independent file table confirming the exact delivery asset and SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "400ea79369e9841ed929d2a14b1e3258999410a632e2dfa782bc09faf198a47b",
+    "ioc_type": "sha256",
+    "original_ioc": "400ea79369e9841ed929d2a14b1e3258999410a632e2dfa782bc09faf198a47b",
+    "hunt_ioc": "400ea79369e9841ed929d2a14b1e3258999410a632e2dfa782bc09faf198a47b",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/3125847/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:48:01.725507+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 1.0.7 (60,350 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/3125847/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "3125847"
+      }
+    ]
+  },
+  {
+    "ioc": "45d8c92ebae622dba7841e77c485d8ce992330e4b97eb8cf1171af66543ab7d3",
+    "ioc_type": "sha256",
+    "original_ioc": "45d8c92ebae622dba7841e77c485d8ce992330e4b97eb8cf1171af66543ab7d3",
+    "hunt_ioc": "45d8c92ebae622dba7841e77c485d8ce992330e4b97eb8cf1171af66543ab7d3",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/3072172/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:45:36.565122+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 3.2.4 (40,300 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/3072172/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "3072172"
+      }
+    ]
+  },
+  {
+    "ioc": "512774e38e4b608497354a9b2ec9f1edca8de9f8646903788db1e9f7f135d7f1",
+    "ioc_type": "sha256",
+    "original_ioc": "512774e38e4b608497354a9b2ec9f1edca8de9f8646903788db1e9f7f135d7f1",
+    "hunt_ioc": "512774e38e4b608497354a9b2ec9f1edca8de9f8646903788db1e9f7f135d7f1",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/3143041/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:49:14.241511+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 1.0.6 (36,240 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/3143041/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "3143041"
+      }
+    ]
+  },
+  {
+    "ioc": "53d25d00d2740a5ac13c2f7ccc7a63d94b19e9624e7bbc2b71a744e8149300de",
+    "ioc_type": "sha256",
+    "original_ioc": "53d25d00d2740a5ac13c2f7ccc7a63d94b19e9624e7bbc2b71a744e8149300de",
+    "hunt_ioc": "53d25d00d2740a5ac13c2f7ccc7a63d94b19e9624e7bbc2b71a744e8149300de",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/2979109/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:44:23.993759+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 3.1.0 (25,906 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/2979109/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "2979109"
+      }
+    ]
+  },
+  {
+    "ioc": "5c00b7e7a50b3c45bea0d6a782fbf8883cc6752461000a3d4d80d68ba3207ef5",
+    "ioc_type": "sha256",
+    "original_ioc": "5c00b7e7a50b3c45bea0d6a782fbf8883cc6752461000a3d4d80d68ba3207ef5",
+    "hunt_ioc": "5c00b7e7a50b3c45bea0d6a782fbf8883cc6752461000a3d4d80d68ba3207ef5",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/3125840/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:48:01.657060+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 1.0.8 (60,522 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/3125840/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "3125840"
+      }
+    ]
+  },
+  {
+    "ioc": "651c19579d6448c72974c71e595fd5053e633a4fbd2cf03d8f6eb1814c51cc08",
+    "ioc_type": "sha256",
+    "original_ioc": "651c19579d6448c72974c71e595fd5053e633a4fbd2cf03d8f6eb1814c51cc08",
+    "hunt_ioc": "651c19579d6448c72974c71e595fd5053e633a4fbd2cf03d8f6eb1814c51cc08",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "NemesIIS ransomware deployment",
+    "malware_family": "Sorry ransomware",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Sophos",
+      "Huntress"
+    ],
+    "source_article": [
+      "NemesIIS ransomware incident timelines",
+      "NemesIIS response and typed file appendix"
+    ],
+    "source_url": [
+      "https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware",
+      "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+    ],
+    "article_published_date": [
+      "2026-12-13",
+      "2026-12-09T16:00:00.000Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T15:00:14Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Encrypted ransomware payload recovered on both IIS servers in the December 11 incident. Match the encrypted file as written to disk.",
+    "sources": [
+      {
+        "organization": "Sophos",
+        "article_title": "NemesIIS ransomware incident timelines",
+        "url": "https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware",
+        "published_at": "2026-12-13",
+        "updated_at": null,
+        "retrieval_method": "Original incident timeline and typed indicator appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-11",
+          "detail": "Sophos records the December 11 execution chain and labels this exact SHA-256 as the encrypted payload present on both incident servers.",
+          "window": "7d"
+        }
+      },
+      {
+        "organization": "Huntress",
+        "article_title": "NemesIIS response and typed file appendix",
+        "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+        "published_at": "2026-12-09T16:00:00.000Z",
+        "updated_at": null,
+        "retrieval_method": "Independent file-role table and paired hashes",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "alternate_hashes": {
+          "md5": "2c112fa0eb1163d2e7cec6965aff9539"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "793c9728caefa16e7da95633d1ac6cad973352a35cb74b43b3b222706f1d7b5c",
+    "ioc_type": "sha256",
+    "original_ioc": "793c9728caefa16e7da95633d1ac6cad973352a35cb74b43b3b222706f1d7b5c",
+    "hunt_ioc": "793c9728caefa16e7da95633d1ac6cad973352a35cb74b43b3b222706f1d7b5c",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/3104937/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:46:49.098710+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 1.1.8 (53,092 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/3104937/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "3104937"
+      }
+    ]
+  },
+  {
+    "ioc": "7f11c9b8d1cdf0ac86e0b869921c6b703a770a39e98cfc655877cc8a65ca2413",
+    "ioc_type": "sha256",
+    "original_ioc": "7f11c9b8d1cdf0ac86e0b869921c6b703a770a39e98cfc655877cc8a65ca2413",
+    "hunt_ioc": "7f11c9b8d1cdf0ac86e0b869921c6b703a770a39e98cfc655877cc8a65ca2413",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/3053136/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:44:23.968843+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 6.3.6 (37,693 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/3053136/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "3053136"
+      }
+    ]
+  },
+  {
+    "ioc": "813eeacb7e6e40cb973f5c847da19e0daa4a56bb1040bf97de2814a9651a8ec0",
+    "ioc_type": "sha256",
+    "original_ioc": "813eeacb7e6e40cb973f5c847da19e0daa4a56bb1040bf97de2814a9651a8ec0",
+    "hunt_ioc": "813eeacb7e6e40cb973f5c847da19e0daa4a56bb1040bf97de2814a9651a8ec0",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/3111430/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:46:49.213806+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 1.0.6 (56,713 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/3111430/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "3111430"
+      }
+    ]
+  },
+  {
+    "ioc": "8eb4b930c8cb3a06aab35e480da59cfd60299c6256c6aeebbf8bdfc46da0ae00",
+    "ioc_type": "sha256",
+    "original_ioc": "8eb4b930c8cb3a06aab35e480da59cfd60299c6256c6aeebbf8bdfc46da0ae00",
+    "hunt_ioc": "8eb4b930c8cb3a06aab35e480da59cfd60299c6256c6aeebbf8bdfc46da0ae00",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Zotero MCP supply-chain compromise",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "Socket"
+    ],
+    "source_article": [
+      "Zotero MCP package compromise investigation",
+      "Zotero MCP compromise investigation"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+      "https://socket.dev/blog/zotero-mcp-compromise"
+    ],
+    "article_published_date": [
+      "2026-12-10",
+      "2026-12-11T22:14:47.608Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:54:41Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Windows delivery executable referenced by the compromised release. StepSecurity documented its distribution on December 10 and attributed this SHA-256 to the whole file.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "Zotero MCP package compromise investigation",
+        "url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+        "published_at": "2026-12-10",
+        "updated_at": null,
+        "retrieval_method": "Dated issuer observation of both repository assets, with individual SHA-256 entries",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-10",
+          "detail": "The original investigation names both repository delivery files and dates the public tree observation December 10. Its indicator table identifies this Windows delivery executable by SHA-256. The evidence concerns distribution.",
+          "window": "7d"
+        }
+      },
+      {
+        "organization": "Socket",
+        "article_title": "Zotero MCP compromise investigation",
+        "url": "https://socket.dev/blog/zotero-mcp-compromise",
+        "published_at": "2026-12-11T22:14:47.608Z",
+        "updated_at": "2026-12-11T23:13:48.000Z",
+        "retrieval_method": "Independent file table confirming the exact delivery asset and SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "9531f3910d7e2339adb572c40964d3b8084fc5e597a030dd3ae3b4117d7ec9ae",
+    "ioc_type": "sha256",
+    "original_ioc": "9531f3910d7e2339adb572c40964d3b8084fc5e597a030dd3ae3b4117d7ec9ae",
+    "hunt_ioc": "9531f3910d7e2339adb572c40964d3b8084fc5e597a030dd3ae3b4117d7ec9ae",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/3104931/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:45:36.601544+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 1.1.5 (53,056 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/3104931/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "3104931"
+      }
+    ]
+  },
+  {
+    "ioc": "9925dfe3317001f7e725b7406b919c81cab41031488a4301fa34c4bcb354bbc7",
+    "ioc_type": "sha256",
+    "original_ioc": "9925dfe3317001f7e725b7406b919c81cab41031488a4301fa34c4bcb354bbc7",
+    "hunt_ioc": "9925dfe3317001f7e725b7406b919c81cab41031488a4301fa34c4bcb354bbc7",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/3143039/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:49:14.245359+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 1.0.6 (37,733 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/3143039/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "3143039"
+      }
+    ]
+  },
+  {
+    "ioc": "9c4820c1d61add5a3f11081aad725004d279b2b2d10ba63ad2db8fb2e843f2aa",
+    "ioc_type": "sha256",
+    "original_ioc": "9c4820c1d61add5a3f11081aad725004d279b2b2d10ba63ad2db8fb2e843f2aa",
+    "hunt_ioc": "9c4820c1d61add5a3f11081aad725004d279b2b2d10ba63ad2db8fb2e843f2aa",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/3098785/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:45:36.537912+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 1.1.2 (40,144 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/3098785/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "3098785"
+      }
+    ]
+  },
+  {
+    "ioc": "c96f8af3b802e9b48082f43140dbe2cea92867dd28d8e2392c005a6e8fae98c3",
+    "ioc_type": "sha256",
+    "original_ioc": "c96f8af3b802e9b48082f43140dbe2cea92867dd28d8e2392c005a6e8fae98c3",
+    "hunt_ioc": "c96f8af3b802e9b48082f43140dbe2cea92867dd28d8e2392c005a6e8fae98c3",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/3134771/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:48:01.852791+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 1.0.4 (39,583 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/3134771/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "3134771"
+      }
+    ]
+  },
+  {
+    "ioc": "cb79f11e75e876fb660c824211c056afd238df2b04f308a757f6040132f8fd59",
+    "ioc_type": "sha256",
+    "original_ioc": "cb79f11e75e876fb660c824211c056afd238df2b04f308a757f6040132f8fd59",
+    "hunt_ioc": "cb79f11e75e876fb660c824211c056afd238df2b04f308a757f6040132f8fd59",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/3111438/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:46:49.129766+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 1.0.0 (31,946 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/3111438/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "3111438"
+      }
+    ]
+  },
+  {
+    "ioc": "cf8bb4d23099160a365dad622ceeab65a0c065a833c56e085753aebe6e0e8945",
+    "ioc_type": "sha256",
+    "original_ioc": "cf8bb4d23099160a365dad622ceeab65a0c065a833c56e085753aebe6e0e8945",
+    "hunt_ioc": "cf8bb4d23099160a365dad622ceeab65a0c065a833c56e085753aebe6e0e8945",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/3118601/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:46:49.187236+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 1.0.4 (57,705 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/3118601/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "3118601"
+      }
+    ]
+  },
+  {
+    "ioc": "f0e2066bef7e41d3ad2249510f7472948d9b7ee1231ddeaea113a03183f3b899",
+    "ioc_type": "sha256",
+    "original_ioc": "f0e2066bef7e41d3ad2249510f7472948d9b7ee1231ddeaea113a03183f3b899",
+    "hunt_ioc": "f0e2066bef7e41d3ad2249510f7472948d9b7ee1231ddeaea113a03183f3b899",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious Firefox extension distribution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "Mozilla Add-ons"
+    ],
+    "source_article": [
+      "Malicious Firefox add-ons investigation",
+      "Public affected-version file metadata"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+      "https://addons.mozilla.org/api/v5/addons/addon/2979084/"
+    ],
+    "article_published_date": [
+      "2026-12-14T18:54:50.924Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T14:44:23.979131+00:00",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Whole Firefox extension package, version 3.2.5 (32,898 bytes). Socket confirmed continued distribution on December 14. Mozilla identifies these exact package bytes.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Malicious Firefox add-ons investigation",
+        "url": "https://www.socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+        "published_at": "2026-12-14T18:54:50.924Z",
+        "updated_at": "2026-12-14T20:17:53.000Z",
+        "retrieval_method": "Dated investigator statement, affected-version table and package checksum appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14",
+          "detail": "Socket’s December 14 UTC report explicitly confirmed that all 19 affected add-ons remained live at the time of writing. Its version table and checksum appendix, joined to the public Mozilla file record, identify this specific package.",
+          "timezone": "UTC",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Mozilla Add-ons",
+        "article_title": "Public affected-version file metadata",
+        "url": "https://addons.mozilla.org/api/v5/addons/addon/2979084/",
+        "published_at": null,
+        "updated_at": null,
+        "retrieval_method": "Public numeric add-on and version metadata, including whole-package size and typed SHA-256",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [
+          "The current version and checksum matched on both registry reads. The release upload date is separate from the dated confirmation."
+        ],
+        "source_id": "2979084"
+      }
+    ]
+  },
+  {
+    "ioc": "https://wpopupmakerr.com/c-assets/loader.js",
+    "ioc_type": "url",
+    "original_ioc": "https://wpopupmakerr.com/c-assets/loader.js",
+    "hunt_ioc": "https://wpopupmakerr.com/c-assets/loader.js",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Popup Maker notification feed compromise",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Wordfence"
+    ],
+    "source_article": [
+      "Popup Maker supply-chain compromise"
+    ],
+    "source_url": [
+      "https://www.wordfence.com/blog/2026/12/popup-maker-supply-chain-compromise/"
+    ],
+    "article_published_date": [
+      "2026-12-13"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-15T15:00:14Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The compromised WordPress plugin notice still referenced this exact loader URL at 03:58 UTC on December 14. Match the complete URL.",
+    "sources": [
+      {
+        "organization": "Wordfence",
+        "article_title": "Popup Maker supply-chain compromise",
+        "url": "https://www.wordfence.com/blog/2026/12/popup-maker-supply-chain-compromise/",
+        "published_at": "2026-12-13",
+        "updated_at": null,
+        "retrieval_method": "Original report, UTC feed check, embedded URL and indicator table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-15T13:59:10Z",
+        "discovery_context": [],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-14T03:58:00Z",
+          "detail": "Wordfence confirmed that the poisoned notice was still served at 03:58 UTC on December 14. The notice and the indicator table identify the same complete loader URL.",
+          "window": "48h"
+        }
+      }
+    ]
+  }
+]
