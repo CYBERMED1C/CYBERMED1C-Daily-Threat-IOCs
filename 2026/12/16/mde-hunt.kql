@@ -1,0 +1,30 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-16
+// Requires Microsoft Defender for Endpoint telemetry and the tables below.
+// Compare the exact hostname or the complete case-sensitive URL.
+// Decimal-host URLs require preservation of the original spelling.
+// SHA256 may be absent for downloads, non-executables and memory-only activity.
+// Statically reviewed. This query has not been run in a live Defender tenant.
+let DomainIOCs = dynamic(["deck-luck.com"]);
+let URLIOCs = dynamic(["http://109.238.87.4:46001/i126","http://3024601841:1999/c","https://cdn.jsdelivr.net/gh/vitest-core/vitest-core-assets@main/query-code.js","http://143.198.171.155/hello.png"]);
+let SHA256IOCs = dynamic(["99e2740d5b3ce0b2d3b72e624530c20a48343333288eee41fa0cdd830abfefd9","fb603f9e5a3031e03a857e80e410dd78eac34bc43cb0005db73d61b860a1d349","5ee58a8554411c2adf9bfdeb8729d0d97795f102026efcc2ad42abfd7d76510c","065376da349175ce1819732a7c1f1ddb30ca16483568e5ffa1cc417eec4f7694","3a998799cef30697f2bf625643b39fd274d9003ae5f82ef6aaf8c15311b35c16","d224f48e9708c0a724dfcfcf5d5198f6d4f353510ea7f78bae3c4039b56b17e8","97d141c318ddf1c78c12c7b767ab9a383f8a84bd380cf73bed50a6a196f90585","de09d20ba1f8b44a2aacc11c4ac24a21c7ab0be56cbb1d21bd98c9deefd05d55","dadaab5c1773134873c4c1561471a364abdb5228a0ffcadb34c27ce54ff6046e","2d6a46aa4eb0dd75c1632233c8eed50fd4c0a6c73919d99a188b9fb99af901f7","30d8a30a0a9606cf7b4813eed6ed7f7e031b899718f608194a0a90364caeff8f"]);
+union
+(
+DeviceNetworkEvents
+| where Timestamp >= ago(30d)
+| extend RemoteHost = tolower(tostring(parse_url(iff(RemoteUrl contains "://", RemoteUrl, strcat("https://", RemoteUrl))).Host))
+| where RemoteHost in (DomainIOCs) or RemoteUrl in (URLIOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Network", RemoteIP, RemoteUrl, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256, SHA1 = InitiatingProcessSHA1, MD5 = InitiatingProcessMD5
+),
+(
+DeviceFileEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "File", RemoteIP = FileOriginIP, RemoteUrl = FileOriginUrl, FileName, SHA256, SHA1, MD5
+),
+(
+DeviceProcessEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Process", RemoteIP = "", RemoteUrl = "", FileName, SHA256, SHA1, MD5
+)
+| top 500 by Timestamp desc

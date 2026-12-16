@@ -1,0 +1,17 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-16
+// Requires compatible ECS-mapped logs-* indexes and all fields used by WHERE.
+// Narrow FROM or adapt mappings if fields are absent, multivalued or conflict.
+// Compare the exact hostname or the complete case-sensitive URL.
+// Decimal-host URLs require preservation of the original spelling.
+// Statically reviewed. This query has not been run against a live Elastic cluster.
+FROM logs-*
+| WHERE @timestamp >= NOW() - 30 DAYS
+| WHERE url.full IN ("http://109.238.87.4:46001/i126", "http://3024601841:1999/c", "https://cdn.jsdelivr.net/gh/vitest-core/vitest-core-assets@main/query-code.js", "http://143.198.171.155/hello.png")
+    OR TO_LOWER(destination.domain) IN ("deck-luck.com")
+    OR TO_LOWER(dns.question.name) IN ("deck-luck.com")
+    OR TO_LOWER(url.domain) IN ("deck-luck.com")
+    OR TO_LOWER(file.hash.sha256) IN ("99e2740d5b3ce0b2d3b72e624530c20a48343333288eee41fa0cdd830abfefd9", "fb603f9e5a3031e03a857e80e410dd78eac34bc43cb0005db73d61b860a1d349", "5ee58a8554411c2adf9bfdeb8729d0d97795f102026efcc2ad42abfd7d76510c", "065376da349175ce1819732a7c1f1ddb30ca16483568e5ffa1cc417eec4f7694", "3a998799cef30697f2bf625643b39fd274d9003ae5f82ef6aaf8c15311b35c16", "d224f48e9708c0a724dfcfcf5d5198f6d4f353510ea7f78bae3c4039b56b17e8", "97d141c318ddf1c78c12c7b767ab9a383f8a84bd380cf73bed50a6a196f90585", "de09d20ba1f8b44a2aacc11c4ac24a21c7ab0be56cbb1d21bd98c9deefd05d55", "dadaab5c1773134873c4c1561471a364abdb5228a0ffcadb34c27ce54ff6046e", "2d6a46aa4eb0dd75c1632233c8eed50fd4c0a6c73919d99a188b9fb99af901f7", "30d8a30a0a9606cf7b4813eed6ed7f7e031b899718f608194a0a90364caeff8f")
+    OR TO_LOWER(process.hash.sha256) IN ("99e2740d5b3ce0b2d3b72e624530c20a48343333288eee41fa0cdd830abfefd9", "fb603f9e5a3031e03a857e80e410dd78eac34bc43cb0005db73d61b860a1d349", "5ee58a8554411c2adf9bfdeb8729d0d97795f102026efcc2ad42abfd7d76510c", "065376da349175ce1819732a7c1f1ddb30ca16483568e5ffa1cc417eec4f7694", "3a998799cef30697f2bf625643b39fd274d9003ae5f82ef6aaf8c15311b35c16", "d224f48e9708c0a724dfcfcf5d5198f6d4f353510ea7f78bae3c4039b56b17e8", "97d141c318ddf1c78c12c7b767ab9a383f8a84bd380cf73bed50a6a196f90585", "de09d20ba1f8b44a2aacc11c4ac24a21c7ab0be56cbb1d21bd98c9deefd05d55", "dadaab5c1773134873c4c1561471a364abdb5228a0ffcadb34c27ce54ff6046e", "2d6a46aa4eb0dd75c1632233c8eed50fd4c0a6c73919d99a188b9fb99af901f7", "30d8a30a0a9606cf7b4813eed6ed7f7e031b899718f608194a0a90364caeff8f")
+| KEEP @timestamp, host.*, event.*, destination.*, dns.*, url.*, file.*, process.*
+| SORT @timestamp DESC
+| LIMIT 500

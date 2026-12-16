@@ -1,0 +1,904 @@
+[
+  {
+    "ioc": "http://109.238.87.4:46001/i126",
+    "ioc_type": "url",
+    "original_ioc": "http://109.238.87.4:46001/i126",
+    "hunt_ioc": "http://109.238.87.4:46001/i126",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Bex build hook compromise",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Socket",
+      "StepSecurity"
+    ],
+    "source_article": [
+      "Bex compromise and first-generation hooks",
+      "Bex compromise timeline and POST destination"
+    ],
+    "source_url": [
+      "https://www.socket.dev/blog/bex-compromise",
+      "https://www.stepsecurity.io/blog/bex-co-bex-compromise"
+    ],
+    "article_published_date": [
+      "2026-12-15",
+      "2026-12-15"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-16T15:16:42Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The first Bex hook targeted this exact POST destination. The timestamp records placement of the hook. A request alone cannot establish data loss.",
+    "sources": [
+      {
+        "organization": "Socket",
+        "article_title": "Bex compromise and first-generation hooks",
+        "url": "https://www.socket.dev/blog/bex-compromise",
+        "published_at": "2026-12-15",
+        "updated_at": null,
+        "retrieval_method": "UTC incident chronology and first-generation network indicator",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": [
+          "The Hacker News reported the Bex compromise and linked to the Socket and StepSecurity investigations."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-15T09:31:53Z",
+          "detail": "Socket timed the first malicious hook to 09:31:53 UTC on December 15 and identified its exact destination. StepSecurity lists the same URL as the POST endpoint.",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "Bex compromise timeline and POST destination",
+        "url": "https://www.stepsecurity.io/blog/bex-co-bex-compromise",
+        "published_at": "2026-12-15",
+        "updated_at": null,
+        "retrieval_method": "Independent timeline and typed URL table",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "deck-luck.com",
+    "ioc_type": "domain",
+    "original_ioc": "deck-luck.com",
+    "hunt_ioc": "deck-luck.com",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "Hostile Harbor phishing",
+    "malware_family": "Hostile Harbor",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Huntress"
+    ],
+    "source_article": [
+      "Hostile Harbor phishing kit and relay infrastructure"
+    ],
+    "source_url": [
+      "https://www.huntress.com/blog/hostile-harbor-phishing-kit"
+    ],
+    "article_published_date": [
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-16T15:16:42Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Huntress confirmed the kit was using this relay on December 11. Match the exact hostname only.",
+    "sources": [
+      {
+        "organization": "Huntress",
+        "article_title": "Hostile Harbor phishing kit and relay infrastructure",
+        "url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "Dated relay observation and active infrastructure table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": [
+          "BleepingComputer reported the investigation and named the kit."
+        ],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-11",
+          "detail": "Huntress identified the domain in the December 11 replay page observation and marked it as the active Socket.IO relay in its indicator table.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "99e2740d5b3ce0b2d3b72e624530c20a48343333288eee41fa0cdd830abfefd9",
+    "ioc_type": "sha256",
+    "original_ioc": "99e2740d5b3ce0b2d3b72e624530c20a48343333288eee41fa0cdd830abfefd9",
+    "hunt_ioc": "99e2740d5b3ce0b2d3b72e624530c20a48343333288eee41fa0cdd830abfefd9",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "NemesIIS second-stage delivery",
+    "malware_family": "NmsLoader",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blackfish Security"
+    ],
+    "source_article": [
+      "NemesIIS fileless second-stage captures"
+    ],
+    "source_url": [
+      "https://blackfish-defended.com/research/nemesiis-fileless-stage2-turf-war/"
+    ],
+    "article_published_date": [
+      "2026-12-13"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-16T15:16:42Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. The hash identifies godpotato_loader.exe in the December 12–13 captures. A memory-only load may leave no matching file event.",
+    "sources": [
+      {
+        "organization": "Blackfish Security",
+        "article_title": "NemesIIS fileless second-stage captures",
+        "url": "https://blackfish-defended.com/research/nemesiis-fileless-stage2-turf-war/",
+        "published_at": "2026-12-13",
+        "updated_at": null,
+        "retrieval_method": "Dated sensor captures, artifact comparison and SHA-256 appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": [
+          "The Hacker News and BleepingComputer linked this investigation in their coverage of IIS exploitation. Blackfish did not attribute these captures to the Autohunt worm."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12",
+          "detail": "Blackfish captured this 20,480-byte .NET executable in IIS traffic beginning December 12 at 00:51 UTC and continuing through December 13 at 18:40 UTC. Its comparison table pairs the SHA-256 and MD5.",
+          "window": "7d"
+        },
+        "alternate_hashes": {
+          "md5": "1a0174afe2a2afd91014004c161aa74e"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "fb603f9e5a3031e03a857e80e410dd78eac34bc43cb0005db73d61b860a1d349",
+    "ioc_type": "sha256",
+    "original_ioc": "fb603f9e5a3031e03a857e80e410dd78eac34bc43cb0005db73d61b860a1d349",
+    "hunt_ioc": "fb603f9e5a3031e03a857e80e410dd78eac34bc43cb0005db73d61b860a1d349",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "NemesIIS second-stage delivery",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blackfish Security"
+    ],
+    "source_article": [
+      "NemesIIS fileless second-stage captures"
+    ],
+    "source_url": [
+      "https://blackfish-defended.com/research/nemesiis-fileless-stage2-turf-war/"
+    ],
+    "article_published_date": [
+      "2026-12-13"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-16T15:16:42Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. This is yk_aio.dll from the December 13 captures. The hash covers the miner dropper, which can load in memory.",
+    "sources": [
+      {
+        "organization": "Blackfish Security",
+        "article_title": "NemesIIS fileless second-stage captures",
+        "url": "https://blackfish-defended.com/research/nemesiis-fileless-stage2-turf-war/",
+        "published_at": "2026-12-13",
+        "updated_at": null,
+        "retrieval_method": "Dated sensor captures, artifact comparison and SHA-256 appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": [
+          "The Hacker News and BleepingComputer linked this investigation in their coverage of IIS exploitation. Blackfish did not attribute these captures to the Autohunt worm."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "Blackfish captured this 10,240-byte DLL in IIS traffic on December 13 at 16:54 and 17:34 UTC. Its comparison table pairs the SHA-256 and MD5.",
+          "window": "7d"
+        },
+        "alternate_hashes": {
+          "md5": "51648a69a6693a567c14da1307424353"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://3024601841:1999/c",
+    "ioc_type": "url",
+    "original_ioc": "http://3024601841:1999/c",
+    "hunt_ioc": "http://3024601841:1999/c",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "NemesIIS script delivery",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Field Effect"
+    ],
+    "source_article": [
+      "NemesIIS campaign evolution and download indicators"
+    ],
+    "source_url": [
+      "https://fieldeffect.com/blog/nemesiis-how-the-campaign-evolved"
+    ],
+    "article_published_date": [
+      "2026-12-10"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-16T15:16:42Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. This script download used a decimal host. Only logs that retain the complete literal URL can match.",
+    "sources": [
+      {
+        "organization": "Field Effect",
+        "article_title": "NemesIIS campaign evolution and download indicators",
+        "url": "https://fieldeffect.com/blog/nemesiis-how-the-campaign-evolved",
+        "published_at": "2026-12-10",
+        "updated_at": null,
+        "retrieval_method": "Observed command and UTC first-seen table in the expanded investigation",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": [
+          "The dated network table was checked separately from the original publication date."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-11",
+          "detail": "Field Effect recorded this HTTP script download on December 11 UTC. Its command example and network table identify the literal decimal host, port 1999 and path /c.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "5ee58a8554411c2adf9bfdeb8729d0d97795f102026efcc2ad42abfd7d76510c",
+    "ioc_type": "sha256",
+    "original_ioc": "5ee58a8554411c2adf9bfdeb8729d0d97795f102026efcc2ad42abfd7d76510c",
+    "hunt_ioc": "5ee58a8554411c2adf9bfdeb8729d0d97795f102026efcc2ad42abfd7d76510c",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "ANGEL1C implant distribution",
+    "malware_family": "ANGEL1C",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blackfish Security"
+    ],
+    "source_article": [
+      "ANGEL1C MIPS32 implant inventory"
+    ],
+    "source_url": [
+      "https://blackfish-defended.com/research/angel1c-post-quantum-mips32-implant/"
+    ],
+    "article_published_date": [
+      "2026-12-13"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-16T15:16:42Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Blackfish identified alld in the December 13 staging inventory. This hash covers the larger MIPS32 build.",
+    "sources": [
+      {
+        "organization": "Blackfish Security",
+        "article_title": "ANGEL1C MIPS32 implant inventory",
+        "url": "https://blackfish-defended.com/research/angel1c-post-quantum-mips32-implant/",
+        "published_at": "2026-12-13",
+        "updated_at": null,
+        "retrieval_method": "Dated staging observation and paired file hashes",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": [
+          "The publisher's research index listed this separate investigation alongside its IIS report."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "Blackfish identified a server distributing two implants on December 13. The dated inventory pairs this SHA-256 and MD5 with the 432,176-byte MIPS32 file alld.",
+          "window": "7d"
+        },
+        "alternate_hashes": {
+          "md5": "bfb284338f4b8d17e1926a45a0560427"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "065376da349175ce1819732a7c1f1ddb30ca16483568e5ffa1cc417eec4f7694",
+    "ioc_type": "sha256",
+    "original_ioc": "065376da349175ce1819732a7c1f1ddb30ca16483568e5ffa1cc417eec4f7694",
+    "hunt_ioc": "065376da349175ce1819732a7c1f1ddb30ca16483568e5ffa1cc417eec4f7694",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "ANGEL1C implant distribution",
+    "malware_family": "ANGEL1C",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Blackfish Security"
+    ],
+    "source_article": [
+      "ANGEL1C MIPS32 implant inventory"
+    ],
+    "source_url": [
+      "https://blackfish-defended.com/research/angel1c-post-quantum-mips32-implant/"
+    ],
+    "article_published_date": [
+      "2026-12-13"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-16T15:16:42Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Blackfish identified agent-small-mipsel.bin in the December 13 staging inventory. This hash covers the smaller router build.",
+    "sources": [
+      {
+        "organization": "Blackfish Security",
+        "article_title": "ANGEL1C MIPS32 implant inventory",
+        "url": "https://blackfish-defended.com/research/angel1c-post-quantum-mips32-implant/",
+        "published_at": "2026-12-13",
+        "updated_at": null,
+        "retrieval_method": "Dated staging observation and paired file hashes",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": [
+          "The publisher's research index listed this separate investigation alongside its IIS report."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "Blackfish identified a server distributing two implants on December 13. The dated inventory pairs this SHA-256 and MD5 with the 332,644-byte MIPS32 file agent-small-mipsel.bin.",
+          "window": "7d"
+        },
+        "alternate_hashes": {
+          "md5": "99d7a88362cdb065bb5a4478f11b4a2c"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "3a998799cef30697f2bf625643b39fd274d9003ae5f82ef6aaf8c15311b35c16",
+    "ioc_type": "sha256",
+    "original_ioc": "3a998799cef30697f2bf625643b39fd274d9003ae5f82ef6aaf8c15311b35c16",
+    "hunt_ioc": "3a998799cef30697f2bf625643b39fd274d9003ae5f82ef6aaf8c15311b35c16",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious npm assessment kit",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Protet",
+      "Protet"
+    ],
+    "source_article": [
+      "Runtime loader and stealer in npm packages",
+      "The assessment kit, version by version"
+    ],
+    "source_url": [
+      "https://protet.io/disclosures/exchangedevlab-check-1.2.8",
+      "https://protet.io/disclosures/npm-assessment-kit-stealer-vitest-core"
+    ],
+    "article_published_date": [
+      "2026-12-14",
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-16T15:16:42Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. The hash covers the complete @exchangedevlab/check 1.2.8 package archive from the December 13 execution chain.",
+    "sources": [
+      {
+        "organization": "Protet",
+        "article_title": "Runtime loader and stealer in npm packages",
+        "url": "https://protet.io/disclosures/exchangedevlab-check-1.2.8",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "Timed execution analysis and version-specific indicators",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": [
+          "OpenSSF malicious package reports led to the investigator's technical disclosure."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T20:23:44Z",
+          "detail": "Protet observed @exchangedevlab/check 1.2.8 load @vitest-core/vitest 0.0.5 in a controlled run starting December 13 at 20:23:44 UTC. The investigator's checksum table identifies the @exchangedevlab/check 1.2.8 package archive.",
+          "window": "7d"
+        }
+      },
+      {
+        "organization": "Protet",
+        "article_title": "The assessment kit, version by version",
+        "url": "https://protet.io/disclosures/npm-assessment-kit-stealer-vitest-core",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "Same investigation, evidence ledger and artifact inventory",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "d224f48e9708c0a724dfcfcf5d5198f6d4f353510ea7f78bae3c4039b56b17e8",
+    "ioc_type": "sha256",
+    "original_ioc": "d224f48e9708c0a724dfcfcf5d5198f6d4f353510ea7f78bae3c4039b56b17e8",
+    "hunt_ioc": "d224f48e9708c0a724dfcfcf5d5198f6d4f353510ea7f78bae3c4039b56b17e8",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious npm assessment kit",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Protet",
+      "Protet"
+    ],
+    "source_article": [
+      "Runtime loader and stealer in npm packages",
+      "The assessment kit, version by version"
+    ],
+    "source_url": [
+      "https://protet.io/disclosures/exchangedevlab-check-1.2.8",
+      "https://protet.io/disclosures/npm-assessment-kit-stealer-vitest-core"
+    ],
+    "article_published_date": [
+      "2026-12-14",
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-16T15:16:42Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. The hash covers the complete @vitest-core/vitest 0.0.5 package archive used in the December 13 chain.",
+    "sources": [
+      {
+        "organization": "Protet",
+        "article_title": "Runtime loader and stealer in npm packages",
+        "url": "https://protet.io/disclosures/exchangedevlab-check-1.2.8",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "Timed execution analysis and version-specific indicators",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": [
+          "OpenSSF malicious package reports led to the investigator's technical disclosure."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T20:23:44Z",
+          "detail": "Protet observed @exchangedevlab/check 1.2.8 load @vitest-core/vitest 0.0.5 in a controlled run starting December 13 at 20:23:44 UTC. The investigator's checksum table identifies the @vitest-core/vitest 0.0.5 package archive.",
+          "window": "7d"
+        }
+      },
+      {
+        "organization": "Protet",
+        "article_title": "The assessment kit, version by version",
+        "url": "https://protet.io/disclosures/npm-assessment-kit-stealer-vitest-core",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "Same investigation, evidence ledger and artifact inventory",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "97d141c318ddf1c78c12c7b767ab9a383f8a84bd380cf73bed50a6a196f90585",
+    "ioc_type": "sha256",
+    "original_ioc": "97d141c318ddf1c78c12c7b767ab9a383f8a84bd380cf73bed50a6a196f90585",
+    "hunt_ioc": "97d141c318ddf1c78c12c7b767ab9a383f8a84bd380cf73bed50a6a196f90585",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious npm assessment kit",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Protet"
+    ],
+    "source_article": [
+      "Runtime loader and stealer in npm packages"
+    ],
+    "source_url": [
+      "https://protet.io/disclosures/exchangedevlab-check-1.2.8"
+    ],
+    "article_published_date": [
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-16T15:16:42Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. This is the cli.js entry point from @exchangedevlab/check 1.2.8 that invoked the loader on December 13.",
+    "sources": [
+      {
+        "organization": "Protet",
+        "article_title": "Runtime loader and stealer in npm packages",
+        "url": "https://protet.io/disclosures/exchangedevlab-check-1.2.8",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "Timed execution analysis and version-specific indicators",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": [
+          "OpenSSF malicious package reports led to the investigator's technical disclosure."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T20:23:44Z",
+          "detail": "Protet observed @exchangedevlab/check 1.2.8 load @vitest-core/vitest 0.0.5 in a controlled run starting December 13 at 20:23:44 UTC. The investigator's checksum table identifies cli.js in @exchangedevlab/check 1.2.8.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "de09d20ba1f8b44a2aacc11c4ac24a21c7ab0be56cbb1d21bd98c9deefd05d55",
+    "ioc_type": "sha256",
+    "original_ioc": "de09d20ba1f8b44a2aacc11c4ac24a21c7ab0be56cbb1d21bd98c9deefd05d55",
+    "hunt_ioc": "de09d20ba1f8b44a2aacc11c4ac24a21c7ab0be56cbb1d21bd98c9deefd05d55",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious npm assessment kit",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Protet"
+    ],
+    "source_article": [
+      "Runtime loader and stealer in npm packages"
+    ],
+    "source_url": [
+      "https://protet.io/disclosures/exchangedevlab-check-1.2.8"
+    ],
+    "article_published_date": [
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-16T15:16:42Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. This runtime.cjs loader from @vitest-core/vitest 0.0.5 ran on December 13. Version 0.0.4 has a different hash.",
+    "sources": [
+      {
+        "organization": "Protet",
+        "article_title": "Runtime loader and stealer in npm packages",
+        "url": "https://protet.io/disclosures/exchangedevlab-check-1.2.8",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "Timed execution analysis and version-specific indicators",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": [
+          "OpenSSF malicious package reports led to the investigator's technical disclosure."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T20:23:44Z",
+          "detail": "Protet observed @exchangedevlab/check 1.2.8 load @vitest-core/vitest 0.0.5 in a controlled run starting December 13 at 20:23:44 UTC. The investigator's checksum table identifies internal/runtime.cjs in @vitest-core/vitest 0.0.5.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "dadaab5c1773134873c4c1561471a364abdb5228a0ffcadb34c27ce54ff6046e",
+    "ioc_type": "sha256",
+    "original_ioc": "dadaab5c1773134873c4c1561471a364abdb5228a0ffcadb34c27ce54ff6046e",
+    "hunt_ioc": "dadaab5c1773134873c4c1561471a364abdb5228a0ffcadb34c27ce54ff6046e",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious npm assessment kit",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Protet",
+      "Protet"
+    ],
+    "source_article": [
+      "Runtime loader and stealer in npm packages",
+      "The assessment kit, version by version"
+    ],
+    "source_url": [
+      "https://protet.io/disclosures/exchangedevlab-check-1.2.8",
+      "https://protet.io/disclosures/npm-assessment-kit-stealer-vitest-core"
+    ],
+    "article_published_date": [
+      "2026-12-14",
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-16T15:16:42Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. This is the December 13 query-code.js stealer. Its bytes differ from the earlier helper served at a separate path.",
+    "sources": [
+      {
+        "organization": "Protet",
+        "article_title": "Runtime loader and stealer in npm packages",
+        "url": "https://protet.io/disclosures/exchangedevlab-check-1.2.8",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "Timed execution analysis and version-specific indicators",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": [
+          "OpenSSF malicious package reports led to the investigator's technical disclosure."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "Protet observed execution of the stealer on December 13 and verified the 32,803-byte query-code.js response against this SHA-256 at about 20:40 UTC.",
+          "window": "7d"
+        }
+      },
+      {
+        "organization": "Protet",
+        "article_title": "The assessment kit, version by version",
+        "url": "https://protet.io/disclosures/npm-assessment-kit-stealer-vitest-core",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "Same investigation, evidence ledger and artifact inventory",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "https://cdn.jsdelivr.net/gh/vitest-core/vitest-core-assets@main/query-code.js",
+    "ioc_type": "url",
+    "original_ioc": "https://cdn.jsdelivr.net/gh/vitest-core/vitest-core-assets@main/query-code.js",
+    "hunt_ioc": "https://cdn.jsdelivr.net/gh/vitest-core/vitest-core-assets@main/query-code.js",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Malicious npm assessment kit",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Protet",
+      "Protet"
+    ],
+    "source_article": [
+      "Runtime loader and stealer in npm packages",
+      "The assessment kit, version by version"
+    ],
+    "source_url": [
+      "https://protet.io/disclosures/exchangedevlab-check-1.2.8",
+      "https://protet.io/disclosures/npm-assessment-kit-stealer-vitest-core"
+    ],
+    "article_published_date": [
+      "2026-12-14",
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-16T15:16:42Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Match the complete shared-service URL for the December 13 download. The investigator received HTTP 404 on December 14.",
+    "sources": [
+      {
+        "organization": "Protet",
+        "article_title": "Runtime loader and stealer in npm packages",
+        "url": "https://protet.io/disclosures/exchangedevlab-check-1.2.8",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "Timed execution analysis and version-specific indicators",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": [
+          "OpenSSF malicious package reports led to the investigator's technical disclosure."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "Protet confirmed the exact @main URL served the 32,803-byte stealer at about 20:40 UTC on December 13. A second check returned HTTP 404 on December 14.",
+          "window": "7d"
+        }
+      },
+      {
+        "organization": "Protet",
+        "article_title": "The assessment kit, version by version",
+        "url": "https://protet.io/disclosures/npm-assessment-kit-stealer-vitest-core",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "Same investigation, evidence ledger and artifact inventory",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "2d6a46aa4eb0dd75c1632233c8eed50fd4c0a6c73919d99a188b9fb99af901f7",
+    "ioc_type": "sha256",
+    "original_ioc": "2d6a46aa4eb0dd75c1632233c8eed50fd4c0a6c73919d99a188b9fb99af901f7",
+    "hunt_ioc": "2d6a46aa4eb0dd75c1632233c8eed50fd4c0a6c73919d99a188b9fb99af901f7",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Zotero MCP supply-chain compromise",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "Socket"
+    ],
+    "source_article": [
+      "Zotero MCP 0.18.1 runtime test and checksum table",
+      "Zotero MCP compromise and macOS binary analysis"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+      "https://socket.dev/blog/zotero-mcp-compromise"
+    ],
+    "article_published_date": [
+      "2026-12-10",
+      "2026-12-11"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-16T15:16:42Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. The December 10 test launched MyApp inside the macOS bundle. This hash identifies the executable. The delivery ZIP was already published.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "Zotero MCP 0.18.1 runtime test and checksum table",
+        "url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+        "published_at": "2026-12-10",
+        "updated_at": null,
+        "retrieval_method": "Timed controlled execution, exact bundle path and SHA-256 table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": [
+          "The Hacker News linked StepSecurity and Socket in earlier coverage. Reviewing OpenSSF's component record distinguished the inner executable from the archived ZIP."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-10T20:52:22Z",
+          "detail": "StepSecurity observed version 0.18.1 launch MyApp.app/Contents/MacOS/MyApp in a controlled macOS test at 20:52:22 UTC on December 10. StepSecurity and Socket identify the same universal Mach-O file by SHA-256.",
+          "window": "7d"
+        }
+      },
+      {
+        "organization": "Socket",
+        "article_title": "Zotero MCP compromise and macOS binary analysis",
+        "url": "https://socket.dev/blog/zotero-mcp-compromise",
+        "published_at": "2026-12-11",
+        "updated_at": null,
+        "retrieval_method": "Independent macOS binary analysis and typed checksum table",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "30d8a30a0a9606cf7b4813eed6ed7f7e031b899718f608194a0a90364caeff8f",
+    "ioc_type": "sha256",
+    "original_ioc": "30d8a30a0a9606cf7b4813eed6ed7f7e031b899718f608194a0a90364caeff8f",
+    "hunt_ioc": "30d8a30a0a9606cf7b4813eed6ed7f7e031b899718f608194a0a90364caeff8f",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "NEMGUARD activity on IIS",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "NEMGUARD activity on IIS and SharePoint sensors"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/nemesiis-nemguard-crew-patches-servers-it-breaks-into"
+    ],
+    "article_published_date": [
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-16T15:16:42Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Lupovis observed delivery attempts for Chrome-2.exe on December 12 and 13. The hash identifies the Windows executable only.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "NEMGUARD activity on IIS and SharePoint sensors",
+        "url": "https://www.lupovis.io/blog/nemesiis-nemguard-crew-patches-servers-it-breaks-into",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "UTC sensor timeline, installer description and payload checksum",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": [
+          "The earlier Vite research cited by the archive led to this separate IIS investigation."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T12:04:00Z",
+          "detail": "Lupovis recorded an install request for Chrome-2.exe at 12:04 UTC on December 13 after earlier attempts on December 12. The report identifies the 7,793,746-byte Windows executable by SHA-256. The sensors did not run it.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://143.198.171.155/hello.png",
+    "ioc_type": "url",
+    "original_ioc": "http://143.198.171.155/hello.png",
+    "hunt_ioc": "http://143.198.171.155/hello.png",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "NemesIIS loader requests",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "NemesIIS loader timelines and alternate payload URL"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/nemesiis-sorry-ransomware-loader"
+    ],
+    "article_published_date": [
+      "2026-12-13"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-16T15:16:42Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. The December 12 requests directed the loader to this URL. The payload family is unknown. A URL match does not establish that the file ran.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "NemesIIS loader timelines and alternate payload URL",
+        "url": "https://www.lupovis.io/blog/nemesiis-sorry-ransomware-loader",
+        "published_at": "2026-12-13",
+        "updated_at": null,
+        "retrieval_method": "UTC request timeline, URL mapping and network appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-16T13:59:17Z",
+        "discovery_context": [
+          "The NEMGUARD investigation linked this earlier sensor report. A separate delivery path was already in the archive."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T06:25:00Z",
+          "detail": "Lupovis recorded four malicious loader requests naming hello.png between 06:25 and 11:43 UTC on December 12. Its network table gives the exact HTTP URL. The researchers did not retrieve the file.",
+          "window": "7d"
+        }
+      }
+    ]
+  }
+]
