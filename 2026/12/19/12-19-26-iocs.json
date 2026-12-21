@@ -1,0 +1,1071 @@
+[
+  {
+    "ioc": "e62495e1e7195c1dbcec684d15e62944d4986fb2d1d05e1523c3f723ec7f3038",
+    "ioc_type": "sha256",
+    "original_ioc": "e62495e1e7195c1dbcec684d15e62944d4986fb2d1d05e1523c3f723ec7f3038",
+    "hunt_ioc": "e62495e1e7195c1dbcec684d15e62944d4986fb2d1d05e1523c3f723ec7f3038",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "WebRTC checkout skimmer",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Sansec",
+      "Report URI"
+    ],
+    "source_article": [
+      "WebRTC skimmer in a shared jQuery distribution",
+      "One jQuery File, 285 Stores"
+    ],
+    "source_url": [
+      "https://sansec.io/research#:~:text=WebRTC%20card%20skimmer%20targets%20furniture%20stores",
+      "https://blog.report-uri.com/#:~:text=One%20jQuery%20File%2C%20285%20Stores"
+    ],
+    "article_published_date": [
+      "2026-12-18",
+      "2026-12-19"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Digest of the complete infected jQuery file. A clean copy has a different hash at the same URL.",
+    "sources": [
+      {
+        "organization": "Sansec",
+        "article_title": "WebRTC skimmer in a shared jQuery distribution",
+        "url": "https://sansec.io/research#:~:text=WebRTC%20card%20skimmer%20targets%20furniture%20stores",
+        "published_at": "2026-12-18",
+        "updated_at": null,
+        "retrieval_method": "December 18 delivery check and separate hashes for the complete file, clean file, appended loader and remote skimmer",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "Following the WebRTC campaign reported in The Hacker News led to a separate Sansec investigation on December 18."
+        ],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-18",
+          "detail": "On December 18 Sansec confirmed that the CDN continued serving the infected file and that 79 stores still loaded it. The indicator table gives this SHA-256 for the entire modified script.",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Report URI",
+        "article_title": "One jQuery File, 285 Stores",
+        "url": "https://blog.report-uri.com/#:~:text=One%20jQuery%20File%2C%20285%20Stores",
+        "published_at": "2026-12-19",
+        "updated_at": null,
+        "retrieval_method": "Independent file inventory and affected storefront count in the December 19 article",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "d75cbe861f66224023c73af9d8173b02f554eee52b7979953869d99aa56c31d0",
+    "ioc_type": "sha256",
+    "original_ioc": "d75cbe861f66224023c73af9d8173b02f554eee52b7979953869d99aa56c31d0",
+    "hunt_ioc": "d75cbe861f66224023c73af9d8173b02f554eee52b7979953869d99aa56c31d0",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "WebRTC checkout skimmer",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Sansec",
+      "Report URI"
+    ],
+    "source_article": [
+      "WebRTC skimmer in a shared jQuery distribution",
+      "One jQuery File, 285 Stores"
+    ],
+    "source_url": [
+      "https://sansec.io/research#:~:text=WebRTC%20card%20skimmer%20targets%20furniture%20stores",
+      "https://blog.report-uri.com/#:~:text=One%20jQuery%20File%2C%20285%20Stores"
+    ],
+    "article_published_date": [
+      "2026-12-18",
+      "2026-12-19"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Digest of the appended ChatSDK loader alone. A whole-file hash will differ.",
+    "sources": [
+      {
+        "organization": "Sansec",
+        "article_title": "WebRTC skimmer in a shared jQuery distribution",
+        "url": "https://sansec.io/research#:~:text=WebRTC%20card%20skimmer%20targets%20furniture%20stores",
+        "published_at": "2026-12-18",
+        "updated_at": null,
+        "retrieval_method": "December 18 delivery check and separate hashes for the complete file, clean file, appended loader and remote skimmer",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "Following the WebRTC campaign reported in The Hacker News led to a separate Sansec investigation on December 18."
+        ],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-18",
+          "detail": "Sansec confirmed continued distribution on December 18 of the jQuery file with this loader appended. Its table separately identifies the exact bytes of the added code.",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Report URI",
+        "article_title": "One jQuery File, 285 Stores",
+        "url": "https://blog.report-uri.com/#:~:text=One%20jQuery%20File%2C%20285%20Stores",
+        "published_at": "2026-12-19",
+        "updated_at": null,
+        "retrieval_method": "Independent file inventory and affected storefront count in the December 19 article",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "a120ab6379b50f874dc0f410d1fc521df366862a222f28bf9acf41a179f87852",
+    "ioc_type": "sha256",
+    "original_ioc": "a120ab6379b50f874dc0f410d1fc521df366862a222f28bf9acf41a179f87852",
+    "hunt_ioc": "a120ab6379b50f874dc0f410d1fc521df366862a222f28bf9acf41a179f87852",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Vite backdoor",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "Vite backdoor and the quick check script"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity"
+    ],
+    "article_published_date": [
+      "2026-12-13"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. The 923-byte triage script ran as part of a Vite intrusion. Inspect retained script content. File telemetry may miss it.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "Vite backdoor and the quick check script",
+        "url": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity",
+        "published_at": "2026-12-13",
+        "updated_at": null,
+        "retrieval_method": "UTC sensor timeline, single-relay request sequence and appendix of four script hashes",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "Review of the Vite sensor report separated the quick check from three main payloads already covered."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T19:47:30Z",
+          "detail": "Lupovis recorded an 80-request run starting at 19:47:30 UTC on December 12. The request sequence includes the quick check. The appendix identifies that script by size and SHA-256.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "185.177.72.45",
+    "ioc_type": "ip",
+    "original_ioc": "185.177.72.45",
+    "hunt_ioc": "185.177.72.45",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NemesIIS exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "SecurityScorecard"
+    ],
+    "source_article": [
+      "NemesIIS activity after exploitation"
+    ],
+    "source_url": [
+      "https://securityscorecard.com/resources/research/nemesiis-cve-2026-142748-what-attackers-did-after-the-exploit-worked/"
+    ],
+    "article_published_date": [
+      "2026-12-16"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming web requests to an IIS sensor. Review requests for repeated attempts to read server environment variables.",
+    "sources": [
+      {
+        "organization": "SecurityScorecard",
+        "article_title": "NemesIIS activity after exploitation",
+        "url": "https://securityscorecard.com/resources/research/nemesiis-cve-2026-142748-what-attackers-did-after-the-exploit-worked/",
+        "published_at": "2026-12-16",
+        "updated_at": null,
+        "retrieval_method": "STRIKE sensor observations and source and retrieval tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "Follow-up on NemesIIS coverage led to independent HTTP sensor observations from SecurityScorecard."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "SecurityScorecard recorded the same source repeating its environment variable queries in eight rounds on December 12 and 13. The last confirmed day was December 13.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "179.43.140.215",
+    "ioc_type": "ip",
+    "original_ioc": "179.43.140.215",
+    "hunt_ioc": "179.43.140.215",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NemesIIS exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "SecurityScorecard"
+    ],
+    "source_article": [
+      "NemesIIS activity after exploitation"
+    ],
+    "source_url": [
+      "https://securityscorecard.com/resources/research/nemesiis-cve-2026-142748-what-attackers-did-after-the-exploit-worked/"
+    ],
+    "article_published_date": [
+      "2026-12-16"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming IIS exploit source. Check for command execution and a follow-up download attempt.",
+    "sources": [
+      {
+        "organization": "SecurityScorecard",
+        "article_title": "NemesIIS activity after exploitation",
+        "url": "https://securityscorecard.com/resources/research/nemesiis-cve-2026-142748-what-attackers-did-after-the-exploit-worked/",
+        "published_at": "2026-12-16",
+        "updated_at": null,
+        "retrieval_method": "STRIKE sensor observations and source and retrieval tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "Follow-up on NemesIIS coverage led to independent HTTP sensor observations from SecurityScorecard."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-14",
+          "detail": "SecurityScorecard recorded this source sending commands and an instruction to fetch nk_fud_a.exe on December 14. Its separate infrastructure observations do not establish attribution.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "http://179.43.183.154/httpdl/nk_fud_a.exe",
+    "ioc_type": "url",
+    "original_ioc": "http://179.43.183.154/httpdl/nk_fud_a.exe",
+    "hunt_ioc": "http://179.43.183.154/httpdl/nk_fud_a.exe",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "NemesIIS exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "SecurityScorecard"
+    ],
+    "source_article": [
+      "NemesIIS activity after exploitation"
+    ],
+    "source_url": [
+      "https://securityscorecard.com/resources/research/nemesiis-cve-2026-142748-what-attackers-did-after-the-exploit-worked/"
+    ],
+    "article_published_date": [
+      "2026-12-16"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Exact URL in a malicious download instruction. Receipt of the file was unconfirmed.",
+    "sources": [
+      {
+        "organization": "SecurityScorecard",
+        "article_title": "NemesIIS activity after exploitation",
+        "url": "https://securityscorecard.com/resources/research/nemesiis-cve-2026-142748-what-attackers-did-after-the-exploit-worked/",
+        "published_at": "2026-12-16",
+        "updated_at": null,
+        "retrieval_method": "STRIKE sensor observations and source and retrieval tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "Follow-up on NemesIIS coverage led to independent HTTP sensor observations from SecurityScorecard."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-14",
+          "detail": "On December 14 the SecurityScorecard sensor received an instruction to retrieve nk_fud_a.exe. Its download table supplies the complete case-sensitive URL for this attempt.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "130.12.182.25",
+    "ioc_type": "ip",
+    "original_ioc": "130.12.182.25",
+    "hunt_ioc": "130.12.182.25",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NemesIIS exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "AhnLab"
+    ],
+    "source_article": [
+      "NemesIIS attack requests and incident response"
+    ],
+    "source_url": [
+      "https://www.ahnlab.com/en/contents/content-center/36451"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming IIS source. Look for repeated network configuration queries initiated through web requests.",
+    "sources": [
+      {
+        "organization": "AhnLab",
+        "article_title": "NemesIIS attack requests and incident response",
+        "url": "https://www.ahnlab.com/en/contents/content-center/36451",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "AhnLab tables 4, 5 and 7 and the incident chronology, checked against the Korean ASEC report",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "Review of Microsoft IIS exploitation led to AhnLab’s case-by-case records of incoming commands and payload retrieval."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "AhnLab recorded 66 network configuration commands from this address over four days, December 13 through 16. The source appears in both the command and indicator tables.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "85.155.14.97",
+    "ioc_type": "ip",
+    "original_ioc": "85.155.14.97",
+    "hunt_ioc": "85.155.14.97",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NemesIIS exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "AhnLab"
+    ],
+    "source_article": [
+      "NemesIIS attack requests and incident response"
+    ],
+    "source_url": [
+      "https://www.ahnlab.com/en/contents/content-center/36451"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming IIS source associated with two attempts to collect configuration files and credentials.",
+    "sources": [
+      {
+        "organization": "AhnLab",
+        "article_title": "NemesIIS attack requests and incident response",
+        "url": "https://www.ahnlab.com/en/contents/content-center/36451",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "AhnLab tables 4, 5 and 7 and the incident chronology, checked against the Korean ASEC report",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "Review of Microsoft IIS exploitation led to AhnLab’s case-by-case records of incoming commands and payload retrieval."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "On December 16 AhnLab recorded this same source in two distinct groups of commands targeting configuration data and secrets. Both map to a single incoming address.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "160.30.50.119",
+    "ioc_type": "ip",
+    "original_ioc": "160.30.50.119",
+    "hunt_ioc": "160.30.50.119",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NemesIIS exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "AhnLab"
+    ],
+    "source_article": [
+      "NemesIIS attack requests and incident response"
+    ],
+    "source_url": [
+      "https://www.ahnlab.com/en/contents/content-center/36451"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming IIS source for a run.ps1 download and execution command. Distinguish it from the script host.",
+    "sources": [
+      {
+        "organization": "AhnLab",
+        "article_title": "NemesIIS attack requests and incident response",
+        "url": "https://www.ahnlab.com/en/contents/content-center/36451",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "AhnLab tables 4, 5 and 7 and the incident chronology, checked against the Korean ASEC report",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "Review of Microsoft IIS exploitation led to AhnLab’s case-by-case records of incoming commands and payload retrieval."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "AhnLab recorded this source sending the command to fetch and run run.ps1 on December 13 in the first remote execution case in table 4.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "91.92.47.16",
+    "ioc_type": "ip",
+    "original_ioc": "91.92.47.16",
+    "hunt_ioc": "91.92.47.16",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NemesIIS exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "AhnLab"
+    ],
+    "source_article": [
+      "NemesIIS attack requests and incident response"
+    ],
+    "source_url": [
+      "https://www.ahnlab.com/en/contents/content-center/36451"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming IIS source for commands to replace a running payload with win.exe.",
+    "sources": [
+      {
+        "organization": "AhnLab",
+        "article_title": "NemesIIS attack requests and incident response",
+        "url": "https://www.ahnlab.com/en/contents/content-center/36451",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "AhnLab tables 4, 5 and 7 and the incident chronology, checked against the Korean ASEC report",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "Review of Microsoft IIS exploitation led to AhnLab’s case-by-case records of incoming commands and payload retrieval."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "AhnLab observed this address sending the win.exe replacement command on December 16. The execution record and the source list identify the same address.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "143.244.55.21",
+    "ioc_type": "ip",
+    "original_ioc": "143.244.55.21",
+    "hunt_ioc": "143.244.55.21",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NemesIIS exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "AhnLab"
+    ],
+    "source_article": [
+      "NemesIIS attack requests and incident response"
+    ],
+    "source_url": [
+      "https://www.ahnlab.com/en/contents/content-center/36451"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming web source associated with an in-memory agent bootstrap attempt. Review IIS request logs.",
+    "sources": [
+      {
+        "organization": "AhnLab",
+        "article_title": "NemesIIS attack requests and incident response",
+        "url": "https://www.ahnlab.com/en/contents/content-center/36451",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "AhnLab tables 4, 5 and 7 and the incident chronology, checked against the Korean ASEC report",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "Review of Microsoft IIS exploitation led to AhnLab’s case-by-case records of incoming commands and payload retrieval."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "AhnLab identified this source among four addresses sending agent installation commands on December 15 and 16. December 16 is the end of the reported interval.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "45.227.254.63",
+    "ioc_type": "ip",
+    "original_ioc": "45.227.254.63",
+    "hunt_ioc": "45.227.254.63",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NemesIIS exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "AhnLab"
+    ],
+    "source_article": [
+      "NemesIIS attack requests and incident response"
+    ],
+    "source_url": [
+      "https://www.ahnlab.com/en/contents/content-center/36451"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming IIS exploit source. Check request and process logs to assess execution.",
+    "sources": [
+      {
+        "organization": "AhnLab",
+        "article_title": "NemesIIS attack requests and incident response",
+        "url": "https://www.ahnlab.com/en/contents/content-center/36451",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "AhnLab tables 4, 5 and 7 and the incident chronology, checked against the Korean ASEC report",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "Review of Microsoft IIS exploitation led to AhnLab’s case-by-case records of incoming commands and payload retrieval."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-14",
+          "detail": "On December 14 AhnLab recorded 58 HTTP 200 responses to attack requests from this address in a three-minute interval. Table 7 identifies the source. Response status alone cannot confirm execution.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "http://160.30.50.123/run.ps1",
+    "ioc_type": "url",
+    "original_ioc": "http://160.30.50.123/run.ps1",
+    "hunt_ioc": "http://160.30.50.123/run.ps1",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "NemesIIS exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "AhnLab"
+    ],
+    "source_article": [
+      "NemesIIS attack requests and incident response"
+    ],
+    "source_url": [
+      "https://www.ahnlab.com/en/contents/content-center/36451"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Exact script retrieval URL in a malicious IIS command. Check PowerShell network and proxy logs.",
+    "sources": [
+      {
+        "organization": "AhnLab",
+        "article_title": "NemesIIS attack requests and incident response",
+        "url": "https://www.ahnlab.com/en/contents/content-center/36451",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "AhnLab tables 4, 5 and 7 and the incident chronology, checked against the Korean ASEC report",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "Review of Microsoft IIS exploitation led to AhnLab’s case-by-case records of incoming commands and payload retrieval."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "AhnLab linked the December 13 run.ps1 command in table 4 to the complete URL in table 5 under the same case number.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://160.119.71.127/bins/win.exe",
+    "ioc_type": "url",
+    "original_ioc": "http://160.119.71.127/bins/win.exe",
+    "hunt_ioc": "http://160.119.71.127/bins/win.exe",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "NemesIIS exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "AhnLab"
+    ],
+    "source_article": [
+      "NemesIIS attack requests and incident response"
+    ],
+    "source_url": [
+      "https://www.ahnlab.com/en/contents/content-center/36451"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Exact download URL for win.exe. Verify retrieval separately from an incoming exploit request.",
+    "sources": [
+      {
+        "organization": "AhnLab",
+        "article_title": "NemesIIS attack requests and incident response",
+        "url": "https://www.ahnlab.com/en/contents/content-center/36451",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "AhnLab tables 4, 5 and 7 and the incident chronology, checked against the Korean ASEC report",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "Review of Microsoft IIS exploitation led to AhnLab’s case-by-case records of incoming commands and payload retrieval."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "AhnLab linked the December 16 WinHost replacement attempt in table 4 to this win.exe URL in table 5. The narrative identifies the same file and path.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://77.239.124.139:6488/v1/bootstrap",
+    "ioc_type": "url",
+    "original_ioc": "http://77.239.124.139:6488/v1/bootstrap",
+    "hunt_ioc": "http://77.239.124.139:6488/v1/bootstrap",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "NemesIIS exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "AhnLab"
+    ],
+    "source_article": [
+      "NemesIIS attack requests and incident response"
+    ],
+    "source_url": [
+      "https://www.ahnlab.com/en/contents/content-center/36451"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Exact bootstrap URL and port in a malicious agent installation command. Check for a matching outgoing request.",
+    "sources": [
+      {
+        "organization": "AhnLab",
+        "article_title": "NemesIIS attack requests and incident response",
+        "url": "https://www.ahnlab.com/en/contents/content-center/36451",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "AhnLab tables 4, 5 and 7 and the incident chronology, checked against the Korean ASEC report",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "Review of Microsoft IIS exploitation led to AhnLab’s case-by-case records of incoming commands and payload retrieval."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "AhnLab tied this bootstrap path and port to commands received on December 15 and 16 in its third remote execution case. December 16 is the upper bound.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "159.26.103.4",
+    "ioc_type": "ip",
+    "original_ioc": "159.26.103.4",
+    "hunt_ioc": "159.26.103.4",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "FortiWeb backdoor account abuse",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lava Security"
+    ],
+    "source_article": [
+      "FortiWeb CVE-2026-142383 and backdoor account abuse"
+    ],
+    "source_url": [
+      "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild"
+    ],
+    "article_published_date": [
+      "2026-12-16"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming web request source tied to creation of a backdoor administrator. Review historical management access and account changes.",
+    "sources": [
+      {
+        "organization": "Lava Security",
+        "article_title": "FortiWeb CVE-2026-142383 and backdoor account abuse",
+        "url": "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild",
+        "published_at": "2026-12-16",
+        "updated_at": null,
+        "retrieval_method": "Honeypot timeline, account creation table and supporting IOC appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "The Hacker News listed suspected sources. Lava Security identified five account creation sources in its first table."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "Lava Security tied this source to creation of an administrator account on its FortiWeb sensor during the December 15–16 observation period. December 16 is the upper bound. The request time was not specified.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "159.26.119.4",
+    "ioc_type": "ip",
+    "original_ioc": "159.26.119.4",
+    "hunt_ioc": "159.26.119.4",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "FortiWeb backdoor account abuse",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lava Security"
+    ],
+    "source_article": [
+      "FortiWeb CVE-2026-142383 and backdoor account abuse"
+    ],
+    "source_url": [
+      "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild"
+    ],
+    "article_published_date": [
+      "2026-12-16"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming web request source tied to creation of a backdoor administrator. Review historical management access and account changes.",
+    "sources": [
+      {
+        "organization": "Lava Security",
+        "article_title": "FortiWeb CVE-2026-142383 and backdoor account abuse",
+        "url": "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild",
+        "published_at": "2026-12-16",
+        "updated_at": null,
+        "retrieval_method": "Honeypot timeline, account creation table and supporting IOC appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "The Hacker News listed suspected sources. Lava Security identified five account creation sources in its first table."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "Lava Security tied this source to creation of an administrator account on its FortiWeb sensor during the December 15–16 observation period. December 16 is the upper bound. The request time was not specified.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "5.253.204.199",
+    "ioc_type": "ip",
+    "original_ioc": "5.253.204.199",
+    "hunt_ioc": "5.253.204.199",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "FortiWeb backdoor account abuse",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lava Security"
+    ],
+    "source_article": [
+      "FortiWeb CVE-2026-142383 and backdoor account abuse"
+    ],
+    "source_url": [
+      "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild"
+    ],
+    "article_published_date": [
+      "2026-12-16"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming web request source tied to creation of a backdoor administrator. Review historical management access and account changes.",
+    "sources": [
+      {
+        "organization": "Lava Security",
+        "article_title": "FortiWeb CVE-2026-142383 and backdoor account abuse",
+        "url": "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild",
+        "published_at": "2026-12-16",
+        "updated_at": null,
+        "retrieval_method": "Honeypot timeline, account creation table and supporting IOC appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "The Hacker News listed suspected sources. Lava Security identified five account creation sources in its first table."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "Lava Security tied this source to creation of an administrator account on its FortiWeb sensor during the December 15–16 observation period. December 16 is the upper bound. The request time was not specified.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "27.100.38.10",
+    "ioc_type": "ip",
+    "original_ioc": "27.100.38.10",
+    "hunt_ioc": "27.100.38.10",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "FortiWeb backdoor account abuse",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lava Security"
+    ],
+    "source_article": [
+      "FortiWeb CVE-2026-142383 and backdoor account abuse"
+    ],
+    "source_url": [
+      "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild"
+    ],
+    "article_published_date": [
+      "2026-12-16"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming web request source tied to creation of a backdoor administrator. Review historical management access and account changes.",
+    "sources": [
+      {
+        "organization": "Lava Security",
+        "article_title": "FortiWeb CVE-2026-142383 and backdoor account abuse",
+        "url": "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild",
+        "published_at": "2026-12-16",
+        "updated_at": null,
+        "retrieval_method": "Honeypot timeline, account creation table and supporting IOC appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "The Hacker News listed suspected sources. Lava Security identified five account creation sources in its first table."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "Lava Security tied this source to creation of an administrator account on its FortiWeb sensor during the December 15–16 observation period. December 16 is the upper bound. The request time was not specified.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "45.76.69.213",
+    "ioc_type": "ip",
+    "original_ioc": "45.76.69.213",
+    "hunt_ioc": "45.76.69.213",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "FortiWeb backdoor account abuse",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lava Security"
+    ],
+    "source_article": [
+      "FortiWeb CVE-2026-142383 and backdoor account abuse"
+    ],
+    "source_url": [
+      "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild"
+    ],
+    "article_published_date": [
+      "2026-12-16"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-19T14:51:00Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming web request source tied to creation of a backdoor administrator. Review historical management access and account changes.",
+    "sources": [
+      {
+        "organization": "Lava Security",
+        "article_title": "FortiWeb CVE-2026-142383 and backdoor account abuse",
+        "url": "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild",
+        "published_at": "2026-12-16",
+        "updated_at": null,
+        "retrieval_method": "Honeypot timeline, account creation table and supporting IOC appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-19T14:01:14Z",
+        "discovery_context": [
+          "The Hacker News listed suspected sources. Lava Security identified five account creation sources in its first table."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "Lava Security tied this source to creation of an administrator account on its FortiWeb sensor during the December 15–16 observation period. December 16 is the upper bound. The request time was not specified.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  }
+]

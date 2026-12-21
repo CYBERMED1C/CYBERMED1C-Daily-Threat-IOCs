@@ -17,5 +17,10 @@
 - [14 — December 14, 2026](14/)
 - [15 — December 15, 2026](15/)
 - [16 — December 16, 2026](16/)
+- [17 — December 17, 2026](17/)
+- [18 — December 18, 2026](18/)
+- [19 — December 19, 2026](19/)
+- [20 — December 20, 2026](20/)
+- [21 — December 21, 2026](21/)
 
 [2026 archive](../README.md)

@@ -1,0 +1,1344 @@
+[
+  {
+    "ioc": "08028c9f9b93be24124569b325d4c63aa22f49b0e1fd4eecbdab57c012874d66",
+    "ioc_type": "sha256",
+    "original_ioc": "08028c9f9b93be24124569b325d4c63aa22f49b0e1fd4eecbdab57c012874d66",
+    "hunt_ioc": "08028c9f9b93be24124569b325d4c63aa22f49b0e1fd4eecbdab57c012874d66",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "CryRaster npm delivery",
+    "malware_family": "CryBound",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "SafeDep"
+    ],
+    "source_article": [
+      "CryRaster and the four-stage npm delivery chain"
+    ],
+    "source_url": [
+      "https://safedep.io/blog/raster-svg-npm-svg-dropper"
+    ],
+    "article_published_date": [
+      "2026-12-18"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Electron loader from the affected build. The file ran under researcher control.",
+    "sources": [
+      {
+        "organization": "SafeDep",
+        "article_title": "CryRaster and the four-stage npm delivery chain",
+        "url": "https://safedep.io/blog/raster-svg-npm-svg-dropper",
+        "published_at": "2026-12-18",
+        "updated_at": "2026-12-18",
+        "retrieval_method": "Version table, recorded challenge and response sequence, file inventory and live-run results",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "Follow-up on SafeDep research linked by The Hacker News led to this separate investigation."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-18",
+          "detail": "SafeDep traced raster-svg 1.0.0 to the 1.4.2 installer and observed a live response on December 18. The captured request carried the matching digest of lib/app.js, the loader that obtained the next stage.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "9ad082d9e788f6d7870c72f45e64b789a0e44423927ee6a7a04838bc06fec13d",
+    "ioc_type": "sha256",
+    "original_ioc": "9ad082d9e788f6d7870c72f45e64b789a0e44423927ee6a7a04838bc06fec13d",
+    "hunt_ioc": "9ad082d9e788f6d7870c72f45e64b789a0e44423927ee6a7a04838bc06fec13d",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "CryRaster npm delivery",
+    "malware_family": "CryBound",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "SafeDep"
+    ],
+    "source_article": [
+      "CryRaster and the four-stage npm delivery chain"
+    ],
+    "source_url": [
+      "https://safedep.io/blog/raster-svg-npm-svg-dropper"
+    ],
+    "article_published_date": [
+      "2026-12-18"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Encrypted second stage in the Electron application. Compare the file before unpacking.",
+    "sources": [
+      {
+        "organization": "SafeDep",
+        "article_title": "CryRaster and the four-stage npm delivery chain",
+        "url": "https://safedep.io/blog/raster-svg-npm-svg-dropper",
+        "published_at": "2026-12-18",
+        "updated_at": "2026-12-18",
+        "retrieval_method": "Version table, recorded challenge and response sequence, file inventory and live-run results",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "Follow-up on SafeDep research linked by The Hacker News led to this separate investigation."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-18",
+          "detail": "SafeDep traced raster-svg 1.0.0 to the 1.4.2 installer and observed a live response on December 18. The live key exchange unlocked this exact encrypted second-stage container. The hash is for lib/cry.bin before decryption.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "b281406876c7d90d97b6ee19ba812d7a7a6f184207ff50b26ee8ca0e5173c4c1",
+    "ioc_type": "sha256",
+    "original_ioc": "b281406876c7d90d97b6ee19ba812d7a7a6f184207ff50b26ee8ca0e5173c4c1",
+    "hunt_ioc": "b281406876c7d90d97b6ee19ba812d7a7a6f184207ff50b26ee8ca0e5173c4c1",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "CryRaster npm delivery",
+    "malware_family": "CryBound",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "SafeDep"
+    ],
+    "source_article": [
+      "CryRaster and the four-stage npm delivery chain"
+    ],
+    "source_url": [
+      "https://safedep.io/blog/raster-svg-npm-svg-dropper"
+    ],
+    "article_published_date": [
+      "2026-12-18"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Decrypted second stage before Brotli decompression. This may appear only in memory.",
+    "sources": [
+      {
+        "organization": "SafeDep",
+        "article_title": "CryRaster and the four-stage npm delivery chain",
+        "url": "https://safedep.io/blog/raster-svg-npm-svg-dropper",
+        "published_at": "2026-12-18",
+        "updated_at": "2026-12-18",
+        "retrieval_method": "Version table, recorded challenge and response sequence, file inventory and live-run results",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "Follow-up on SafeDep research linked by The Hacker News led to this separate investigation."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-18",
+          "detail": "SafeDep traced raster-svg 1.0.0 to the 1.4.2 installer and observed a live response on December 18. Decrypting lib/cry.bin from that run produced the compressed second stage. The inventory identifies this intermediate form separately.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "27c9fbf820ef5ce042eea3d5a06c7ec63b3a92b93b4762a71f84f599788680a2",
+    "ioc_type": "sha256",
+    "original_ioc": "27c9fbf820ef5ce042eea3d5a06c7ec63b3a92b93b4762a71f84f599788680a2",
+    "hunt_ioc": "27c9fbf820ef5ce042eea3d5a06c7ec63b3a92b93b4762a71f84f599788680a2",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "CryRaster npm delivery",
+    "malware_family": "CryBound",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "SafeDep"
+    ],
+    "source_article": [
+      "CryRaster and the four-stage npm delivery chain"
+    ],
+    "source_url": [
+      "https://safedep.io/blog/raster-svg-npm-svg-dropper"
+    ],
+    "article_published_date": [
+      "2026-12-18"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Unpacked injector code cache. It may never appear as a file on disk.",
+    "sources": [
+      {
+        "organization": "SafeDep",
+        "article_title": "CryRaster and the four-stage npm delivery chain",
+        "url": "https://safedep.io/blog/raster-svg-npm-svg-dropper",
+        "published_at": "2026-12-18",
+        "updated_at": "2026-12-18",
+        "retrieval_method": "Version table, recorded challenge and response sequence, file inventory and live-run results",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "Follow-up on SafeDep research linked by The Hacker News led to this separate investigation."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-18",
+          "detail": "SafeDep traced raster-svg 1.0.0 to the 1.4.2 installer and observed a live response on December 18. The decompressed V8 code cache performed the check-in that led to the DLL response. The indicator table identifies the cache separately.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "2d0f3b843af70d8a8e9a52bd6fbc98c25d7a4130702d04974ea85fc501c98dcb",
+    "ioc_type": "sha256",
+    "original_ioc": "2d0f3b843af70d8a8e9a52bd6fbc98c25d7a4130702d04974ea85fc501c98dcb",
+    "hunt_ioc": "2d0f3b843af70d8a8e9a52bd6fbc98c25d7a4130702d04974ea85fc501c98dcb",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "CryRaster npm delivery",
+    "malware_family": "CryBound",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "SafeDep"
+    ],
+    "source_article": [
+      "CryRaster and the four-stage npm delivery chain"
+    ],
+    "source_url": [
+      "https://safedep.io/blog/raster-svg-npm-svg-dropper"
+    ],
+    "article_published_date": [
+      "2026-12-18"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "CryBound DLL returned during a test. Use the file hash because a system DLL name alone is ambiguous.",
+    "sources": [
+      {
+        "organization": "SafeDep",
+        "article_title": "CryRaster and the four-stage npm delivery chain",
+        "url": "https://safedep.io/blog/raster-svg-npm-svg-dropper",
+        "published_at": "2026-12-18",
+        "updated_at": "2026-12-18",
+        "retrieval_method": "Version table, recorded challenge and response sequence, file inventory and live-run results",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "Follow-up on SafeDep research linked by The Hacker News led to this separate investigation."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-18",
+          "detail": "SafeDep traced raster-svg 1.0.0 to the 1.4.2 installer and observed a live response on December 18. The server returned the 4,030,464-byte cry_advanced.dll during the controlled download. The stage-three table gives its digest.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://breakingxz.lat/xd",
+    "ioc_type": "url",
+    "original_ioc": "https://breakingxz.lat/xd",
+    "hunt_ioc": "https://breakingxz.lat/xd",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "CryRaster npm delivery",
+    "malware_family": "CryBound",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "SafeDep"
+    ],
+    "source_article": [
+      "CryRaster and the four-stage npm delivery chain"
+    ],
+    "source_url": [
+      "https://safedep.io/blog/raster-svg-npm-svg-dropper"
+    ],
+    "article_published_date": [
+      "2026-12-18"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exact loader challenge endpoint. The underlying provider serves unrelated customers.",
+    "sources": [
+      {
+        "organization": "SafeDep",
+        "article_title": "CryRaster and the four-stage npm delivery chain",
+        "url": "https://safedep.io/blog/raster-svg-npm-svg-dropper",
+        "published_at": "2026-12-18",
+        "updated_at": "2026-12-18",
+        "retrieval_method": "Version table, recorded challenge and response sequence, file inventory and live-run results",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "Follow-up on SafeDep research linked by The Hacker News led to this separate investigation."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-18",
+          "detail": "SafeDep traced raster-svg 1.0.0 to the 1.4.2 installer and observed a live response on December 18. The researcher allowed the loader to send two key requests to this exact HTTPS path and received the key for the second stage.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://breakingxz.lat/in/checkin",
+    "ioc_type": "url",
+    "original_ioc": "https://breakingxz.lat/in/checkin",
+    "hunt_ioc": "https://breakingxz.lat/in/checkin",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "CryRaster npm delivery",
+    "malware_family": "CryBound",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "SafeDep"
+    ],
+    "source_article": [
+      "CryRaster and the four-stage npm delivery chain"
+    ],
+    "source_url": [
+      "https://safedep.io/blog/raster-svg-npm-svg-dropper"
+    ],
+    "article_published_date": [
+      "2026-12-18"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exact injector check-in URL. Match the path and case. Do not block the hosting provider.",
+    "sources": [
+      {
+        "organization": "SafeDep",
+        "article_title": "CryRaster and the four-stage npm delivery chain",
+        "url": "https://safedep.io/blog/raster-svg-npm-svg-dropper",
+        "published_at": "2026-12-18",
+        "updated_at": "2026-12-18",
+        "retrieval_method": "Version table, recorded challenge and response sequence, file inventory and live-run results",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "Follow-up on SafeDep research linked by The Hacker News led to this separate investigation."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-18",
+          "detail": "SafeDep traced raster-svg 1.0.0 to the 1.4.2 installer and observed a live response on December 18. The researcher allowed one POST to this check-in path. The report lists the endpoint and describes the signed response.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://breakingxz.lat/in/blob?tier=basic",
+    "ioc_type": "url",
+    "original_ioc": "https://breakingxz.lat/in/blob?tier=basic",
+    "hunt_ioc": "https://breakingxz.lat/in/blob?tier=basic",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "CryRaster npm delivery",
+    "malware_family": "CryBound",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "SafeDep"
+    ],
+    "source_article": [
+      "CryRaster and the four-stage npm delivery chain"
+    ],
+    "source_url": [
+      "https://safedep.io/blog/raster-svg-npm-svg-dropper"
+    ],
+    "article_published_date": [
+      "2026-12-18"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Match the exact GET URL including the tier query. Request and response tiers differed.",
+    "sources": [
+      {
+        "organization": "SafeDep",
+        "article_title": "CryRaster and the four-stage npm delivery chain",
+        "url": "https://safedep.io/blog/raster-svg-npm-svg-dropper",
+        "published_at": "2026-12-18",
+        "updated_at": "2026-12-18",
+        "retrieval_method": "Version table, recorded challenge and response sequence, file inventory and live-run results",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "Follow-up on SafeDep research linked by The Hacker News led to this separate investigation."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-18",
+          "detail": "SafeDep traced raster-svg 1.0.0 to the 1.4.2 installer and observed a live response on December 18. The injector requested the reported blob path with the tier=basic query. The recorded response contained the advanced DLL.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "9b7b171eca570fcab59eed598b46185624fe85c5b5f6b6bd241696e6940805aa",
+    "ioc_type": "sha256",
+    "original_ioc": "9b7b171eca570fcab59eed598b46185624fe85c5b5f6b6bd241696e6940805aa",
+    "hunt_ioc": "9b7b171eca570fcab59eed598b46185624fe85c5b5f6b6bd241696e6940805aa",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "IIS2Bleed exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "IIS2Bleed activity from two separate operators"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/iis2bleed-attacker-toolkits-60488-targets-five-request-probe"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Digest of iis2bleed.py, the module used by the driver. Look for this on a possible scanning host. Target servers need not contain the file.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "IIS2Bleed activity from two separate operators",
+        "url": "https://www.lupovis.io/blog/iis2bleed-attacker-toolkits-60488-targets-five-request-probe",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "Operator A run output, evidence bounds and SHA-256 appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "The Hacker News linked the two-operator investigation in ThreatsDay. BleepingComputer reported the exploitation warning."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "Lupovis bounds the two runs between December 14 at 17:11 UTC and December 16 at 09:54 UTC. December 16 is the upper bound. The run outputs and file table identify iis2bleed.py as the module used by the driver.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "3194f6a52fcb5f586fea86d50b1f8bb87386a5b35b57c04a05bf5bb7c45266da",
+    "ioc_type": "sha256",
+    "original_ioc": "3194f6a52fcb5f586fea86d50b1f8bb87386a5b35b57c04a05bf5bb7c45266da",
+    "hunt_ioc": "3194f6a52fcb5f586fea86d50b1f8bb87386a5b35b57c04a05bf5bb7c45266da",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "IIS2Bleed exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "IIS2Bleed activity from two separate operators"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/iis2bleed-attacker-toolkits-60488-targets-five-request-probe"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Digest of drv_bleed.py, the driver for both runs. Look for this on a possible scanning host. Target servers need not contain the file.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "IIS2Bleed activity from two separate operators",
+        "url": "https://www.lupovis.io/blog/iis2bleed-attacker-toolkits-60488-targets-five-request-probe",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "Operator A run output, evidence bounds and SHA-256 appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "The Hacker News linked the two-operator investigation in ThreatsDay. BleepingComputer reported the exploitation warning."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "Lupovis bounds the two runs between December 14 at 17:11 UTC and December 16 at 09:54 UTC. December 16 is the upper bound. The run outputs and file table identify drv_bleed.py as the driver for both runs.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "fbac7985de5871fab8a01e4ffd807808c04d608bcd487b1ad938802fa599db37",
+    "ioc_type": "sha256",
+    "original_ioc": "fbac7985de5871fab8a01e4ffd807808c04d608bcd487b1ad938802fa599db37",
+    "hunt_ioc": "fbac7985de5871fab8a01e4ffd807808c04d608bcd487b1ad938802fa599db37",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "IIS2Bleed exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "IIS2Bleed activity from two separate operators"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/iis2bleed-attacker-toolkits-60488-targets-five-request-probe"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Digest of st_bleed.sh, the first probe launcher. Look for this on a possible scanning host. Target servers need not contain the file.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "IIS2Bleed activity from two separate operators",
+        "url": "https://www.lupovis.io/blog/iis2bleed-attacker-toolkits-60488-targets-five-request-probe",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "Operator A run output, evidence bounds and SHA-256 appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "The Hacker News linked the two-operator investigation in ThreatsDay. BleepingComputer reported the exploitation warning."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "Lupovis bounds the two runs between December 14 at 17:11 UTC and December 16 at 09:54 UTC. December 16 is the upper bound. The run outputs and file table identify st_bleed.sh as the first probe launcher.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "fdf9dc97f6d3453b35befb364fb065a7f44ab5c3ec68e540ebb3cb389eb9d847",
+    "ioc_type": "sha256",
+    "original_ioc": "fdf9dc97f6d3453b35befb364fb065a7f44ab5c3ec68e540ebb3cb389eb9d847",
+    "hunt_ioc": "fdf9dc97f6d3453b35befb364fb065a7f44ab5c3ec68e540ebb3cb389eb9d847",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "IIS2Bleed exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "IIS2Bleed activity from two separate operators"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/iis2bleed-attacker-toolkits-60488-targets-five-request-probe"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Digest of st_bsweep.sh, the bulk sweep launcher. Look for this on a possible scanning host. Target servers need not contain the file.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "IIS2Bleed activity from two separate operators",
+        "url": "https://www.lupovis.io/blog/iis2bleed-attacker-toolkits-60488-targets-five-request-probe",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "Operator A run output, evidence bounds and SHA-256 appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "The Hacker News linked the two-operator investigation in ThreatsDay. BleepingComputer reported the exploitation warning."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "Lupovis bounds the two runs between December 14 at 17:11 UTC and December 16 at 09:54 UTC. December 16 is the upper bound. The run outputs and file table identify st_bsweep.sh as the bulk sweep launcher.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "172.86.118.64",
+    "ioc_type": "ip",
+    "original_ioc": "172.86.118.64",
+    "hunt_ioc": "172.86.118.64",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "IIS2Bleed exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "IIS2Bleed activity from two separate operators"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/iis2bleed-attacker-toolkits-60488-targets-five-request-probe"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming sweep source. Check HTTPS ports 443 and 8443 for unusual range requests and allow for address reassignment.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "IIS2Bleed activity from two separate operators",
+        "url": "https://www.lupovis.io/blog/iis2bleed-attacker-toolkits-60488-targets-five-request-probe",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "Operator A run output, evidence bounds and SHA-256 appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "The Hacker News linked the two-operator investigation in ThreatsDay. BleepingComputer reported the exploitation warning."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "Lupovis bounds the two runs between December 14 at 17:11 UTC and December 16 at 09:54 UTC. December 16 is the upper bound. The indicator table identifies this IP as the source of both HTTP probes and the sweep. The sweep list identified HTTPS ports 443 and 8443.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTPS",
+        "observed_ports": [
+          443,
+          8443
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "df15eebcccfcbc6898bf59a61e46dd3098db33cd06da2ff234457cbb9ddc59b5",
+    "ioc_type": "sha256",
+    "original_ioc": "df15eebcccfcbc6898bf59a61e46dd3098db33cd06da2ff234457cbb9ddc59b5",
+    "hunt_ioc": "df15eebcccfcbc6898bf59a61e46dd3098db33cd06da2ff234457cbb9ddc59b5",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "NemesIIS staged tooling",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis",
+      "Hunt.io"
+    ],
+    "source_article": [
+      "NemesIIS campaign against IIS servers in Asia",
+      "NemesIIS activity across exposed directories"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/nemesiis-japan-operator-934-servers-three-confirmed",
+      "https://hunt.io/blog/nemesiis-cve-2026-142748-exploitation-open-directories"
+    ],
+    "article_published_date": [
+      "2026-12-17",
+      "2026-12-15"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. DLL staged for attempted delivery. Execution was unconfirmed. The reports disagree on the staging port.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "NemesIIS campaign against IIS servers in Asia",
+        "url": "https://www.lupovis.io/blog/nemesiis-japan-operator-934-servers-three-confirmed",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "UTC intrusion timeline and separate staging and file tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "The Hacker News linked this investigation from ThreatsDay."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T16:14:00Z",
+          "detail": "Lupovis documented SvcTelemetry.dll delivery attempts on December 12 from 00:22 through 16:14 UTC. The timestamp marks the interval end. Hunt.io matched the staged file by size and SHA-256.",
+          "window": "7d"
+        }
+      },
+      {
+        "organization": "Hunt.io",
+        "article_title": "NemesIIS activity across exposed directories",
+        "url": "https://hunt.io/blog/nemesiis-cve-2026-142748-exploitation-open-directories",
+        "published_at": "2026-12-15",
+        "updated_at": null,
+        "retrieval_method": "Comparison of the staged DLL file size and two digests",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [],
+        "alternate_hashes": {
+          "md5": "8beb06152c82557dbcf35b581f3d68cf"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "91.213.189.7",
+    "ioc_type": "ip",
+    "original_ioc": "91.213.189.7",
+    "hunt_ioc": "91.213.189.7",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NemesIIS staged tooling",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "NemesIIS campaign against IIS servers in Asia"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/nemesiis-japan-operator-934-servers-three-confirmed"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Inbound HTTP source only. Check for exploitation requests. Conflicting reports on staging ports prevent a reliable outbound URL match.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "NemesIIS campaign against IIS servers in Asia",
+        "url": "https://www.lupovis.io/blog/nemesiis-japan-operator-934-servers-three-confirmed",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "UTC intrusion timeline and separate staging and file tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "The Hacker News linked this investigation from ThreatsDay."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-14",
+          "detail": "Lupovis attributes scanning to this server and documents the December 14 HTTP exploitation rounds. The source address also served files, a separate role.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "198.211.104.54",
+    "ioc_type": "ip",
+    "original_ioc": "198.211.104.54",
+    "hunt_ioc": "198.211.104.54",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NemesIIS loader requests",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "NemesIIS loader requests recorded by decoy servers"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/nemesiis-sorry-ransomware-loader"
+    ],
+    "article_published_date": [
+      "2026-12-13"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Inbound exploit request naming data.js. The previously reported payload URL is separate from this source IP.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "NemesIIS loader requests recorded by decoy servers",
+        "url": "https://www.lupovis.io/blog/nemesiis-sorry-ransomware-loader",
+        "published_at": "2026-12-13",
+        "updated_at": null,
+        "retrieval_method": "Per-request UTC sensor timeline and source address table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "Follow-up on NemesIIS reporting led to Lupovis sensor records. The loader URLs appeared in earlier releases."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T22:04:00Z",
+          "detail": "Lupovis recorded a NemesIIS exploit request from this source at 22:04 UTC on December 12. The request named data.js as the next stage.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "168.144.137.247",
+    "ioc_type": "ip",
+    "original_ioc": "168.144.137.247",
+    "hunt_ioc": "168.144.137.247",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NemesIIS loader requests",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "NemesIIS loader requests recorded by decoy servers"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/nemesiis-sorry-ransomware-loader"
+    ],
+    "article_published_date": [
+      "2026-12-13"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Inbound exploit request naming data.js. The previously reported payload URL is separate from this source IP.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "NemesIIS loader requests recorded by decoy servers",
+        "url": "https://www.lupovis.io/blog/nemesiis-sorry-ransomware-loader",
+        "published_at": "2026-12-13",
+        "updated_at": null,
+        "retrieval_method": "Per-request UTC sensor timeline and source address table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "Follow-up on NemesIIS reporting led to Lupovis sensor records. The loader URLs appeared in earlier releases."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T10:49:00Z",
+          "detail": "Lupovis recorded a NemesIIS exploit request from this source at 10:49 UTC on December 13. The request named data.js as the next stage.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "143.198.171.155",
+    "ioc_type": "ip",
+    "original_ioc": "143.198.171.155",
+    "hunt_ioc": "143.198.171.155",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NemesIIS loader requests",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "NemesIIS loader requests recorded by decoy servers"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/nemesiis-sorry-ransomware-loader"
+    ],
+    "article_published_date": [
+      "2026-12-13"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Inbound exploit request naming hello.png. The previously reported payload URL is separate from this source IP.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "NemesIIS loader requests recorded by decoy servers",
+        "url": "https://www.lupovis.io/blog/nemesiis-sorry-ransomware-loader",
+        "published_at": "2026-12-13",
+        "updated_at": null,
+        "retrieval_method": "Per-request UTC sensor timeline and source address table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "Follow-up on NemesIIS reporting led to Lupovis sensor records. The loader URLs appeared in earlier releases."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T09:27:00Z",
+          "detail": "Lupovis recorded a NemesIIS exploit request from this source at 09:27 UTC on December 12. The request named hello.png as the next stage.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "64.225.113.131",
+    "ioc_type": "ip",
+    "original_ioc": "64.225.113.131",
+    "hunt_ioc": "64.225.113.131",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NemesIIS loader requests",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "NemesIIS loader requests recorded by decoy servers"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/nemesiis-sorry-ransomware-loader"
+    ],
+    "article_published_date": [
+      "2026-12-13"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Inbound exploit request naming hello.png. The previously reported payload URL is separate from this source IP.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "NemesIIS loader requests recorded by decoy servers",
+        "url": "https://www.lupovis.io/blog/nemesiis-sorry-ransomware-loader",
+        "published_at": "2026-12-13",
+        "updated_at": null,
+        "retrieval_method": "Per-request UTC sensor timeline and source address table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "Follow-up on NemesIIS reporting led to Lupovis sensor records. The loader URLs appeared in earlier releases."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12T11:43:00Z",
+          "detail": "Lupovis recorded a NemesIIS exploit request from this source at 11:43 UTC on December 12. The request named hello.png as the next stage.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "89.40.145.75",
+    "ioc_type": "ip",
+    "original_ioc": "89.40.145.75",
+    "hunt_ioc": "89.40.145.75",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NEMGUARD activity on IIS",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "NEMGUARD activity following NemesIIS exploitation"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/nemesiis-nemguard-crew-patches-servers-it-breaks-into"
+    ],
+    "article_published_date": [
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming IIS requests only. Look for guard launch attempts after the installer request.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "NEMGUARD activity following NemesIIS exploitation",
+        "url": "https://www.lupovis.io/blog/nemesiis-nemguard-crew-patches-servers-it-breaks-into",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "Independent sensor timelines and source address list",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "A review of earlier NemesIIS coverage distinguished the inbound addresses from a previously reported file."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-14",
+          "detail": "Lupovis recorded guard launch requests from this address between 00:12 and 00:38 UTC on December 14. The source table separates the install-only address from the other two.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "135.148.169.50",
+    "ioc_type": "ip",
+    "original_ioc": "135.148.169.50",
+    "hunt_ioc": "135.148.169.50",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NEMGUARD activity on IIS",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "NEMGUARD activity following NemesIIS exploitation"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/nemesiis-nemguard-crew-patches-servers-it-breaks-into"
+    ],
+    "article_published_date": [
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming IIS requests only. Look for guard launch attempts after the installer request.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "NEMGUARD activity following NemesIIS exploitation",
+        "url": "https://www.lupovis.io/blog/nemesiis-nemguard-crew-patches-servers-it-breaks-into",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "Independent sensor timelines and source address list",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "A review of earlier NemesIIS coverage distinguished the inbound addresses from a previously reported file."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-14",
+          "detail": "Lupovis recorded guard launch requests from this address between 00:12 and 00:38 UTC on December 14. The source table separates the install-only address from the other two.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "54.36.62.45",
+    "ioc_type": "ip",
+    "original_ioc": "54.36.62.45",
+    "hunt_ioc": "54.36.62.45",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NEMGUARD activity on IIS",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "NEMGUARD activity following NemesIIS exploitation"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/nemesiis-nemguard-crew-patches-servers-it-breaks-into"
+    ],
+    "article_published_date": [
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming IIS requests only. This source attempted installation without a later guard request.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "NEMGUARD activity following NemesIIS exploitation",
+        "url": "https://www.lupovis.io/blog/nemesiis-nemguard-crew-patches-servers-it-breaks-into",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "Independent sensor timelines and source address list",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "A review of earlier NemesIIS coverage distinguished the inbound addresses from a previously reported file."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T12:04:00Z",
+          "detail": "Lupovis recorded an install request for Chrome-2.exe from this address at 12:04 UTC on December 13. The source table separates the install-only address from the other two.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "198.46.87.192",
+    "ioc_type": "ip",
+    "original_ioc": "198.46.87.192",
+    "hunt_ioc": "198.46.87.192",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NemesIIS exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Field Effect",
+      "Field Effect"
+    ],
+    "source_article": [
+      "NemesIIS campaign evolution",
+      "Mass exploitation of NemesIIS against IIS servers"
+    ],
+    "source_url": [
+      "https://fieldeffect.com/blog/nemesiis-how-the-campaign-evolved",
+      "https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748"
+    ],
+    "article_published_date": [
+      "2026-12-10",
+      "2026-12-09"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming HTTP source for a command execution attempt. Review IIS logs and related process activity.",
+    "sources": [
+      {
+        "organization": "Field Effect",
+        "article_title": "NemesIIS campaign evolution",
+        "url": "https://fieldeffect.com/blog/nemesiis-how-the-campaign-evolved",
+        "published_at": "2026-12-10",
+        "updated_at": null,
+        "retrieval_method": "Per-indicator first-seen table and incident chronology in UTC",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "Follow-up on IIS coverage in BleepingComputer and The Record led to Field Effect telemetry."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-14T01:41:00Z",
+          "detail": "Field Effect traced a command execution attempt to this source on December 14 at 01:41 UTC. The network table separates the two sources.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      },
+      {
+        "organization": "Field Effect",
+        "article_title": "Mass exploitation of NemesIIS against IIS servers",
+        "url": "https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748",
+        "published_at": "2026-12-09",
+        "updated_at": "2026-12-16T21:30:00Z",
+        "retrieval_method": "December 14 incident update and indicator appendix",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "162.243.23.150",
+    "ioc_type": "ip",
+    "original_ioc": "162.243.23.150",
+    "hunt_ioc": "162.243.23.150",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NemesIIS exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Field Effect",
+      "Field Effect"
+    ],
+    "source_article": [
+      "NemesIIS campaign evolution",
+      "Mass exploitation of NemesIIS against IIS servers"
+    ],
+    "source_url": [
+      "https://fieldeffect.com/blog/nemesiis-how-the-campaign-evolved",
+      "https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748"
+    ],
+    "article_published_date": [
+      "2026-12-10",
+      "2026-12-09"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming HTTP source for an in-process exploit probe. Review IIS logs and related process activity.",
+    "sources": [
+      {
+        "organization": "Field Effect",
+        "article_title": "NemesIIS campaign evolution",
+        "url": "https://fieldeffect.com/blog/nemesiis-how-the-campaign-evolved",
+        "published_at": "2026-12-10",
+        "updated_at": null,
+        "retrieval_method": "Per-indicator first-seen table and incident chronology in UTC",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "Follow-up on IIS coverage in BleepingComputer and The Record led to Field Effect telemetry."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13T19:36:00Z",
+          "detail": "Field Effect traced an in-process exploit probe to this source on December 13 at 19:36 UTC. The network table separates the two sources.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      },
+      {
+        "organization": "Field Effect",
+        "article_title": "Mass exploitation of NemesIIS against IIS servers",
+        "url": "https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748",
+        "published_at": "2026-12-09",
+        "updated_at": "2026-12-16T21:30:00Z",
+        "retrieval_method": "December 14 incident update and indicator appendix",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "156.246.93.111",
+    "ioc_type": "ip",
+    "original_ioc": "156.246.93.111",
+    "hunt_ioc": "156.246.93.111",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "NemesIIS exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Field Effect"
+    ],
+    "source_article": [
+      "NemesIIS campaign evolution"
+    ],
+    "source_url": [
+      "https://fieldeffect.com/blog/nemesiis-how-the-campaign-evolved"
+    ],
+    "article_published_date": [
+      "2026-12-10"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-18T14:56:23Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Outbound staging on TCP 8081 and 80. Check for PowerShell fetching install.ps1.",
+    "sources": [
+      {
+        "organization": "Field Effect",
+        "article_title": "NemesIIS campaign evolution",
+        "url": "https://fieldeffect.com/blog/nemesiis-how-the-campaign-evolved",
+        "published_at": "2026-12-10",
+        "updated_at": null,
+        "retrieval_method": "Per-indicator first-seen table and incident chronology in UTC",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-18T13:58:47Z",
+        "discovery_context": [
+          "Follow-up on IIS coverage in BleepingComputer and The Record led to Field Effect telemetry."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-13",
+          "detail": "Field Effect observed PowerShell fetching install.ps1 from this IP on port 8081 and then port 80. Its network table dates staging to December 13 UTC.",
+          "window": "7d"
+        },
+        "indicator_role": "destination",
+        "observed_port": 8081,
+        "observed_service": "PowerShell script staging",
+        "observed_ports": [
+          8081,
+          80
+        ]
+      }
+    ]
+  }
+]

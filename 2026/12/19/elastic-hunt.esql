@@ -1,0 +1,15 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-19
+// Requires compatible ECS-mapped logs-* indexes and all fields used by WHERE.
+// Narrow FROM or adapt mappings if fields are absent, multivalued or conflict.
+// Match complete case-sensitive URLs, including path and query.
+// IP matches require a TCP source address and web destination port 80 or 443.
+// Statically reviewed. This query has not been run against a live Elastic cluster.
+FROM logs-*
+| WHERE @timestamp >= NOW() - 30 DAYS
+| WHERE url.full IN ("http://179.43.183.154/httpdl/nk_fud_a.exe", "http://160.30.50.123/run.ps1", "http://160.119.71.127/bins/win.exe", "http://77.239.124.139:6488/v1/bootstrap")
+    OR (network.transport == "tcp" AND source.ip IN (TO_IP("185.177.72.45"), TO_IP("179.43.140.215"), TO_IP("130.12.182.25"), TO_IP("85.155.14.97"), TO_IP("160.30.50.119"), TO_IP("91.92.47.16"), TO_IP("143.244.55.21"), TO_IP("45.227.254.63"), TO_IP("159.26.103.4"), TO_IP("159.26.119.4"), TO_IP("5.253.204.199"), TO_IP("27.100.38.10"), TO_IP("45.76.69.213")) AND destination.port IN (80, 443))
+    OR TO_LOWER(file.hash.sha256) IN ("e62495e1e7195c1dbcec684d15e62944d4986fb2d1d05e1523c3f723ec7f3038", "d75cbe861f66224023c73af9d8173b02f554eee52b7979953869d99aa56c31d0", "a120ab6379b50f874dc0f410d1fc521df366862a222f28bf9acf41a179f87852")
+    OR TO_LOWER(process.hash.sha256) IN ("e62495e1e7195c1dbcec684d15e62944d4986fb2d1d05e1523c3f723ec7f3038", "d75cbe861f66224023c73af9d8173b02f554eee52b7979953869d99aa56c31d0", "a120ab6379b50f874dc0f410d1fc521df366862a222f28bf9acf41a179f87852")
+| KEEP @timestamp, host.*, event.*, source.*, destination.*, network.*, url.*, file.*, process.*
+| SORT @timestamp DESC
+| LIMIT 500

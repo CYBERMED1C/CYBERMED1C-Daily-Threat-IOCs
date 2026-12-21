@@ -1,0 +1,30 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-20
+// Requires Microsoft Defender for Endpoint telemetry and the tables below.
+// Match complete case-sensitive URLs, including path and query.
+// IP matches require accepted inbound TCP on local web ports 80 or 443.
+// SHA256 may be absent for downloads, non-executables and memory-only activity.
+// Statically reviewed. This query has not been run in a live Defender tenant.
+let URLIOCs = dynamic(["https://nextjs-dev.pro/.well-known/pki-validation/ct-linux-amd64"]);
+let SHA256IOCs = dynamic(["141ee01f80c57df74a5e85661cbbd7dc1e60d83fac1e65c5450d26edc6ce9289","29068747c801adcb0cdc4c3fe3e8382714507354c6b3d30ea2234a95dd467c21","e9fa705c94c62c9d8e9ca53f0c18ea84d5081e233994559e78512ec08ba60d2c","8048135b73831d35b970a3475e40329ac921d602b8be108fd365a8f8b8ff7771","0606632a82730e1c9de47abe351a91ccf7e4e0e7e045746b14553189cb2c90af","7dfffdfe0a8c3f6bb29976c9f02d7465196dfb8f572d100010a96a8a5ef63c2e"]);
+let WebSourceIOCs = dynamic(["185.189.46.70","2.57.122.207"]);
+union
+(
+DeviceNetworkEvents
+| where Timestamp >= ago(30d)
+| where RemoteUrl in (URLIOCs)
+    or (ActionType == "InboundConnectionAccepted" and Protocol =~ "Tcp" and RemoteIP in (WebSourceIOCs) and LocalPort in (80, 443))
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Network", RemoteIP, RemotePort, LocalPort, Protocol, RemoteUrl, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256, SHA1 = InitiatingProcessSHA1, MD5 = InitiatingProcessMD5
+),
+(
+DeviceFileEvents
+| where Timestamp >= ago(30d)
+| where FileOriginUrl in (URLIOCs) or tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "File", RemoteIP = FileOriginIP, RemoteUrl = FileOriginUrl, FileName, SHA256, SHA1, MD5
+),
+(
+DeviceProcessEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Process", RemoteIP = "", RemoteUrl = "", FileName, SHA256, SHA1, MD5
+)
+| top 500 by Timestamp desc

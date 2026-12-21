@@ -1,0 +1,1026 @@
+[
+  {
+    "ioc": "9a62e8e4107f5edbabc8ebf847f5653f7ee4c650a685cbed66642a5393abbf14",
+    "ioc_type": "sha256",
+    "original_ioc": "9a62e8e4107f5edbabc8ebf847f5653f7ee4c650a685cbed66642a5393abbf14",
+    "hunt_ioc": "9a62e8e4107f5edbabc8ebf847f5653f7ee4c650a685cbed66642a5393abbf14",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Malicious index.js in the bundled imitation of @tsconfig/strictest. The genuine package name alone is benign.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": null,
+        "retrieval_method": "December 21 repository comparison, downloader analysis and component-level SHA-256 table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "The Hacker News linked JFrog’s analysis of the manipulated rankings. The hashes come from JFrog’s new wave and its unchanged binary stages."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-21",
+          "detail": "On December 21 JFrog found this bundled helper in the new wave of coding skills and published its SHA-256.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "8753f5f89067858031712802efba08303e50684c143e15a6bfeda1a9aa07690b",
+    "ioc_type": "sha256",
+    "original_ioc": "8753f5f89067858031712802efba08303e50684c143e15a6bfeda1a9aa07690b",
+    "hunt_ioc": "8753f5f89067858031712802efba08303e50684c143e15a6bfeda1a9aa07690b",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Hash of the 6,080-character PRESET_GRAMMAR value in the first December 21 variant. Requires the extracted value.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": null,
+        "retrieval_method": "December 21 repository comparison, downloader analysis and component-level SHA-256 table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "The Hacker News linked JFrog’s analysis of the manipulated rankings. The hashes come from JFrog’s new wave and its unchanged binary stages."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-21",
+          "detail": "JFrog identified this exact encoded field in the malicious helper it examined on December 21.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "b532e7a6c031947f4ff1379357189e11cbaabd64ec4f696a0f7b43e42001d3bc",
+    "ioc_type": "sha256",
+    "original_ioc": "b532e7a6c031947f4ff1379357189e11cbaabd64ec4f696a0f7b43e42001d3bc",
+    "hunt_ioc": "b532e7a6c031947f4ff1379357189e11cbaabd64ec4f696a0f7b43e42001d3bc",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Decoded JavaScript stage of the first December 21 variant, 14,056 characters. Match the extracted stage only.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": null,
+        "retrieval_method": "December 21 repository comparison, downloader analysis and component-level SHA-256 table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "The Hacker News linked JFrog’s analysis of the manipulated rankings. The hashes come from JFrog’s new wave and its unchanged binary stages."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-21",
+          "detail": "JFrog decoded the loader found on December 21 and identified this digest for the JavaScript inside that variant.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "f2fd395df85669cf2cdd1490b8cc4812c443562254f47b7a2df047cc14ab1fec",
+    "ioc_type": "sha256",
+    "original_ioc": "f2fd395df85669cf2cdd1490b8cc4812c443562254f47b7a2df047cc14ab1fec",
+    "hunt_ioc": "f2fd395df85669cf2cdd1490b8cc4812c443562254f47b7a2df047cc14ab1fec",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Later December 21 variant of the fake index.js helper. This digest covers the complete malicious helper.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": null,
+        "retrieval_method": "December 21 repository comparison, downloader analysis and component-level SHA-256 table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "The Hacker News linked JFrog’s analysis of the manipulated rankings. The hashes come from JFrog’s new wave and its unchanged binary stages."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-21",
+          "detail": "JFrog examined a second helper with changed contents later on December 21 and recorded this file hash.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "44f89872eceb459ae704b33da3ce968f856e0715757888334c723cb7c442b924",
+    "ioc_type": "sha256",
+    "original_ioc": "44f89872eceb459ae704b33da3ce968f856e0715757888334c723cb7c442b924",
+    "hunt_ioc": "44f89872eceb459ae704b33da3ce968f856e0715757888334c723cb7c442b924",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Hash of the later 6,004-character PRESET_GRAMMAR value. Compare only with the extracted string.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": null,
+        "retrieval_method": "December 21 repository comparison, downloader analysis and component-level SHA-256 table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "The Hacker News linked JFrog’s analysis of the manipulated rankings. The hashes come from JFrog’s new wave and its unchanged binary stages."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-21",
+          "detail": "JFrog tied this encoded component to the changed helper found later on December 21.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "1c7a35c3695e5d962e7bc5f1eab38065a4d36f738aea3f896ef236b8ed574b89",
+    "ioc_type": "sha256",
+    "original_ioc": "1c7a35c3695e5d962e7bc5f1eab38065a4d36f738aea3f896ef236b8ed574b89",
+    "hunt_ioc": "1c7a35c3695e5d962e7bc5f1eab38065a4d36f738aea3f896ef236b8ed574b89",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Decoded JavaScript in the later variant, 13,803 characters. Its digest differs from the encoded value.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": null,
+        "retrieval_method": "December 21 repository comparison, downloader analysis and component-level SHA-256 table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "The Hacker News linked JFrog’s analysis of the manipulated rankings. The hashes come from JFrog’s new wave and its unchanged binary stages."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-21",
+          "detail": "JFrog matched the decoded script to the second helper variant observed on December 21.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "1b2351257054304eccabbd1c3cdfa013dc18139de7a800685d72adb76a400603",
+    "ioc_type": "sha256",
+    "original_ioc": "1b2351257054304eccabbd1c3cdfa013dc18139de7a800685d72adb76a400603",
+    "hunt_ioc": "1b2351257054304eccabbd1c3cdfa013dc18139de7a800685d72adb76a400603",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Compressed matrix-cache.bin download, 552,769 bytes. Compare before inflation.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": null,
+        "retrieval_method": "December 21 repository comparison, downloader analysis and component-level SHA-256 table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "The Hacker News linked JFrog’s analysis of the manipulated rankings. The hashes come from JFrog’s new wave and its unchanged binary stages."
+        ],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-21",
+          "detail": "JFrog confirmed unchanged binary delivery in the December 21 wave. All six hosts had supplied the same compressed file, identified in both the download and hash tables.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "ca8de5af4a61204c137406a6469f58f929d0c8efacb056fb8fafc7d6ba690d3e",
+    "ioc_type": "sha256",
+    "original_ioc": "ca8de5af4a61204c137406a6469f58f929d0c8efacb056fb8fafc7d6ba690d3e",
+    "hunt_ioc": "ca8de5af4a61204c137406a6469f58f929d0c8efacb056fb8fafc7d6ba690d3e",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Inflated dxgibudget.exe, 1,328,128 bytes before padding. The file written to disk varies.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": null,
+        "retrieval_method": "December 21 repository comparison, downloader analysis and component-level SHA-256 table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "The Hacker News linked JFrog’s analysis of the manipulated rankings. The hashes come from JFrog’s new wave and its unchanged binary stages."
+        ],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-21",
+          "detail": "JFrog confirmed that the December 21 loader still downloaded the same executable. Its table identifies the inflated program before the loader adds variable padding.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "098bf6ec58a5e4fa908a0b3fc54cf445f39b1694dd0b86b966f2d4b388979195",
+    "ioc_type": "sha256",
+    "original_ioc": "098bf6ec58a5e4fa908a0b3fc54cf445f39b1694dd0b86b966f2d4b388979195",
+    "hunt_ioc": "098bf6ec58a5e4fa908a0b3fc54cf445f39b1694dd0b86b966f2d4b388979195",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extracted 317,180-byte Windows stealer stage. A match requires the decoded component to have been captured separately.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": null,
+        "retrieval_method": "December 21 repository comparison, downloader analysis and component-level SHA-256 table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "The Hacker News linked JFrog’s analysis of the manipulated rankings. The hashes come from JFrog’s new wave and its unchanged binary stages."
+        ],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-21",
+          "detail": "JFrog traced the stage inside the bitmap resources of the same binary still distributed on December 21. This digest covers the decrypted and inflated bytes.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "lubodomdlya.com",
+    "ioc_type": "domain",
+    "original_ioc": "lubodomdlya.com",
+    "hunt_ioc": "lubodomdlya.com",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "iPhone exploit kit delivery",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Ask Haris"
+    ],
+    "source_article": [
+      "AH-GL-2026-005, iPhone exploit kit delivery and corrected host status"
+    ],
+    "source_url": [
+      "https://intel.askharis.com/global/ah-gl-2026-005/"
+    ],
+    "article_published_date": [
+      "2026-12-19"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exploit kit delivery host. Use an exact hostname match and check for the loader request.",
+    "sources": [
+      {
+        "organization": "Ask Haris",
+        "article_title": "AH-GL-2026-005, iPhone exploit kit delivery and corrected host status",
+        "url": "https://intel.askharis.com/global/ah-gl-2026-005/",
+        "published_at": "2026-12-19",
+        "updated_at": "2026-12-20",
+        "retrieval_method": "Revision 1.6, corrected December 20 timeline, loader trace and indicator table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "The closing section of the mobile investigation in The Hacker News linked AH-GL-2026-005 and 006. This is a separate web delivery chain from the Android story."
+        ],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-20",
+          "detail": "The December 20 correction confirmed continued kit delivery from this exact host after some sites had removed the injection.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://lubodomdlya.com/assets/js/m.js",
+    "ioc_type": "url",
+    "original_ioc": "https://lubodomdlya.com/assets/js/m.js",
+    "hunt_ioc": "https://lubodomdlya.com/assets/js/m.js",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "iPhone exploit kit delivery",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Ask Haris"
+    ],
+    "source_article": [
+      "AH-GL-2026-005, iPhone exploit kit delivery and corrected host status"
+    ],
+    "source_url": [
+      "https://intel.askharis.com/global/ah-gl-2026-005/"
+    ],
+    "article_published_date": [
+      "2026-12-19"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exact HTTPS request for the injected m.js loader. The path alone is common on unrelated sites.",
+    "sources": [
+      {
+        "organization": "Ask Haris",
+        "article_title": "AH-GL-2026-005, iPhone exploit kit delivery and corrected host status",
+        "url": "https://intel.askharis.com/global/ah-gl-2026-005/",
+        "published_at": "2026-12-19",
+        "updated_at": "2026-12-20",
+        "retrieval_method": "Revision 1.6, corrected December 20 timeline, loader trace and indicator table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "The closing section of the mobile investigation in The Hacker News linked AH-GL-2026-005 and 006. This is a separate web delivery chain from the Android story."
+        ],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-20",
+          "detail": "Ask Haris identified the full URL of the injected loader. Sites still carried that line on December 20 and the publisher confirmed the host still served the kit.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "ypnfeo.cc",
+    "ioc_type": "domain",
+    "original_ioc": "ypnfeo.cc",
+    "hunt_ioc": "ypnfeo.cc",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "iPhone exploit kit delivery",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Ask Haris",
+      "Ask Haris"
+    ],
+    "source_article": [
+      "AH-GL-2026-006, one iPhone exploit kit across hundreds of sites",
+      "AH-GL-2026-007, iPhone exploit kit delivery on older Kentico sites"
+    ],
+    "source_url": [
+      "https://intel.askharis.com/global/ah-gl-2026-006/",
+      "https://intel.askharis.com/global/ah-gl-2026-007/"
+    ],
+    "article_published_date": [
+      "2026-12-20",
+      "2026-12-20"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Host serving the older loader build. Review requests for m.js alongside browser activity.",
+    "sources": [
+      {
+        "organization": "Ask Haris",
+        "article_title": "AH-GL-2026-006, one iPhone exploit kit across hundreds of sites",
+        "url": "https://intel.askharis.com/global/ah-gl-2026-006/",
+        "published_at": "2026-12-20",
+        "updated_at": null,
+        "retrieval_method": "December 20 status checks and delivery domain comparison",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "The Hacker News linked the cross-site investigation in the closing section of its mobile report."
+        ],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-20",
+          "detail": "Ask Haris verified that this host still served the kit on December 20. The separate AH-GL-2026-007 report confirmed delivery of the same older loader that day.",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Ask Haris",
+        "article_title": "AH-GL-2026-007, iPhone exploit kit delivery on older Kentico sites",
+        "url": "https://intel.askharis.com/global/ah-gl-2026-007/",
+        "published_at": "2026-12-20",
+        "updated_at": null,
+        "retrieval_method": "Exact injected loader URL, December 20 response comparison and SHA-256 appendix",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "https://ypnfeo.cc/assets/js/m.js",
+    "ioc_type": "url",
+    "original_ioc": "https://ypnfeo.cc/assets/js/m.js",
+    "hunt_ioc": "https://ypnfeo.cc/assets/js/m.js",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "iPhone exploit kit delivery",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Ask Haris"
+    ],
+    "source_article": [
+      "AH-GL-2026-007, iPhone exploit kit delivery on older Kentico sites"
+    ],
+    "source_url": [
+      "https://intel.askharis.com/global/ah-gl-2026-007/"
+    ],
+    "article_published_date": [
+      "2026-12-20"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exact HTTPS loader URL on the second delivery host. The same path occurs on another host in this report.",
+    "sources": [
+      {
+        "organization": "Ask Haris",
+        "article_title": "AH-GL-2026-007, iPhone exploit kit delivery on older Kentico sites",
+        "url": "https://intel.askharis.com/global/ah-gl-2026-007/",
+        "published_at": "2026-12-20",
+        "updated_at": null,
+        "retrieval_method": "Exact injected loader URL, December 20 response comparison and SHA-256 appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "Following the two Ask Haris investigations linked by The Hacker News led to this separate verification of the older loader."
+        ],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-20",
+          "detail": "The December 20 inspection confirmed the injected line and a fresh read of the same loader. The indicator table supplies the full source URL.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "6a1bf30b26810584513e84d99500a450962bad25a6624798369549222cc0a0eb",
+    "ioc_type": "sha256",
+    "original_ioc": "6a1bf30b26810584513e84d99500a450962bad25a6624798369549222cc0a0eb",
+    "hunt_ioc": "6a1bf30b26810584513e84d99500a450962bad25a6624798369549222cc0a0eb",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "iPhone exploit kit delivery",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Ask Haris"
+    ],
+    "source_article": [
+      "AH-GL-2026-007, iPhone exploit kit delivery on older Kentico sites"
+    ],
+    "source_url": [
+      "https://intel.askharis.com/global/ah-gl-2026-007/"
+    ],
+    "article_published_date": [
+      "2026-12-20"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Older m.js build, 5,203 bytes. Use only for the complete response from the second delivery host.",
+    "sources": [
+      {
+        "organization": "Ask Haris",
+        "article_title": "AH-GL-2026-007, iPhone exploit kit delivery on older Kentico sites",
+        "url": "https://intel.askharis.com/global/ah-gl-2026-007/",
+        "published_at": "2026-12-20",
+        "updated_at": null,
+        "retrieval_method": "Exact injected loader URL, December 20 response comparison and SHA-256 appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "Following the two Ask Haris investigations linked by The Hacker News led to this separate verification of the older loader."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-20",
+          "detail": "On December 20 Ask Haris obtained this loader again, confirmed it was identical to the November 20 build and published its full SHA-256.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "weifile.rest",
+    "ioc_type": "domain",
+    "original_ioc": "weifile.rest",
+    "hunt_ioc": "weifile.rest",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "iPhone exploit kit delivery",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Ask Haris"
+    ],
+    "source_article": [
+      "AH-GL-2026-008, iPhone exploit delivery service and routing checks"
+    ],
+    "source_url": [
+      "https://intel.askharis.com/global/ah-gl-2026-008/"
+    ],
+    "article_published_date": [
+      "2026-12-20"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Active iPhone exploit delivery host. Match this hostname exactly. Shared edge addresses are excluded.",
+    "sources": [
+      {
+        "organization": "Ask Haris",
+        "article_title": "AH-GL-2026-008, iPhone exploit delivery service and routing checks",
+        "url": "https://intel.askharis.com/global/ah-gl-2026-008/",
+        "published_at": "2026-12-20",
+        "updated_at": null,
+        "retrieval_method": "December 20 status, delivery host and routing tables reconciled at exact hostname level",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "The Hacker News linked the earlier mobile reports. The publisher’s follow-up identified a distinct service routing traffic to the same kit."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-20",
+          "detail": "On December 20 between 12:05 and 12:31 UTC the researcher found pages loading the working service at this host and confirmed its role in routing iPhone traffic.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "trxusdtvip.com",
+    "ioc_type": "domain",
+    "original_ioc": "trxusdtvip.com",
+    "hunt_ioc": "trxusdtvip.com",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "iPhone exploit kit delivery",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Ask Haris"
+    ],
+    "source_article": [
+      "AH-GL-2026-008, iPhone exploit delivery service and routing checks"
+    ],
+    "source_url": [
+      "https://intel.askharis.com/global/ah-gl-2026-008/"
+    ],
+    "article_published_date": [
+      "2026-12-20"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Delivery host for the iOS version check and routing step. A connection does not establish successful exploitation.",
+    "sources": [
+      {
+        "organization": "Ask Haris",
+        "article_title": "AH-GL-2026-008, iPhone exploit delivery service and routing checks",
+        "url": "https://intel.askharis.com/global/ah-gl-2026-008/",
+        "published_at": "2026-12-20",
+        "updated_at": null,
+        "retrieval_method": "December 20 status, delivery host and routing tables reconciled at exact hostname level",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "The Hacker News linked the earlier mobile reports. The publisher’s follow-up identified a distinct service routing traffic to the same kit."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-20",
+          "detail": "The December 20 survey found active loads on this hostname. The routing table links those loads to the iPhone exploit service.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "qd.cloudfff.com",
+    "ioc_type": "domain",
+    "original_ioc": "qd.cloudfff.com",
+    "hunt_ioc": "qd.cloudfff.com",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "iPhone exploit kit delivery",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Ask Haris"
+    ],
+    "source_article": [
+      "AH-GL-2026-008, iPhone exploit delivery service and routing checks"
+    ],
+    "source_url": [
+      "https://intel.askharis.com/global/ah-gl-2026-008/"
+    ],
+    "article_published_date": [
+      "2026-12-20"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exact delivery subdomain confirmed in active use. Do not widen the match to its parent domain.",
+    "sources": [
+      {
+        "organization": "Ask Haris",
+        "article_title": "AH-GL-2026-008, iPhone exploit delivery service and routing checks",
+        "url": "https://intel.askharis.com/global/ah-gl-2026-008/",
+        "published_at": "2026-12-20",
+        "updated_at": null,
+        "retrieval_method": "December 20 status, delivery host and routing tables reconciled at exact hostname level",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "The Hacker News linked the earlier mobile reports. The publisher’s follow-up identified a distinct service routing traffic to the same kit."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-20",
+          "detail": "On December 20 the active loading table identified this subdomain. Both the host status and the address appendix confirm the same subdomain scope.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "45.134.213.205",
+    "ioc_type": "ip",
+    "original_ioc": "45.134.213.205",
+    "hunt_ioc": "45.134.213.205",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "LiteLLM gateway probes",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "Two crews targeting LiteLLM gateways for AI provider keys"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/litellm-gateways-ai-provider-keys-two-crews"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": "2026-12-19T23:01:00Z",
+    "ioc_last_seen": "2026-12-21T09:33:00Z",
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Inbound HTTP source of configuration and secret-file probes. Review request paths and outcomes.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "Two crews targeting LiteLLM gateways for AI provider keys",
+        "url": "https://www.lupovis.io/blog/litellm-gateways-ai-provider-keys-two-crews",
+        "published_at": "2026-12-21",
+        "updated_at": null,
+        "retrieval_method": "Dated sensor requests compared with the attacker address appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "An independent review of Lupovis sensor reporting identified these connections. The LiteLLM patch story in The Hacker News supplied background only."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-21T09:33:00Z",
+          "detail": "Lupovis observed requests for LiteLLM configurations and other sensitive files from December 19 at 23:01 through December 21 at 09:33 UTC.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "195.178.110.60",
+    "ioc_type": "ip",
+    "original_ioc": "195.178.110.60",
+    "hunt_ioc": "195.178.110.60",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "LiteLLM gateway probes",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "Two crews targeting LiteLLM gateways for AI provider keys"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/litellm-gateways-ai-provider-keys-two-crews"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Inbound HTTP source requesting two LiteLLM configuration files. Check whether either request returned content.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "Two crews targeting LiteLLM gateways for AI provider keys",
+        "url": "https://www.lupovis.io/blog/litellm-gateways-ai-provider-keys-two-crews",
+        "published_at": "2026-12-21",
+        "updated_at": null,
+        "retrieval_method": "Dated sensor requests compared with the attacker address appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "An independent review of Lupovis sensor reporting identified these connections. The LiteLLM patch story in The Hacker News supplied background only."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-20T19:09:00Z",
+          "detail": "Lupovis recorded configuration probes from this source on December 20 at 19:09 UTC and listed it separately from an earlier scanner.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "39.43.191.75",
+    "ioc_type": "ip",
+    "original_ioc": "39.43.191.75",
+    "hunt_ioc": "39.43.191.75",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "LiteLLM gateway probes",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "Two crews targeting LiteLLM gateways for AI provider keys"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/litellm-gateways-ai-provider-keys-two-crews"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-21T14:50:21Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Inbound HTTP source of a command execution attempt. Investigate the MCP test endpoint and any resulting process activity.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "Two crews targeting LiteLLM gateways for AI provider keys",
+        "url": "https://www.lupovis.io/blog/litellm-gateways-ai-provider-keys-two-crews",
+        "published_at": "2026-12-21",
+        "updated_at": null,
+        "retrieval_method": "Dated sensor requests compared with the attacker address appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-21T14:02:32Z",
+        "discovery_context": [
+          "An independent review of Lupovis sensor reporting identified these connections. The LiteLLM patch story in The Hacker News supplied background only."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-21T00:47:15Z",
+          "detail": "Lupovis recorded an unauthenticated request targeting the LiteLLM MCP test endpoint on December 21 at 00:47:15 UTC. Success was unconfirmed.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  }
+]

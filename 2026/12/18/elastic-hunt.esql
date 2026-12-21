@@ -1,0 +1,18 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-18
+// Requires ECS-mapped logs-* indexes. Check field types and availability before use.
+// Full URLs require case-sensitive matches including the path and any query string.
+// For inbound web traffic without a reported port, check TCP 80 and 443.
+// The HTTPS sweep uses 443/8443. Outbound staging uses TCP 8081 and 80.
+// IP filters use source.ip for incoming requests and destination.ip for outbound traffic.
+// Statically reviewed. This query has not been run against a live Elastic cluster.
+FROM logs-*
+| WHERE @timestamp >= NOW() - 30 DAYS
+| WHERE url.full IN ("https://breakingxz.lat/xd", "https://breakingxz.lat/in/checkin", "https://breakingxz.lat/in/blob?tier=basic")
+    OR (source.ip IN (TO_IP("91.213.189.7"), TO_IP("198.211.104.54"), TO_IP("168.144.137.247"), TO_IP("143.198.171.155"), TO_IP("64.225.113.131"), TO_IP("89.40.145.75"), TO_IP("135.148.169.50"), TO_IP("54.36.62.45"), TO_IP("198.46.87.192"), TO_IP("162.243.23.150")) AND destination.port IN (80, 443) AND network.transport == "tcp")
+    OR (source.ip IN (TO_IP("172.86.118.64")) AND destination.port IN (443, 8443) AND network.transport == "tcp")
+    OR (destination.ip IN (TO_IP("156.246.93.111")) AND destination.port IN (8081, 80) AND network.transport == "tcp")
+    OR TO_LOWER(file.hash.sha256) IN ("08028c9f9b93be24124569b325d4c63aa22f49b0e1fd4eecbdab57c012874d66", "9ad082d9e788f6d7870c72f45e64b789a0e44423927ee6a7a04838bc06fec13d", "b281406876c7d90d97b6ee19ba812d7a7a6f184207ff50b26ee8ca0e5173c4c1", "27c9fbf820ef5ce042eea3d5a06c7ec63b3a92b93b4762a71f84f599788680a2", "2d0f3b843af70d8a8e9a52bd6fbc98c25d7a4130702d04974ea85fc501c98dcb", "9b7b171eca570fcab59eed598b46185624fe85c5b5f6b6bd241696e6940805aa", "3194f6a52fcb5f586fea86d50b1f8bb87386a5b35b57c04a05bf5bb7c45266da", "fbac7985de5871fab8a01e4ffd807808c04d608bcd487b1ad938802fa599db37", "fdf9dc97f6d3453b35befb364fb065a7f44ab5c3ec68e540ebb3cb389eb9d847", "df15eebcccfcbc6898bf59a61e46dd3098db33cd06da2ff234457cbb9ddc59b5")
+    OR TO_LOWER(process.hash.sha256) IN ("08028c9f9b93be24124569b325d4c63aa22f49b0e1fd4eecbdab57c012874d66", "9ad082d9e788f6d7870c72f45e64b789a0e44423927ee6a7a04838bc06fec13d", "b281406876c7d90d97b6ee19ba812d7a7a6f184207ff50b26ee8ca0e5173c4c1", "27c9fbf820ef5ce042eea3d5a06c7ec63b3a92b93b4762a71f84f599788680a2", "2d0f3b843af70d8a8e9a52bd6fbc98c25d7a4130702d04974ea85fc501c98dcb", "9b7b171eca570fcab59eed598b46185624fe85c5b5f6b6bd241696e6940805aa", "3194f6a52fcb5f586fea86d50b1f8bb87386a5b35b57c04a05bf5bb7c45266da", "fbac7985de5871fab8a01e4ffd807808c04d608bcd487b1ad938802fa599db37", "fdf9dc97f6d3453b35befb364fb065a7f44ab5c3ec68e540ebb3cb389eb9d847", "df15eebcccfcbc6898bf59a61e46dd3098db33cd06da2ff234457cbb9ddc59b5")
+| KEEP @timestamp, host.*, event.*, source.*, destination.*, network.transport, url.*, file.*, process.*
+| SORT @timestamp DESC
+| LIMIT 500

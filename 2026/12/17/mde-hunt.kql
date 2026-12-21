@@ -1,0 +1,41 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-17
+// Requires Microsoft Defender for Endpoint telemetry and the tables below.
+// Match full, case-sensitive URLs. Match exact hostnames only on the indicated TCP ports.
+// Source IPs apply only to accepted inbound connections on standard SSH or web ports.
+// SnappyClient control matches use outbound TCP 3333. Loader traffic uses TCP 443.
+// SHA256 may be absent for downloads, non-executables and memory-only activity.
+// Statically reviewed. This query has not been run in a live Defender tenant.
+let URLIOCs = dynamic(["https://userway-static.s3.amazonaws.com/widget.js","https://www.topadi.com/global-header-footer/search/mh-vendors-1.a9062d7.js"]);
+let LoaderDomains = dynamic(["unostroagesdeel.cc"]);
+let ControlDomains = dynamic(["new-zone.club"]);
+let ControlIPIOCs = dynamic(["146.70.121.41","5.231.240.40","185.7.214.150"]);
+let SSHSourceIPIOCs = dynamic(["194.127.166.240"]);
+let WebSourceIPIOCs = dynamic(["8.213.222.253"]);
+let SHA256IOCs = dynamic(["29dc89246a8c1037735d668a982816f4ca3524a5d24f73faa187ff5d0c610c5a","51ca67b56b90c78678ae8acd659f9638d9bb0a56a9f65d9eb0ea39ffa63a2d39","38f156af3c5b98443ee5dade6cd5141ae244234b0642e0e1fab5016ef2ab1dce","e6f7bbdf1f8433693966cbd234208bb11a5e4bd65e52f0a18ec8121a805b597b","aa6beb5938036cde14fe4406a0b490088ffc1d3cc30f34debf2467c09054c305","6581495fbbed9a97b8de2640b67d5001d039a34498d550a89e7d9c09973efbdb","48fd70076a1af6ae63f3deb75e0c73124b18d7c4912a926298fe2f54083b5c6f","c96423e1cf2b1296e27ee61685f16154839366bdbf9b973cb090892b314633d2","71f3f0c3e7648675194fefa1f02818e4568cbdca6d7542138a7c8174b1a0bbbf","cf72cd591d8985588e4657aea80655a356fa4d9f09ffbe14db951fa1164bb354","df3b83beb00c798b5015a2518327c7b2d56da3b06bb2c14808897b50a44e1aef","9eb4516cb72cf999e3d48423675ac87b38fa6e524b0ea05a4ad28c76a8e55cc6","4a14b1a0060f55615044c96a3de7ba4caef455f2de262d4c61148c3897b42710","98d709cdcb818abf2dd935512aef3e5c5bd195b6803b2718983f70db360f8a90","a04ac6d98ad989312783d4fe3456c53730b212c79a426fb215708b6c6daa3de3","d5601202dff3017db238145ff21857415f663031aca9b3d534bec8991b12179a","020f1fa6072108c79ed6f553f4f8b08e157bf17f9c260a76353300230fed09f0"]);
+union
+(
+DeviceNetworkEvents
+| where Timestamp >= ago(30d)
+| extend RemoteHost = tolower(tostring(parse_url(iff(RemoteUrl contains "://", RemoteUrl, strcat("https://", RemoteUrl))).Host))
+| where RemoteUrl in (URLIOCs)
+    or (ActionType == "InboundConnectionAccepted" and Protocol =~ "Tcp" and (
+        (RemoteIP in (SSHSourceIPIOCs) and LocalPort == 22)
+        or (RemoteIP in (WebSourceIPIOCs) and LocalPort in (80, 443))))
+    or (ActionType == "ConnectionSuccess" and Protocol =~ "Tcp" and (
+        (RemotePort == 443 and RemoteHost in (LoaderDomains))
+        or (RemotePort == 3333 and (RemoteIP in (ControlIPIOCs) or RemoteHost in (ControlDomains)))))
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Network", RemoteIP, RemoteUrl, LocalPort, RemotePort, Protocol, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256, SHA1 = InitiatingProcessSHA1, MD5 = InitiatingProcessMD5
+),
+(
+DeviceFileEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "File", RemoteIP = FileOriginIP, RemoteUrl = FileOriginUrl, FileName, SHA256, SHA1, MD5
+),
+(
+DeviceProcessEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Process", RemoteIP = "", RemoteUrl = "", FileName, SHA256, SHA1, MD5
+)
+| top 500 by Timestamp desc

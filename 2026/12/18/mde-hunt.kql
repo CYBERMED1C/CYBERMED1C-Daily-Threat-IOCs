@@ -1,0 +1,36 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-18
+// Requires Microsoft Defender for Endpoint telemetry and the tables below.
+// Full URLs require case-sensitive matches including the path and any query string.
+// For inbound web traffic without a reported port, check TCP 80 and 443.
+// The HTTPS sweep uses 443/8443. Outbound staging uses TCP 8081 and 80.
+// IP branches select accepted inbound sessions or successful outbound connections.
+// File and process telemetry may lack SHA256, especially for scripts and in-memory stages.
+// Statically reviewed. This query has not been run in a live Defender tenant.
+let WebSourceIOCs = dynamic(["91.213.189.7","198.211.104.54","168.144.137.247","143.198.171.155","64.225.113.131","89.40.145.75","135.148.169.50","54.36.62.45","198.46.87.192","162.243.23.150"]);
+let SweepSourceIOCs = dynamic(["172.86.118.64"]);
+let StagingDestinationIOCs = dynamic(["156.246.93.111"]);
+let URLIOCs = dynamic(["https://breakingxz.lat/xd","https://breakingxz.lat/in/checkin","https://breakingxz.lat/in/blob?tier=basic"]);
+let SHA256IOCs = dynamic(["08028c9f9b93be24124569b325d4c63aa22f49b0e1fd4eecbdab57c012874d66","9ad082d9e788f6d7870c72f45e64b789a0e44423927ee6a7a04838bc06fec13d","b281406876c7d90d97b6ee19ba812d7a7a6f184207ff50b26ee8ca0e5173c4c1","27c9fbf820ef5ce042eea3d5a06c7ec63b3a92b93b4762a71f84f599788680a2","2d0f3b843af70d8a8e9a52bd6fbc98c25d7a4130702d04974ea85fc501c98dcb","9b7b171eca570fcab59eed598b46185624fe85c5b5f6b6bd241696e6940805aa","3194f6a52fcb5f586fea86d50b1f8bb87386a5b35b57c04a05bf5bb7c45266da","fbac7985de5871fab8a01e4ffd807808c04d608bcd487b1ad938802fa599db37","fdf9dc97f6d3453b35befb364fb065a7f44ab5c3ec68e540ebb3cb389eb9d847","df15eebcccfcbc6898bf59a61e46dd3098db33cd06da2ff234457cbb9ddc59b5"]);
+union
+(
+DeviceNetworkEvents
+| where Timestamp >= ago(30d)
+| where RemoteUrl in (URLIOCs)
+    or (ActionType == "InboundConnectionAccepted" and Protocol =~ "Tcp" and RemoteIP in (WebSourceIOCs) and LocalPort in (80, 443))
+    or (ActionType == "InboundConnectionAccepted" and Protocol =~ "Tcp" and RemoteIP in (SweepSourceIOCs) and LocalPort in (443, 8443))
+    or (ActionType == "ConnectionSuccess" and Protocol =~ "Tcp" and RemoteIP in (StagingDestinationIOCs) and RemotePort in (8081, 80))
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Network", RemoteIP, RemoteUrl, LocalPort, RemotePort, Protocol, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256, SHA1 = InitiatingProcessSHA1, MD5 = InitiatingProcessMD5
+),
+(
+DeviceFileEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs) or FileOriginUrl in (URLIOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "File", RemoteIP = FileOriginIP, RemoteUrl = FileOriginUrl, FileName, SHA256, SHA1, MD5
+),
+(
+DeviceProcessEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Process", RemoteIP = "", RemoteUrl = "", FileName, SHA256, SHA1, MD5
+)
+| top 500 by Timestamp desc

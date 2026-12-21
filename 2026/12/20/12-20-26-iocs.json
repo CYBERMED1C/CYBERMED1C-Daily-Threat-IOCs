@@ -1,0 +1,458 @@
+[
+  {
+    "ioc": "141ee01f80c57df74a5e85661cbbd7dc1e60d83fac1e65c5450d26edc6ce9289",
+    "ioc_type": "sha256",
+    "original_ioc": "141ee01f80c57df74a5e85661cbbd7dc1e60d83fac1e65c5450d26edc6ce9289",
+    "hunt_ioc": "141ee01f80c57df74a5e85661cbbd7dc1e60d83fac1e65c5450d26edc6ce9289",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Third-party checkout skimming",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Source Defense"
+    ],
+    "source_article": [
+      "WebRTC checkout skimming across third-party providers"
+    ],
+    "source_url": [
+      "https://sourcedefense.com/resources/sd-research/one-attacker-toolkit-four-third-party-providers-inside-a-webrtc-magecart-campaign/"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-20T14:51:53Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. JavaScript loader recorded during a controlled checkout. Check the script version and loading page.",
+    "sources": [
+      {
+        "organization": "Source Defense",
+        "article_title": "WebRTC checkout skimming across third-party providers",
+        "url": "https://sourcedefense.com/resources/sd-research/one-attacker-toolkit-four-third-party-providers-inside-a-webrtc-magecart-campaign/",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "Three dated checkout captures and individual loader and skimmer SHA-256 entries",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-20T14:04:20Z",
+        "discovery_context": [
+          "Following The Hacker News coverage of WebRTC skimming led to Source Defense’s independent checkout tests."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "Source Defense confirmed skimming on December 16 after an accessibility configuration changed. Its file inventory separates the loader in this capture from the final skimmer.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "29068747c801adcb0cdc4c3fe3e8382714507354c6b3d30ea2234a95dd467c21",
+    "ioc_type": "sha256",
+    "original_ioc": "29068747c801adcb0cdc4c3fe3e8382714507354c6b3d30ea2234a95dd467c21",
+    "hunt_ioc": "29068747c801adcb0cdc4c3fe3e8382714507354c6b3d30ea2234a95dd467c21",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Third-party checkout skimming",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Source Defense"
+    ],
+    "source_article": [
+      "WebRTC checkout skimming across third-party providers"
+    ],
+    "source_url": [
+      "https://sourcedefense.com/resources/sd-research/one-attacker-toolkit-four-third-party-providers-inside-a-webrtc-magecart-campaign/"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-20T14:51:53Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Final skimmer from a controlled checkout following an accessibility configuration change.",
+    "sources": [
+      {
+        "organization": "Source Defense",
+        "article_title": "WebRTC checkout skimming across third-party providers",
+        "url": "https://sourcedefense.com/resources/sd-research/one-attacker-toolkit-four-third-party-providers-inside-a-webrtc-magecart-campaign/",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "Three dated checkout captures and individual loader and skimmer SHA-256 entries",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-20T14:04:20Z",
+        "discovery_context": [
+          "Following The Hacker News coverage of WebRTC skimming led to Source Defense’s independent checkout tests."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "Source Defense recorded the complete attack using test data on December 16. The skimmer digest in its first checkout case identifies the script delivered after the loader.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "e9fa705c94c62c9d8e9ca53f0c18ea84d5081e233994559e78512ec08ba60d2c",
+    "ioc_type": "sha256",
+    "original_ioc": "e9fa705c94c62c9d8e9ca53f0c18ea84d5081e233994559e78512ec08ba60d2c",
+    "hunt_ioc": "e9fa705c94c62c9d8e9ca53f0c18ea84d5081e233994559e78512ec08ba60d2c",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Attempted ESXi ransomware deployment",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "Ransomware deployment attempt following loss of access"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+    ],
+    "article_published_date": [
+      "2026-12-19"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-20T14:51:53Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Operator-side deployment script esxi-push-enc.py. A failed relay may have prevented delivery. Check potential staging systems.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "Ransomware deployment attempt following loss of access",
+        "url": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron",
+        "published_at": "2026-12-19",
+        "updated_at": null,
+        "retrieval_method": "UTC dispatch timeline and SHA-256 inventory for the ESXi deployment script",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-20T14:04:20Z",
+        "discovery_context": [
+          "A follow-up review of the IIS campaign found a timed attempt to deploy ransomware through a failed proxy."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-15T07:00:57Z",
+          "detail": "Lupovis documented the launch of esxi-push-enc.py on December 15 at 07:00:57 UTC. Its SHA-256 table identifies that script. The relay had failed a connectivity check sixteen seconds earlier. Delivery and encryption remained unconfirmed.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "8048135b73831d35b970a3475e40329ac921d602b8be108fd365a8f8b8ff7771",
+    "ioc_type": "sha256",
+    "original_ioc": "8048135b73831d35b970a3475e40329ac921d602b8be108fd365a8f8b8ff7771",
+    "hunt_ioc": "8048135b73831d35b970a3475e40329ac921d602b8be108fd365a8f8b8ff7771",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Third-party checkout skimming",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Source Defense"
+    ],
+    "source_article": [
+      "WebRTC checkout skimming across third-party providers"
+    ],
+    "source_url": [
+      "https://sourcedefense.com/resources/sd-research/one-attacker-toolkit-four-third-party-providers-inside-a-webrtc-magecart-campaign/"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-20T14:51:53Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. JavaScript loader in a compromised schema script delivery chain. Review browser network records.",
+    "sources": [
+      {
+        "organization": "Source Defense",
+        "article_title": "WebRTC checkout skimming across third-party providers",
+        "url": "https://sourcedefense.com/resources/sd-research/one-attacker-toolkit-four-third-party-providers-inside-a-webrtc-magecart-campaign/",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "Three dated checkout captures and individual loader and skimmer SHA-256 entries",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-20T14:04:20Z",
+        "discovery_context": [
+          "Following The Hacker News coverage of WebRTC skimming led to Source Defense’s independent checkout tests."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-15",
+          "detail": "Source Defense confirmed skimming through a modified schema script on December 15. Its file table identifies the loader for the third checkout case.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "0606632a82730e1c9de47abe351a91ccf7e4e0e7e045746b14553189cb2c90af",
+    "ioc_type": "sha256",
+    "original_ioc": "0606632a82730e1c9de47abe351a91ccf7e4e0e7e045746b14553189cb2c90af",
+    "hunt_ioc": "0606632a82730e1c9de47abe351a91ccf7e4e0e7e045746b14553189cb2c90af",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Third-party checkout skimming",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Source Defense"
+    ],
+    "source_article": [
+      "WebRTC checkout skimming across third-party providers"
+    ],
+    "source_url": [
+      "https://sourcedefense.com/resources/sd-research/one-attacker-toolkit-four-third-party-providers-inside-a-webrtc-magecart-campaign/"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-20T14:51:53Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Skimmer captured through a schema script integration during a controlled checkout.",
+    "sources": [
+      {
+        "organization": "Source Defense",
+        "article_title": "WebRTC checkout skimming across third-party providers",
+        "url": "https://sourcedefense.com/resources/sd-research/one-attacker-toolkit-four-third-party-providers-inside-a-webrtc-magecart-campaign/",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "Three dated checkout captures and individual loader and skimmer SHA-256 entries",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-20T14:04:20Z",
+        "discovery_context": [
+          "Following The Hacker News coverage of WebRTC skimming led to Source Defense’s independent checkout tests."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-15",
+          "detail": "Source Defense observed the final script sending encrypted test data over WebRTC on December 15. Its digest table links the script to that checkout capture.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "185.189.46.70",
+    "ioc_type": "ip",
+    "original_ioc": "185.189.46.70",
+    "hunt_ioc": "185.189.46.70",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Vite server exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "Vite exploitation and the December 14 sensor observations"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/vite-cve-2026-140097-backdoor-two-weeks-before-cve"
+    ],
+    "article_published_date": [
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-20T14:51:53Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming web requests from an implant operator. Review application logs for follow-up execution.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "Vite exploitation and the December 14 sensor observations",
+        "url": "https://www.lupovis.io/blog/vite-cve-2026-140097-backdoor-two-weeks-before-cve",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "Sensor timeline, request sources and the December 14 additions to the indicator list",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-20T14:04:20Z",
+        "discovery_context": [
+          "The Hacker News covered the Vite backdoor on December 14. A follow-up report from the same researchers documents separate exploitation attempts."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-14T13:52:00Z",
+          "detail": "Lupovis recorded the initial request from this source on December 14 at 13:52 UTC and a second request sixteen minutes later that attempted to fetch an implant. The source table attributes the implant checks to the same address.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "2.57.122.207",
+    "ioc_type": "ip",
+    "original_ioc": "2.57.122.207",
+    "hunt_ioc": "2.57.122.207",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Vite server exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "Vite exploitation and the December 14 sensor observations"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/vite-cve-2026-140097-backdoor-two-weeks-before-cve"
+    ],
+    "article_published_date": [
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-20T14:51:53Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Incoming web requests to Vite. Investigate attempts to inspect the environment and retrieve mining software.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "Vite exploitation and the December 14 sensor observations",
+        "url": "https://www.lupovis.io/blog/vite-cve-2026-140097-backdoor-two-weeks-before-cve",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "Sensor timeline, request sources and the December 14 additions to the indicator list",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-20T14:04:20Z",
+        "discovery_context": [
+          "The Hacker News covered the Vite backdoor on December 14. A follow-up report from the same researchers documents separate exploitation attempts."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-14T00:42:00Z",
+          "detail": "Lupovis observed this source starting a series of 40 requests on December 14 at 00:42 UTC. The requests included attempted miner downloads. The sensor recorded no mining start.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "7dfffdfe0a8c3f6bb29976c9f02d7465196dfb8f572d100010a96a8a5ef63c2e",
+    "ioc_type": "sha256",
+    "original_ioc": "7dfffdfe0a8c3f6bb29976c9f02d7465196dfb8f572d100010a96a8a5ef63c2e",
+    "hunt_ioc": "7dfffdfe0a8c3f6bb29976c9f02d7465196dfb8f572d100010a96a8a5ef63c2e",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Third-party checkout skimming",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Source Defense"
+    ],
+    "source_article": [
+      "WebRTC checkout skimming across third-party providers"
+    ],
+    "source_url": [
+      "https://sourcedefense.com/resources/sd-research/one-attacker-toolkit-four-third-party-providers-inside-a-webrtc-magecart-campaign/"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-20T14:51:53Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Checkout skimmer from a second injection. The research team blocked execution after capture.",
+    "sources": [
+      {
+        "organization": "Source Defense",
+        "article_title": "WebRTC checkout skimming across third-party providers",
+        "url": "https://sourcedefense.com/resources/sd-research/one-attacker-toolkit-four-third-party-providers-inside-a-webrtc-magecart-campaign/",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "Three dated checkout captures and individual loader and skimmer SHA-256 entries",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-20T14:04:20Z",
+        "discovery_context": [
+          "Following The Hacker News coverage of WebRTC skimming led to Source Defense’s independent checkout tests."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-14",
+          "detail": "Source Defense captured the same skimmer again on December 14 after a change in tag manager configuration. Its inventory distinguishes this final script from the first loader, which was observed earlier.",
+          "window": "7d"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://nextjs-dev.pro/.well-known/pki-validation/ct-linux-amd64",
+    "ioc_type": "url",
+    "original_ioc": "https://nextjs-dev.pro/.well-known/pki-validation/ct-linux-amd64",
+    "hunt_ioc": "https://nextjs-dev.pro/.well-known/pki-validation/ct-linux-amd64",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Vite server exploitation",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lupovis"
+    ],
+    "source_article": [
+      "Vite exploitation and the December 14 sensor observations"
+    ],
+    "source_url": [
+      "https://www.lupovis.io/blog/vite-cve-2026-140097-backdoor-two-weeks-before-cve"
+    ],
+    "article_published_date": [
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-20T14:51:53Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Exact implant URL in a malicious request to a Vite server. Successful retrieval was unconfirmed.",
+    "sources": [
+      {
+        "organization": "Lupovis",
+        "article_title": "Vite exploitation and the December 14 sensor observations",
+        "url": "https://www.lupovis.io/blog/vite-cve-2026-140097-backdoor-two-weeks-before-cve",
+        "published_at": "2026-12-14",
+        "updated_at": null,
+        "retrieval_method": "Sensor timeline, request sources and the December 14 additions to the indicator list",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-20T14:04:20Z",
+        "discovery_context": [
+          "The Hacker News covered the Vite backdoor on December 14. A follow-up report from the same researchers documents separate exploitation attempts."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-14",
+          "detail": "The second request in the December 14 implant sequence contained this exact download path. The indicator appendix gives the same URL. Lupovis did not obtain the binary.",
+          "window": "7d"
+        }
+      }
+    ]
+  }
+]

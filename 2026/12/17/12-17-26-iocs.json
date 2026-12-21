@@ -1,0 +1,1431 @@
+[
+  {
+    "ioc": "29dc89246a8c1037735d668a982816f4ca3524a5d24f73faa187ff5d0c610c5a",
+    "ioc_type": "sha256",
+    "original_ioc": "29dc89246a8c1037735d668a982816f4ca3524a5d24f73faa187ff5d0c610c5a",
+    "hunt_ioc": "29dc89246a8c1037735d668a982816f4ca3524a5d24f73faa187ff5d0c610c5a",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "UserWay widget compromise",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Report URI"
+    ],
+    "source_article": [
+      "Magecart attack through the UserWay accessibility widget"
+    ],
+    "source_url": [
+      "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Match only the modified widget. The legitimate vendor URL also serves clean code.",
+    "sources": [
+      {
+        "organization": "Report URI",
+        "article_title": "Magecart attack through the UserWay accessibility widget",
+        "url": "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "UTC crawl history, injected URL and checksums for each stage",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "The Hacker News linked an earlier checkout investigation. Checking Report URI’s latest articles surfaced this December 17 follow-up."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-17T03:46:00Z",
+          "detail": "Report URI observed this stage on December 17 at 03:46 UTC. Its crawl returned the altered 2,036-byte widget.js. The tampered and clean checksums appear separately in its indicator table.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://userway-static.s3.amazonaws.com/widget.js",
+    "ioc_type": "url",
+    "original_ioc": "https://userway-static.s3.amazonaws.com/widget.js",
+    "hunt_ioc": "https://userway-static.s3.amazonaws.com/widget.js",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "UserWay widget compromise",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Report URI",
+      "Reflectiz"
+    ],
+    "source_article": [
+      "Magecart attack through the UserWay accessibility widget",
+      "UserWay widget loads a targeted skimmer"
+    ],
+    "source_url": [
+      "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/",
+      "https://www.reflectiz.com/blog/userway-widget-compromised-webrtc-skimmer/"
+    ],
+    "article_published_date": [
+      "2026-12-17",
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Match the full bucket and object path. The same URL also served empty responses between attack periods.",
+    "sources": [
+      {
+        "organization": "Report URI",
+        "article_title": "Magecart attack through the UserWay accessibility widget",
+        "url": "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "UTC crawl history, injected URL and checksums for each stage",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "The Hacker News linked an earlier checkout investigation. Checking Report URI’s latest articles surfaced this December 17 follow-up."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-17T09:42:00Z",
+          "detail": "At 09:42 UTC on December 17, Report URI saw the skimmer loader active at the exact HTTPS object referenced by the altered widget. Reflectiz independently observed the same host and path and reported loads from 09:39 to 09:56 UTC.",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Reflectiz",
+        "article_title": "UserWay widget loads a targeted skimmer",
+        "url": "https://www.reflectiz.com/blog/userway-widget-compromised-webrtc-skimmer/",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "Independent observation of the exact bucket hostname and object path. Report URI supplies the HTTPS scheme and script digests.",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "51ca67b56b90c78678ae8acd659f9638d9bb0a56a9f65d9eb0ea39ffa63a2d39",
+    "ioc_type": "sha256",
+    "original_ioc": "51ca67b56b90c78678ae8acd659f9638d9bb0a56a9f65d9eb0ea39ffa63a2d39",
+    "hunt_ioc": "51ca67b56b90c78678ae8acd659f9638d9bb0a56a9f65d9eb0ea39ffa63a2d39",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "UserWay widget compromise",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Report URI"
+    ],
+    "source_article": [
+      "Magecart attack through the UserWay accessibility widget"
+    ],
+    "source_url": [
+      "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "This checksum identifies the 09:42 UTC loader build. Review browser evidence to establish whether a skimmer followed.",
+    "sources": [
+      {
+        "organization": "Report URI",
+        "article_title": "Magecart attack through the UserWay accessibility widget",
+        "url": "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "UTC crawl history, injected URL and checksums for each stage",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "The Hacker News linked an earlier checkout investigation. Checking Report URI’s latest articles surfaced this December 17 follow-up."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-17T09:42:00Z",
+          "detail": "Report URI observed this stage on December 17 at 09:42 UTC. The bucket served a loader configured for nine targets. The UTC history and indicator table pair this time with the exact SHA-256.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "38f156af3c5b98443ee5dade6cd5141ae244234b0642e0e1fab5016ef2ab1dce",
+    "ioc_type": "sha256",
+    "original_ioc": "38f156af3c5b98443ee5dade6cd5141ae244234b0642e0e1fab5016ef2ab1dce",
+    "hunt_ioc": "38f156af3c5b98443ee5dade6cd5141ae244234b0642e0e1fab5016ef2ab1dce",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "UserWay widget compromise",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Report URI"
+    ],
+    "source_article": [
+      "Magecart attack through the UserWay accessibility widget"
+    ],
+    "source_url": [
+      "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "This checksum identifies the 11:28 UTC loader build. Review browser evidence to establish whether a skimmer followed.",
+    "sources": [
+      {
+        "organization": "Report URI",
+        "article_title": "Magecart attack through the UserWay accessibility widget",
+        "url": "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "UTC crawl history, injected URL and checksums for each stage",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "The Hacker News linked an earlier checkout investigation. Checking Report URI’s latest articles surfaced this December 17 follow-up."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-17T11:28:00Z",
+          "detail": "Report URI observed this stage on December 17 at 11:28 UTC. The bucket served a new build configured for ten targets. The UTC history and indicator table pair this time with the exact SHA-256.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "e6f7bbdf1f8433693966cbd234208bb11a5e4bd65e52f0a18ec8121a805b597b",
+    "ioc_type": "sha256",
+    "original_ioc": "e6f7bbdf1f8433693966cbd234208bb11a5e4bd65e52f0a18ec8121a805b597b",
+    "hunt_ioc": "e6f7bbdf1f8433693966cbd234208bb11a5e4bd65e52f0a18ec8121a805b597b",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "UserWay widget compromise",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Report URI"
+    ],
+    "source_article": [
+      "Magecart attack through the UserWay accessibility widget"
+    ],
+    "source_url": [
+      "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "This checksum identifies the 14:15 UTC loader build. Review browser evidence to establish whether a skimmer followed.",
+    "sources": [
+      {
+        "organization": "Report URI",
+        "article_title": "Magecart attack through the UserWay accessibility widget",
+        "url": "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "UTC crawl history, injected URL and checksums for each stage",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "The Hacker News linked an earlier checkout investigation. Checking Report URI’s latest articles surfaced this December 17 follow-up."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-17T14:15:00Z",
+          "detail": "Report URI observed this stage on December 17 at 14:15 UTC. The bucket served a loader when delivery resumed. The UTC history and indicator table pair this time with the exact SHA-256.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "aa6beb5938036cde14fe4406a0b490088ffc1d3cc30f34debf2467c09054c305",
+    "ioc_type": "sha256",
+    "original_ioc": "aa6beb5938036cde14fe4406a0b490088ffc1d3cc30f34debf2467c09054c305",
+    "hunt_ioc": "aa6beb5938036cde14fe4406a0b490088ffc1d3cc30f34debf2467c09054c305",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "UserWay widget compromise",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Report URI"
+    ],
+    "source_article": [
+      "Magecart attack through the UserWay accessibility widget"
+    ],
+    "source_url": [
+      "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "This checksum identifies the 14:17 UTC loader build. Review browser evidence to establish whether a skimmer followed.",
+    "sources": [
+      {
+        "organization": "Report URI",
+        "article_title": "Magecart attack through the UserWay accessibility widget",
+        "url": "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "UTC crawl history, injected URL and checksums for each stage",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "The Hacker News linked an earlier checkout investigation. Checking Report URI’s latest articles surfaced this December 17 follow-up."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-17T14:17:20Z",
+          "detail": "Report URI observed this stage on December 17 at 14:17:20 UTC. The bucket served a revised build configured for fourteen targets. The UTC history and indicator table pair this time with the exact SHA-256.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "6581495fbbed9a97b8de2640b67d5001d039a34498d550a89e7d9c09973efbdb",
+    "ioc_type": "sha256",
+    "original_ioc": "6581495fbbed9a97b8de2640b67d5001d039a34498d550a89e7d9c09973efbdb",
+    "hunt_ioc": "6581495fbbed9a97b8de2640b67d5001d039a34498d550a89e7d9c09973efbdb",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "UserWay widget compromise",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Report URI"
+    ],
+    "source_article": [
+      "Magecart attack through the UserWay accessibility widget"
+    ],
+    "source_url": [
+      "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "This early script tested whether the injection ran. The public callback service has legitimate users.",
+    "sources": [
+      {
+        "organization": "Report URI",
+        "article_title": "Magecart attack through the UserWay accessibility widget",
+        "url": "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "UTC crawl history, injected URL and checksums for each stage",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "The Hacker News linked an earlier checkout investigation. Checking Report URI’s latest articles surfaced this December 17 follow-up."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-17T03:46:00Z",
+          "detail": "On December 17, Report URI saw the injected canary send a callback from 03:46 to 03:55 UTC. Its table gives the canary script a separate digest.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "48fd70076a1af6ae63f3deb75e0c73124b18d7c4912a926298fe2f54083b5c6f",
+    "ioc_type": "sha256",
+    "original_ioc": "48fd70076a1af6ae63f3deb75e0c73124b18d7c4912a926298fe2f54083b5c6f",
+    "hunt_ioc": "48fd70076a1af6ae63f3deb75e0c73124b18d7c4912a926298fe2f54083b5c6f",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "UserWay widget compromise",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Report URI"
+    ],
+    "source_article": [
+      "Magecart attack through the UserWay accessibility widget"
+    ],
+    "source_url": [
+      "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "This script tested communication before the skimmer loader went live. A match alone cannot establish card theft.",
+    "sources": [
+      {
+        "organization": "Report URI",
+        "article_title": "Magecart attack through the UserWay accessibility widget",
+        "url": "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "UTC crawl history, injected URL and checksums for each stage",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "The Hacker News linked an earlier checkout investigation. Checking Report URI’s latest articles surfaced this December 17 follow-up."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-17T07:31:00Z",
+          "detail": "On December 17, Report URI observed the test script requesting an attacker domain from 07:31 to 07:54 UTC. Its table identifies this build as the test beacon.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "c96423e1cf2b1296e27ee61685f16154839366bdbf9b973cb090892b314633d2",
+    "ioc_type": "sha256",
+    "original_ioc": "c96423e1cf2b1296e27ee61685f16154839366bdbf9b973cb090892b314633d2",
+    "hunt_ioc": "c96423e1cf2b1296e27ee61685f16154839366bdbf9b973cb090892b314633d2",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "WebRTC loader disguised as Vue",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Reflectiz"
+    ],
+    "source_article": [
+      "WebRTC skimmer loader disguised as a Vue script"
+    ],
+    "source_url": [
+      "https://www.reflectiz.com/blog/webrtc-skimmer-github-jsdelivr/"
+    ],
+    "article_published_date": [
+      "2026-12-16"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "This hash identifies the fake Vue script on six sites. Reflectiz verified the loader only. The CDN also distributes legitimate libraries.",
+    "sources": [
+      {
+        "organization": "Reflectiz",
+        "article_title": "WebRTC skimmer loader disguised as a Vue script",
+        "url": "https://www.reflectiz.com/blog/webrtc-skimmer-github-jsdelivr/",
+        "published_at": "2026-12-16",
+        "updated_at": null,
+        "retrieval_method": "UTC capture timeline, script inventory and matching SHA-256 in the FAQ",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "The Hacker News covered the fake libraries alongside a separate Report URI investigation."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-15T16:06:00Z",
+          "detail": "Reflectiz captured the imitation vue.global.prod.js on December 15 at 16:06 UTC. Its six-site inventory and checksum appendix identify the same file.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "71f3f0c3e7648675194fefa1f02818e4568cbdca6d7542138a7c8174b1a0bbbf",
+    "ioc_type": "sha256",
+    "original_ioc": "71f3f0c3e7648675194fefa1f02818e4568cbdca6d7542138a7c8174b1a0bbbf",
+    "hunt_ioc": "71f3f0c3e7648675194fefa1f02818e4568cbdca6d7542138a7c8174b1a0bbbf",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Retail checkout skimmer",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Report URI"
+    ],
+    "source_article": [
+      "Magecart Hits the Fortune 100, payment skimmer investigation"
+    ],
+    "source_url": [
+      "https://blog.report-uri.com/tag/magecart/#:~:text=Magecart%20Hits%20the%20Fortune%20100"
+    ],
+    "article_published_date": [
+      "2026-12-16"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Match the modified script only. Report URI’s checks returned the clean copy from 01:48 UTC on December 16. The legitimate version alone is insufficient.",
+    "sources": [
+      {
+        "organization": "Report URI",
+        "article_title": "Magecart Hits the Fortune 100, payment skimmer investigation",
+        "url": "https://blog.report-uri.com/tag/magecart/#:~:text=Magecart%20Hits%20the%20Fortune%20100",
+        "published_at": "2026-12-16",
+        "updated_at": null,
+        "retrieval_method": "December 16 article in the publisher’s Magecart index, UTC timeline and typed indicator table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "The Hacker News linked this December 16 investigation. The citation points to its entry in Report URI’s Magecart index to keep the retailer’s name out of the link."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16T01:25:00Z",
+          "detail": "Report URI still received the tampered react@18.3.1.js from some CDN locations at 01:25 UTC on December 16. The indicator table lists separate checksums for the injected and clean copies.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "cf72cd591d8985588e4657aea80655a356fa4d9f09ffbe14db951fa1164bb354",
+    "ioc_type": "sha256",
+    "original_ioc": "cf72cd591d8985588e4657aea80655a356fa4d9f09ffbe14db951fa1164bb354",
+    "hunt_ioc": "cf72cd591d8985588e4657aea80655a356fa4d9f09ffbe14db951fa1164bb354",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Retail checkout skimmer",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Report URI"
+    ],
+    "source_article": [
+      "Magecart Hits the Fortune 100, payment skimmer investigation"
+    ],
+    "source_url": [
+      "https://blog.report-uri.com/tag/magecart/#:~:text=Magecart%20Hits%20the%20Fortune%20100"
+    ],
+    "article_published_date": [
+      "2026-12-16"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "This hash identifies the JavaScript loader retrieved by the altered dependency. A loader match alone cannot establish that the skimmer ran.",
+    "sources": [
+      {
+        "organization": "Report URI",
+        "article_title": "Magecart Hits the Fortune 100, payment skimmer investigation",
+        "url": "https://blog.report-uri.com/tag/magecart/#:~:text=Magecart%20Hits%20the%20Fortune%20100",
+        "published_at": "2026-12-16",
+        "updated_at": null,
+        "retrieval_method": "December 16 article in the publisher’s Magecart index, UTC timeline and typed indicator table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "The Hacker News linked this December 16 investigation. The citation points to its entry in Report URI’s Magecart index to keep the retailer’s name out of the link."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-15T17:55:00Z",
+          "detail": "Report URI captured the modified script loading mh-vendors-1.a9062d7.js at 17:55 UTC on December 15. Its loader row pairs the URL with this SHA-256.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://www.topadi.com/global-header-footer/search/mh-vendors-1.a9062d7.js",
+    "ioc_type": "url",
+    "original_ioc": "https://www.topadi.com/global-header-footer/search/mh-vendors-1.a9062d7.js",
+    "hunt_ioc": "https://www.topadi.com/global-header-footer/search/mh-vendors-1.a9062d7.js",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Retail checkout skimmer",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Report URI"
+    ],
+    "source_article": [
+      "Magecart Hits the Fortune 100, payment skimmer investigation"
+    ],
+    "source_url": [
+      "https://blog.report-uri.com/tag/magecart/#:~:text=Magecart%20Hits%20the%20Fortune%20100"
+    ],
+    "article_published_date": [
+      "2026-12-16"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Match this exact HTTPS loader URL. The path and filename matter. Delivery of the later skimmer took place over a WebRTC channel.",
+    "sources": [
+      {
+        "organization": "Report URI",
+        "article_title": "Magecart Hits the Fortune 100, payment skimmer investigation",
+        "url": "https://blog.report-uri.com/tag/magecart/#:~:text=Magecart%20Hits%20the%20Fortune%20100",
+        "published_at": "2026-12-16",
+        "updated_at": null,
+        "retrieval_method": "December 16 article in the publisher’s Magecart index, UTC timeline and typed indicator table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "The Hacker News linked this December 16 investigation. The citation points to its entry in Report URI’s Magecart index to keep the retailer’s name out of the link."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-15T17:55:00Z",
+          "detail": "Report URI captured the loader request at 17:55 UTC on December 15. The full URL in the modified dependency matches the URL in its loader row.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "df3b83beb00c798b5015a2518327c7b2d56da3b06bb2c14808897b50a44e1aef",
+    "ioc_type": "sha256",
+    "original_ioc": "df3b83beb00c798b5015a2518327c7b2d56da3b06bb2c14808897b50a44e1aef",
+    "hunt_ioc": "df3b83beb00c798b5015a2518327c7b2d56da3b06bb2c14808897b50a44e1aef",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Retail checkout skimmer",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Report URI"
+    ],
+    "source_article": [
+      "Magecart Hits the Fortune 100, payment skimmer investigation"
+    ],
+    "source_url": [
+      "https://blog.report-uri.com/tag/magecart/#:~:text=Magecart%20Hits%20the%20Fortune%20100"
+    ],
+    "article_published_date": [
+      "2026-12-16"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "This hash covers the reassembled skimmer. The browser received the bytes over WebRTC, so an ordinary HTTP download log may miss this stage.",
+    "sources": [
+      {
+        "organization": "Report URI",
+        "article_title": "Magecart Hits the Fortune 100, payment skimmer investigation",
+        "url": "https://blog.report-uri.com/tag/magecart/#:~:text=Magecart%20Hits%20the%20Fortune%20100",
+        "published_at": "2026-12-16",
+        "updated_at": null,
+        "retrieval_method": "December 16 article in the publisher’s Magecart index, UTC timeline and typed indicator table",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "The Hacker News linked this December 16 investigation. The citation points to its entry in Report URI’s Magecart index to keep the retailer’s name out of the link."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-15T19:14:00Z",
+          "detail": "During a December 15 checkout test at 19:14 UTC, Report URI observed the skimmer arrive and send test data. Its table identifies 64875_18756252.js by this SHA-256.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "8.213.222.253",
+    "ioc_type": "ip",
+    "original_ioc": "8.213.222.253",
+    "hunt_ioc": "8.213.222.253",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Meta Box AIO exploitation attempts",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Patchstack"
+    ],
+    "source_article": [
+      "Exploitation attempts against Meta Box AIO privilege escalation"
+    ],
+    "source_url": [
+      "https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/"
+    ],
+    "article_published_date": [
+      "2026-12-17"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Review inbound web requests for Meta Box AIO abuse. The hunts cover standard ports 80 and 443. A request alone cannot establish account creation.",
+    "sources": [
+      {
+        "organization": "Patchstack",
+        "article_title": "Exploitation attempts against Meta Box AIO privilege escalation",
+        "url": "https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/",
+        "published_at": "2026-12-17",
+        "updated_at": null,
+        "retrieval_method": "Dated attack timeline and source address in the web request analysis",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "Patchstack reported the activity in its security advisory."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-17",
+          "detail": "Patchstack identified this source in the December 17 web requests targeting CVE-2026-13355. It timed the first attempts in the series to 04:11 UTC. The individual request time and destination port are unspecified.",
+          "window": "48h"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "HTTP"
+      }
+    ]
+  },
+  {
+    "ioc": "9eb4516cb72cf999e3d48423675ac87b38fa6e524b0ea05a4ad28c76a8e55cc6",
+    "ioc_type": "sha256",
+    "original_ioc": "9eb4516cb72cf999e3d48423675ac87b38fa6e524b0ea05a4ad28c76a8e55cc6",
+    "hunt_ioc": "9eb4516cb72cf999e3d48423675ac87b38fa6e524b0ea05a4ad28c76a8e55cc6",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious npm installation script",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Protet",
+      "OpenSSF"
+    ],
+    "source_article": [
+      "Observed installation of bootstrapper-takata 2.55.55 in MAL-2026-21930",
+      "MAL-2026-21930 package and component inventory"
+    ],
+    "source_url": [
+      "https://osv.dev/vulnerability/MAL-2026-21930",
+      "https://github.com/ossf/malicious-packages/blob/9a6e05999385453a16f64bb6718f2bd8a937ed75/osv/malicious/npm/bootstrapper-takata/MAL-2026-21930.json"
+    ],
+    "article_published_date": [
+      "2026-12-16",
+      "2026-12-16"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The checksum covers bootstrapper-takata-2.55.55.tgz. The staging version is outside the affected range.",
+    "sources": [
+      {
+        "organization": "Protet",
+        "article_title": "Observed installation of bootstrapper-takata 2.55.55 in MAL-2026-21930",
+        "url": "https://osv.dev/vulnerability/MAL-2026-21930",
+        "published_at": "2026-12-16T15:00:00Z",
+        "updated_at": "2026-12-17T08:00:06Z",
+        "retrieval_method": "Dated installation evidence and version-specific checksums published through OSV",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "OpenSSF’s malicious package record credits Protet and Amazon Inspector. The observations come from a controlled installation."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "Protet observed bootstrapper-takata 2.55.55 issue 24 DNS requests in a controlled installation on December 16. The report pairs this SHA-256 with the complete affected package. The archive integrity entry also supplies SHA-1.",
+          "window": "48h"
+        },
+        "alternate_hashes": {
+          "sha1": "2a78de98ffef64ac990cec225f0c4d86dae2055c"
+        }
+      },
+      {
+        "organization": "OpenSSF",
+        "article_title": "MAL-2026-21930 package and component inventory",
+        "url": "https://github.com/ossf/malicious-packages/blob/9a6e05999385453a16f64bb6718f2bd8a937ed75/osv/malicious/npm/bootstrapper-takata/MAL-2026-21930.json",
+        "published_at": "2026-12-16T15:00:00Z",
+        "updated_at": "2026-12-17T07:53:00.671742543Z",
+        "retrieval_method": "OpenSSF copy of the same report, used for archive integrity and file paths",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "4a14b1a0060f55615044c96a3de7ba4caef455f2de262d4c61148c3897b42710",
+    "ioc_type": "sha256",
+    "original_ioc": "4a14b1a0060f55615044c96a3de7ba4caef455f2de262d4c61148c3897b42710",
+    "hunt_ioc": "4a14b1a0060f55615044c96a3de7ba4caef455f2de262d4c61148c3897b42710",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious npm installation script",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Protet",
+      "OpenSSF"
+    ],
+    "source_article": [
+      "Observed installation of bootstrapper-takata 2.55.55 in MAL-2026-21930",
+      "MAL-2026-21930 package and component inventory"
+    ],
+    "source_url": [
+      "https://osv.dev/vulnerability/MAL-2026-21930",
+      "https://github.com/ossf/malicious-packages/blob/9a6e05999385453a16f64bb6718f2bd8a937ed75/osv/malicious/npm/bootstrapper-takata/MAL-2026-21930.json"
+    ],
+    "article_published_date": [
+      "2026-12-16",
+      "2026-12-16"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Match the active index.js file from version 2.55.55. The backup file inside the archive is outside this scope.",
+    "sources": [
+      {
+        "organization": "Protet",
+        "article_title": "Observed installation of bootstrapper-takata 2.55.55 in MAL-2026-21930",
+        "url": "https://osv.dev/vulnerability/MAL-2026-21930",
+        "published_at": "2026-12-16T15:00:00Z",
+        "updated_at": "2026-12-17T08:00:06Z",
+        "retrieval_method": "Dated installation evidence and version-specific checksums published through OSV",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "OpenSSF’s malicious package record credits Protet and Amazon Inspector. The observations come from a controlled installation."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "Protet observed bootstrapper-takata 2.55.55 issue 24 DNS requests in a controlled installation on December 16. The affected version ran index.js during installation. Both the file inventory and the evidence file record identify the same script.",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "OpenSSF",
+        "article_title": "MAL-2026-21930 package and component inventory",
+        "url": "https://github.com/ossf/malicious-packages/blob/9a6e05999385453a16f64bb6718f2bd8a937ed75/osv/malicious/npm/bootstrapper-takata/MAL-2026-21930.json",
+        "published_at": "2026-12-16T15:00:00Z",
+        "updated_at": "2026-12-17T07:53:00.671742543Z",
+        "retrieval_method": "OpenSSF copy of the same report, used for archive integrity and file paths",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "98d709cdcb818abf2dd935512aef3e5c5bd195b6803b2718983f70db360f8a90",
+    "ioc_type": "sha256",
+    "original_ioc": "98d709cdcb818abf2dd935512aef3e5c5bd195b6803b2718983f70db360f8a90",
+    "hunt_ioc": "98d709cdcb818abf2dd935512aef3e5c5bd195b6803b2718983f70db360f8a90",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Malicious npm installation script",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Protet",
+      "OpenSSF"
+    ],
+    "source_article": [
+      "Observed installation of bootstrapper-takata 2.55.55 in MAL-2026-21930",
+      "MAL-2026-21930 package and component inventory"
+    ],
+    "source_url": [
+      "https://osv.dev/vulnerability/MAL-2026-21930",
+      "https://github.com/ossf/malicious-packages/blob/9a6e05999385453a16f64bb6718f2bd8a937ed75/osv/malicious/npm/bootstrapper-takata/MAL-2026-21930.json"
+    ],
+    "article_published_date": [
+      "2026-12-16",
+      "2026-12-16"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "This is the package.json manifest that launches the script before installation. Its presence alone cannot establish execution.",
+    "sources": [
+      {
+        "organization": "Protet",
+        "article_title": "Observed installation of bootstrapper-takata 2.55.55 in MAL-2026-21930",
+        "url": "https://osv.dev/vulnerability/MAL-2026-21930",
+        "published_at": "2026-12-16T15:00:00Z",
+        "updated_at": "2026-12-17T08:00:06Z",
+        "retrieval_method": "Dated installation evidence and version-specific checksums published through OSV",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "OpenSSF’s malicious package record credits Protet and Amazon Inspector. The observations come from a controlled installation."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "Protet observed bootstrapper-takata 2.55.55 issue 24 DNS requests in a controlled installation on December 16. The manifest defined the preinstall hook that started index.js. The file inventory pairs this SHA-256 with package.json.",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "OpenSSF",
+        "article_title": "MAL-2026-21930 package and component inventory",
+        "url": "https://github.com/ossf/malicious-packages/blob/9a6e05999385453a16f64bb6718f2bd8a937ed75/osv/malicious/npm/bootstrapper-takata/MAL-2026-21930.json",
+        "published_at": "2026-12-16T15:00:00Z",
+        "updated_at": "2026-12-17T07:53:00.671742543Z",
+        "retrieval_method": "OpenSSF copy of the same report, used for archive integrity and file paths",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "194.127.166.240",
+    "ioc_type": "ip",
+    "original_ioc": "194.127.166.240",
+    "hunt_ioc": "194.127.166.240",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "FortiWeb backdoor account abuse",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Lava Security"
+    ],
+    "source_article": [
+      "FortiWeb CVE-2026-142383 exploitation after disclosure"
+    ],
+    "source_url": [
+      "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild"
+    ],
+    "article_published_date": [
+      "2026-12-16"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. The source used a planted account to log in over SSH on December 16. The publisher gives no time zone or port. The hunts cover inbound TCP 22.",
+    "sources": [
+      {
+        "organization": "Lava Security",
+        "article_title": "FortiWeb CVE-2026-142383 exploitation after disclosure",
+        "url": "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild",
+        "published_at": "2026-12-16",
+        "updated_at": null,
+        "retrieval_method": "Dated sensor session, SSH chronology and source address appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "The Hacker News and BleepingComputer covered this FortiWeb intrusion."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-16",
+          "detail": "Lava Security traced the December 16 SSH login on its FortiWeb sensor to this exact source in the intrusion timeline and indicator table. The report does not specify a port. The publisher gives no time zone, so the wider interval covers the full date.",
+          "window": "7d"
+        },
+        "indicator_role": "attacker source",
+        "observed_port": null,
+        "observed_service": "SSH"
+      }
+    ]
+  },
+  {
+    "ioc": "unostroagesdeel.cc",
+    "ioc_type": "domain",
+    "original_ioc": "unostroagesdeel.cc",
+    "hunt_ioc": "unostroagesdeel.cc",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "SnappyClient loader delivery",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Netresec"
+    ],
+    "source_article": [
+      "Detecting SilabRAT and SnappyClient command traffic"
+    ],
+    "source_url": [
+      "https://www.netresec.com/?month=2026-12&page=Blog&post=Detecting-SilabRAT-SnappyClient-C2-Traffic"
+    ],
+    "article_published_date": [
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": "2026-12-11",
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Match the exact delivery hostname on TCP 443. The service has distributed several malware families. An address shared with other sites would be too broad.",
+    "sources": [
+      {
+        "organization": "Netresec",
+        "article_title": "Detecting SilabRAT and SnappyClient command traffic",
+        "url": "https://www.netresec.com/?month=2026-12&page=Blog&post=Detecting-SilabRAT-SnappyClient-C2-Traffic",
+        "published_at": "2026-12-14T13:45:00Z",
+        "updated_at": null,
+        "retrieval_method": "Last-seen tables for loader delivery and implant traffic, checked against the protocol analysis",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "A December 15 Threadlinqs roundup prompted a review of SnappyClient research. Netresec supplied the dated network observations."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-11",
+          "detail": "Netresec last observed this hostname on port 443 on December 11. Its traffic analysis links the host to delivery of SnappyClient and other malware.",
+          "window": "7d"
+        },
+        "indicator_role": "destination",
+        "observed_port": 443,
+        "observed_service": "Loader delivery"
+      }
+    ]
+  },
+  {
+    "ioc": "146.70.121.41",
+    "ioc_type": "ip",
+    "original_ioc": "146.70.121.41",
+    "hunt_ioc": "146.70.121.41",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "SnappyClient command traffic",
+    "malware_family": "SnappyClient",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Netresec"
+    ],
+    "source_article": [
+      "Detecting SilabRAT and SnappyClient command traffic"
+    ],
+    "source_url": [
+      "https://www.netresec.com/?month=2026-12&page=Blog&post=Detecting-SilabRAT-SnappyClient-C2-Traffic"
+    ],
+    "article_published_date": [
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": "2026-12-11",
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Review outbound TCP traffic to this address on port 3333. The hunt covers control sessions. A port match alone is insufficient.",
+    "sources": [
+      {
+        "organization": "Netresec",
+        "article_title": "Detecting SilabRAT and SnappyClient command traffic",
+        "url": "https://www.netresec.com/?month=2026-12&page=Blog&post=Detecting-SilabRAT-SnappyClient-C2-Traffic",
+        "published_at": "2026-12-14T13:45:00Z",
+        "updated_at": null,
+        "retrieval_method": "Last-seen tables for loader delivery and implant traffic, checked against the protocol analysis",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "A December 15 Threadlinqs roundup prompted a review of SnappyClient research. Netresec supplied the dated network observations."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-11",
+          "detail": "Netresec last observed this exact address on December 11 in SnappyClient control traffic on TCP 3333. Its table lists a separate data port for the same destination.",
+          "window": "7d"
+        },
+        "indicator_role": "destination",
+        "observed_port": 3333,
+        "observed_service": "SnappyClient control"
+      }
+    ]
+  },
+  {
+    "ioc": "5.231.240.40",
+    "ioc_type": "ip",
+    "original_ioc": "5.231.240.40",
+    "hunt_ioc": "5.231.240.40",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "SnappyClient command traffic",
+    "malware_family": "SnappyClient",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Netresec"
+    ],
+    "source_article": [
+      "Detecting SilabRAT and SnappyClient command traffic"
+    ],
+    "source_url": [
+      "https://www.netresec.com/?month=2026-12&page=Blog&post=Detecting-SilabRAT-SnappyClient-C2-Traffic"
+    ],
+    "article_published_date": [
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": "2026-12-11",
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Review outbound TCP traffic to this address on port 3333. The hunt covers control sessions. A port match alone is insufficient.",
+    "sources": [
+      {
+        "organization": "Netresec",
+        "article_title": "Detecting SilabRAT and SnappyClient command traffic",
+        "url": "https://www.netresec.com/?month=2026-12&page=Blog&post=Detecting-SilabRAT-SnappyClient-C2-Traffic",
+        "published_at": "2026-12-14T13:45:00Z",
+        "updated_at": null,
+        "retrieval_method": "Last-seen tables for loader delivery and implant traffic, checked against the protocol analysis",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "A December 15 Threadlinqs roundup prompted a review of SnappyClient research. Netresec supplied the dated network observations."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-11",
+          "detail": "Netresec last observed this exact address on December 11 in SnappyClient control traffic on TCP 3333. Its table lists a separate data port for the same destination.",
+          "window": "7d"
+        },
+        "indicator_role": "destination",
+        "observed_port": 3333,
+        "observed_service": "SnappyClient control"
+      }
+    ]
+  },
+  {
+    "ioc": "185.7.214.150",
+    "ioc_type": "ip",
+    "original_ioc": "185.7.214.150",
+    "hunt_ioc": "185.7.214.150",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "SnappyClient command traffic",
+    "malware_family": "SnappyClient",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Netresec"
+    ],
+    "source_article": [
+      "Detecting SilabRAT and SnappyClient command traffic"
+    ],
+    "source_url": [
+      "https://www.netresec.com/?month=2026-12&page=Blog&post=Detecting-SilabRAT-SnappyClient-C2-Traffic"
+    ],
+    "article_published_date": [
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": "2026-12-14",
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Review outbound TCP traffic to this address on port 3333. The hunt covers control sessions. A port match alone is insufficient.",
+    "sources": [
+      {
+        "organization": "Netresec",
+        "article_title": "Detecting SilabRAT and SnappyClient command traffic",
+        "url": "https://www.netresec.com/?month=2026-12&page=Blog&post=Detecting-SilabRAT-SnappyClient-C2-Traffic",
+        "published_at": "2026-12-14T13:45:00Z",
+        "updated_at": null,
+        "retrieval_method": "Last-seen tables for loader delivery and implant traffic, checked against the protocol analysis",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "A December 15 Threadlinqs roundup prompted a review of SnappyClient research. Netresec supplied the dated network observations."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-14",
+          "detail": "Netresec last observed this exact address on December 14 in SnappyClient control traffic on TCP 3333. Its table lists a separate data port for the same destination.",
+          "window": "7d"
+        },
+        "indicator_role": "destination",
+        "observed_port": 3333,
+        "observed_service": "SnappyClient control"
+      }
+    ]
+  },
+  {
+    "ioc": "new-zone.club",
+    "ioc_type": "domain",
+    "original_ioc": "new-zone.club",
+    "hunt_ioc": "new-zone.club",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "SnappyClient command traffic",
+    "malware_family": "SnappyClient",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Netresec"
+    ],
+    "source_article": [
+      "Detecting SilabRAT and SnappyClient command traffic"
+    ],
+    "source_url": [
+      "https://www.netresec.com/?month=2026-12&page=Blog&post=Detecting-SilabRAT-SnappyClient-C2-Traffic"
+    ],
+    "article_published_date": [
+      "2026-12-14"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": "2026-12-11",
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Review outbound TCP traffic to this exact hostname on port 3333. The hunt covers control sessions. A port match alone is insufficient.",
+    "sources": [
+      {
+        "organization": "Netresec",
+        "article_title": "Detecting SilabRAT and SnappyClient command traffic",
+        "url": "https://www.netresec.com/?month=2026-12&page=Blog&post=Detecting-SilabRAT-SnappyClient-C2-Traffic",
+        "published_at": "2026-12-14T13:45:00Z",
+        "updated_at": null,
+        "retrieval_method": "Last-seen tables for loader delivery and implant traffic, checked against the protocol analysis",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "A December 15 Threadlinqs roundup prompted a review of SnappyClient research. Netresec supplied the dated network observations."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-11",
+          "detail": "Netresec last observed this exact hostname on December 11 in SnappyClient control traffic on TCP 3333. Its table lists a separate data port for the same destination.",
+          "window": "7d"
+        },
+        "indicator_role": "destination",
+        "observed_port": 3333,
+        "observed_service": "SnappyClient control"
+      }
+    ]
+  },
+  {
+    "ioc": "a04ac6d98ad989312783d4fe3456c53730b212c79a426fb215708b6c6daa3de3",
+    "ioc_type": "sha256",
+    "original_ioc": "a04ac6d98ad989312783d4fe3456c53730b212c79a426fb215708b6c6daa3de3",
+    "hunt_ioc": "a04ac6d98ad989312783d4fe3456c53730b212c79a426fb215708b6c6daa3de3",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Hajime bot propagation",
+    "malware_family": "Hajime",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "ACIDRIPP",
+      "IIJ"
+    ],
+    "source_article": [
+      "Hajime bot delivery in December 2026",
+      "IoT bot observations and Hajime checksums"
+    ],
+    "source_url": [
+      "https://cybersecurity.acidripp.com/en/research/malware-analysis/hajime-p2p-botnet/",
+      "https://sect.iij.ad.jp/blog/2019/01/mirai-2018/"
+    ],
+    "article_published_date": [
+      "2026-12-03",
+      "2019-01-28"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. This hash identifies the ARM v7 inner program. The decoy received the complete 80,280-byte build. A partial transfer has a different checksum.",
+    "sources": [
+      {
+        "organization": "ACIDRIPP",
+        "article_title": "Hajime bot delivery in December 2026",
+        "url": "https://cybersecurity.acidripp.com/en/research/malware-analysis/hajime-p2p-botnet/",
+        "published_at": "2026-12-03",
+        "updated_at": "2026-12-15",
+        "retrieval_method": "December 12 decoy telemetry, unchanged builds by architecture and inner program checksums",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "A Threadlinqs roundup led to the original honeypot study and its December updates."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12",
+          "detail": "ACIDRIPP recorded the unchanged ARM v7 bot during the December 12 wave from 00:25 to 04:26 UTC. Its indicator table identifies the inner program. IIJ confirms the SHA-256 and family.",
+          "window": "7d"
+        }
+      },
+      {
+        "organization": "IIJ",
+        "article_title": "IoT bot observations and Hajime checksums",
+        "url": "https://sect.iij.ad.jp/blog/2019/01/mirai-2018/",
+        "published_at": "2019-01-28",
+        "updated_at": null,
+        "retrieval_method": "Historical SHA-256 inventory confirming the family and digest type only",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "d5601202dff3017db238145ff21857415f663031aca9b3d534bec8991b12179a",
+    "ioc_type": "sha256",
+    "original_ioc": "d5601202dff3017db238145ff21857415f663031aca9b3d534bec8991b12179a",
+    "hunt_ioc": "d5601202dff3017db238145ff21857415f663031aca9b3d534bec8991b12179a",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Hajime bot propagation",
+    "malware_family": "Hajime",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "ACIDRIPP",
+      "IIJ"
+    ],
+    "source_article": [
+      "Hajime bot delivery in December 2026",
+      "IoT bot observations and Hajime checksums"
+    ],
+    "source_url": [
+      "https://cybersecurity.acidripp.com/en/research/malware-analysis/hajime-p2p-botnet/",
+      "https://sect.iij.ad.jp/blog/2019/01/mirai-2018/"
+    ],
+    "article_published_date": [
+      "2026-12-03",
+      "2019-01-28"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. This hash identifies the MIPS little-endian inner program. The decoy received the complete 85,128-byte build. A partial transfer has a different checksum.",
+    "sources": [
+      {
+        "organization": "ACIDRIPP",
+        "article_title": "Hajime bot delivery in December 2026",
+        "url": "https://cybersecurity.acidripp.com/en/research/malware-analysis/hajime-p2p-botnet/",
+        "published_at": "2026-12-03",
+        "updated_at": "2026-12-15",
+        "retrieval_method": "December 12 decoy telemetry, unchanged builds by architecture and inner program checksums",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "A Threadlinqs roundup led to the original honeypot study and its December updates."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12",
+          "detail": "ACIDRIPP recorded the unchanged MIPS little-endian bot during the December 12 wave from 00:25 to 04:26 UTC. Its indicator table identifies the inner program. IIJ confirms the SHA-256 and family.",
+          "window": "7d"
+        }
+      },
+      {
+        "organization": "IIJ",
+        "article_title": "IoT bot observations and Hajime checksums",
+        "url": "https://sect.iij.ad.jp/blog/2019/01/mirai-2018/",
+        "published_at": "2019-01-28",
+        "updated_at": null,
+        "retrieval_method": "Historical SHA-256 inventory confirming the family and digest type only",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "020f1fa6072108c79ed6f553f4f8b08e157bf17f9c260a76353300230fed09f0",
+    "ioc_type": "sha256",
+    "original_ioc": "020f1fa6072108c79ed6f553f4f8b08e157bf17f9c260a76353300230fed09f0",
+    "hunt_ioc": "020f1fa6072108c79ed6f553f4f8b08e157bf17f9c260a76353300230fed09f0",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Hajime bot propagation",
+    "malware_family": "Hajime",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "ACIDRIPP",
+      "IIJ"
+    ],
+    "source_article": [
+      "Hajime bot delivery in December 2026",
+      "IoT bot observations and Hajime checksums"
+    ],
+    "source_url": [
+      "https://cybersecurity.acidripp.com/en/research/malware-analysis/hajime-p2p-botnet/",
+      "https://sect.iij.ad.jp/blog/2019/01/mirai-2018/"
+    ],
+    "article_published_date": [
+      "2026-12-03",
+      "2019-01-28"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-17T15:17:48Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. This hash identifies the MIPS big-endian inner program. The decoy received the complete 85,232-byte build. A partial transfer has a different checksum.",
+    "sources": [
+      {
+        "organization": "ACIDRIPP",
+        "article_title": "Hajime bot delivery in December 2026",
+        "url": "https://cybersecurity.acidripp.com/en/research/malware-analysis/hajime-p2p-botnet/",
+        "published_at": "2026-12-03",
+        "updated_at": "2026-12-15",
+        "retrieval_method": "December 12 decoy telemetry, unchanged builds by architecture and inner program checksums",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": [
+          "A Threadlinqs roundup led to the original honeypot study and its December updates."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-12",
+          "detail": "ACIDRIPP recorded the unchanged MIPS big-endian bot during the December 12 wave from 00:25 to 04:26 UTC. Its indicator table identifies the inner program. IIJ confirms the SHA-256 and family.",
+          "window": "7d"
+        }
+      },
+      {
+        "organization": "IIJ",
+        "article_title": "IoT bot observations and Hajime checksums",
+        "url": "https://sect.iij.ad.jp/blog/2019/01/mirai-2018/",
+        "published_at": "2019-01-28",
+        "updated_at": null,
+        "retrieval_method": "Historical SHA-256 inventory confirming the family and digest type only",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-17T14:06:00Z",
+        "discovery_context": []
+      }
+    ]
+  }
+]

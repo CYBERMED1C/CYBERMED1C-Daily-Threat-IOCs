@@ -1,0 +1,30 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-19
+// Requires Microsoft Defender for Endpoint telemetry and the tables below.
+// Match complete case-sensitive URLs, including path and query.
+// IP matches require accepted inbound TCP on local web ports 80 or 443.
+// SHA256 may be absent for downloads, non-executables and memory-only activity.
+// Statically reviewed. This query has not been run in a live Defender tenant.
+let URLIOCs = dynamic(["http://179.43.183.154/httpdl/nk_fud_a.exe","http://160.30.50.123/run.ps1","http://160.119.71.127/bins/win.exe","http://77.239.124.139:6488/v1/bootstrap"]);
+let SHA256IOCs = dynamic(["e62495e1e7195c1dbcec684d15e62944d4986fb2d1d05e1523c3f723ec7f3038","d75cbe861f66224023c73af9d8173b02f554eee52b7979953869d99aa56c31d0","a120ab6379b50f874dc0f410d1fc521df366862a222f28bf9acf41a179f87852"]);
+let WebSourceIOCs = dynamic(["185.177.72.45","179.43.140.215","130.12.182.25","85.155.14.97","160.30.50.119","91.92.47.16","143.244.55.21","45.227.254.63","159.26.103.4","159.26.119.4","5.253.204.199","27.100.38.10","45.76.69.213"]);
+union
+(
+DeviceNetworkEvents
+| where Timestamp >= ago(30d)
+| where RemoteUrl in (URLIOCs)
+    or (ActionType == "InboundConnectionAccepted" and Protocol =~ "Tcp" and RemoteIP in (WebSourceIOCs) and LocalPort in (80, 443))
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Network", RemoteIP, RemotePort, LocalPort, Protocol, RemoteUrl, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256, SHA1 = InitiatingProcessSHA1, MD5 = InitiatingProcessMD5
+),
+(
+DeviceFileEvents
+| where Timestamp >= ago(30d)
+| where FileOriginUrl in (URLIOCs) or tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "File", RemoteIP = FileOriginIP, RemoteUrl = FileOriginUrl, FileName, SHA256, SHA1, MD5
+),
+(
+DeviceProcessEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Process", RemoteIP = "", RemoteUrl = "", FileName, SHA256, SHA1, MD5
+)
+| top 500 by Timestamp desc

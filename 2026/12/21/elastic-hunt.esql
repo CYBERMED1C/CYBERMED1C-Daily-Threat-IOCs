@@ -1,0 +1,18 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-21
+// Requires compatible ECS-mapped logs-* indexes and all fields used by WHERE.
+// Narrow FROM or adapt mappings if fields are absent, multivalued or conflict.
+// Compare the exact hostname or the complete case-sensitive URL.
+// IP matches require the source role and a TCP web destination port.
+// Statically reviewed. This query has not been run against a live Elastic cluster.
+FROM logs-*
+| WHERE @timestamp >= NOW() - 30 DAYS
+| WHERE url.full IN ("https://lubodomdlya.com/assets/js/m.js", "https://ypnfeo.cc/assets/js/m.js")
+    OR TO_LOWER(destination.domain) IN ("lubodomdlya.com", "ypnfeo.cc", "weifile.rest", "trxusdtvip.com", "qd.cloudfff.com")
+    OR TO_LOWER(dns.question.name) IN ("lubodomdlya.com", "ypnfeo.cc", "weifile.rest", "trxusdtvip.com", "qd.cloudfff.com")
+    OR TO_LOWER(url.domain) IN ("lubodomdlya.com", "ypnfeo.cc", "weifile.rest", "trxusdtvip.com", "qd.cloudfff.com")
+    OR TO_LOWER(file.hash.sha256) IN ("9a62e8e4107f5edbabc8ebf847f5653f7ee4c650a685cbed66642a5393abbf14", "8753f5f89067858031712802efba08303e50684c143e15a6bfeda1a9aa07690b", "b532e7a6c031947f4ff1379357189e11cbaabd64ec4f696a0f7b43e42001d3bc", "f2fd395df85669cf2cdd1490b8cc4812c443562254f47b7a2df047cc14ab1fec", "44f89872eceb459ae704b33da3ce968f856e0715757888334c723cb7c442b924", "1c7a35c3695e5d962e7bc5f1eab38065a4d36f738aea3f896ef236b8ed574b89", "1b2351257054304eccabbd1c3cdfa013dc18139de7a800685d72adb76a400603", "ca8de5af4a61204c137406a6469f58f929d0c8efacb056fb8fafc7d6ba690d3e", "098bf6ec58a5e4fa908a0b3fc54cf445f39b1694dd0b86b966f2d4b388979195", "6a1bf30b26810584513e84d99500a450962bad25a6624798369549222cc0a0eb")
+    OR TO_LOWER(process.hash.sha256) IN ("9a62e8e4107f5edbabc8ebf847f5653f7ee4c650a685cbed66642a5393abbf14", "8753f5f89067858031712802efba08303e50684c143e15a6bfeda1a9aa07690b", "b532e7a6c031947f4ff1379357189e11cbaabd64ec4f696a0f7b43e42001d3bc", "f2fd395df85669cf2cdd1490b8cc4812c443562254f47b7a2df047cc14ab1fec", "44f89872eceb459ae704b33da3ce968f856e0715757888334c723cb7c442b924", "1c7a35c3695e5d962e7bc5f1eab38065a4d36f738aea3f896ef236b8ed574b89", "1b2351257054304eccabbd1c3cdfa013dc18139de7a800685d72adb76a400603", "ca8de5af4a61204c137406a6469f58f929d0c8efacb056fb8fafc7d6ba690d3e", "098bf6ec58a5e4fa908a0b3fc54cf445f39b1694dd0b86b966f2d4b388979195", "6a1bf30b26810584513e84d99500a450962bad25a6624798369549222cc0a0eb")
+    OR (network.transport == "tcp" AND source.ip IN (TO_IP("45.134.213.205"), TO_IP("195.178.110.60"), TO_IP("39.43.191.75")) AND destination.port IN (80, 443))
+| KEEP @timestamp, host.*, event.*, source.*, destination.*, network.*, dns.*, url.*, file.*, process.*
+| SORT @timestamp DESC
+| LIMIT 500
