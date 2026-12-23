@@ -1,0 +1,32 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-23
+// Requires Microsoft Defender for Endpoint telemetry and the tables below.
+// Compare exact hostnames. Restrict control servers to outbound TCP 406 or 408.
+// SHA256 may be absent for downloads, embedded components and in-memory activity.
+// Statically reviewed. This query has not been run in a live Defender tenant.
+let LoaderDomains = dynamic(["wxqzav.com"]);
+let ControlDomains = dynamic(["moooooooooooops.cv","intelij.cv","msicenterservice.com","mops.to"]);
+let ControlIPs = dynamic(["192.162.199.167"]);
+let SHA256IOCs = dynamic(["cd72e13552dd5d1cc039665f5369614dad55633c1eb101c54394f9dabda9c592","1a9d536756e0c414651fc8b07bc3029d834d915567a6deaa719bd730044076ea","2533b639f38da93d5d0a9898901c0d4b9355d63e23671d8c9437932bb10b0b3e","3cb83b87ed2e43c4e54fc02a52dfa4bd586b77fd2911e077152e6ccaf512097e","3b32344db9b6ad35f289c6dfde297c49ede82608eed099fe4550b725d9d2b3e3","926949d02eb73d8054c97d852715aa20580c3a0cf7b4649eae8a6197bec0226e","e00727303bb3b0cf49678be6ce08335ee42b8ea08a018471bb32b009468fa51a","846561762d13eb1c4950e1f8b5ee35b3775caf0bd7d29fc3f2f097dc95040913","ab5b768a75e2d45bb3c4256e2ab81bb2e9e4a80ca1c50b5838e022b09e01b6af","65668b1db33504e21ec67e1ae5cdab8b7c76f82d288ac7d4e66a9d8796fd3b49","246359a93a19e01aa6e340a8de4aa7991a92a38b7218824d8c975a28f2cfd211","989b42a71e0c0f89a5cfe84918886491036f8edbfb54b9a461e118cc70c6f520","00a2f269ee554abe0a844dbae383d1280242723b3a250c8f9c65e849c15cf3ed"]);
+union
+(
+DeviceNetworkEvents
+| where Timestamp >= ago(30d)
+| where ActionType in ("ConnectionSuccess", "ConnectionFailed")
+| extend RemoteHost = tolower(tostring(parse_url(iff(RemoteUrl contains "://", RemoteUrl, strcat("https://", RemoteUrl))).Host))
+| where RemoteHost in (LoaderDomains)
+    or (Protocol =~ "Tcp" and RemotePort in (406, 408) and (RemoteHost in (ControlDomains) or RemoteIP in (ControlIPs)))
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Network", RemoteIP, RemotePort, RemoteUrl, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256, SHA1 = InitiatingProcessSHA1, MD5 = InitiatingProcessMD5
+),
+(
+DeviceFileEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "File", RemoteIP = FileOriginIP, RemoteUrl = FileOriginUrl, FileName, SHA256, SHA1, MD5
+),
+(
+DeviceProcessEvents
+| where Timestamp >= ago(30d)
+| where tolower(SHA256) in (SHA256IOCs)
+| project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Process", RemoteIP = "", RemoteUrl = "", FileName, SHA256, SHA1, MD5
+)
+| top 500 by Timestamp desc

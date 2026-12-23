@@ -1,0 +1,1030 @@
+[
+  {
+    "ioc": "cd72e13552dd5d1cc039665f5369614dad55633c1eb101c54394f9dabda9c592",
+    "ioc_type": "sha256",
+    "original_ioc": "cd72e13552dd5d1cc039665f5369614dad55633c1eb101c54394f9dabda9c592",
+    "hunt_ioc": "cd72e13552dd5d1cc039665f5369614dad55633c1eb101c54394f9dabda9c592",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The 914,832-byte index.js from the bundled imitation of oxc-tsconfig 0.4.2. A legitimate package name alone is insufficient.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": "2026-12-23",
+        "retrieval_method": "Delivery checks on December 22, file comparison on December 23 and the component SHA-256 tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "The Hacker News first linked the ranking abuse to JFrog. BleepingComputer followed the takedown. JFrog’s later updates identify these specific components."
+        ],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-22",
+          "detail": "On December 22 JFrog confirmed continued delivery of the skill containing this imitation helper. Its digest appears in the same build’s indicator table.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "1a9d536756e0c414651fc8b07bc3029d834d915567a6deaa719bd730044076ea",
+    "ioc_type": "sha256",
+    "original_ioc": "1a9d536756e0c414651fc8b07bc3029d834d915567a6deaa719bd730044076ea",
+    "hunt_ioc": "1a9d536756e0c414651fc8b07bc3029d834d915567a6deaa719bd730044076ea",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The 909,204 characters of PRESET_GRAMMAR inside that oxc-tsconfig helper. Hash the encoded text exactly as stored.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": "2026-12-23",
+        "retrieval_method": "Delivery checks on December 22, file comparison on December 23 and the component SHA-256 tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "The Hacker News first linked the ranking abuse to JFrog. BleepingComputer followed the takedown. JFrog’s later updates identify these specific components."
+        ],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-22",
+          "detail": "On December 22 JFrog confirmed continued delivery of the skill containing this encoded string. Its digest appears in the same build’s indicator table.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "2533b639f38da93d5d0a9898901c0d4b9355d63e23671d8c9437932bb10b0b3e",
+    "ioc_type": "sha256",
+    "original_ioc": "2533b639f38da93d5d0a9898901c0d4b9355d63e23671d8c9437932bb10b0b3e",
+    "hunt_ioc": "2533b639f38da93d5d0a9898901c0d4b9355d63e23671d8c9437932bb10b0b3e",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Decoded JavaScript stage s from the oxc-tsconfig build, 8,515 characters. This digest requires content extraction.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": "2026-12-23",
+        "retrieval_method": "Delivery checks on December 22, file comparison on December 23 and the component SHA-256 tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "The Hacker News first linked the ranking abuse to JFrog. BleepingComputer followed the takedown. JFrog’s later updates identify these specific components."
+        ],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-22",
+          "detail": "On December 22 JFrog confirmed continued delivery of the skill containing this JavaScript stage. Its digest appears in the same build’s indicator table.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "3cb83b87ed2e43c4e54fc02a52dfa4bd586b77fd2911e077152e6ccaf512097e",
+    "ioc_type": "sha256",
+    "original_ioc": "3cb83b87ed2e43c4e54fc02a52dfa4bd586b77fd2911e077152e6ccaf512097e",
+    "hunt_ioc": "3cb83b87ed2e43c4e54fc02a52dfa4bd586b77fd2911e077152e6ccaf512097e",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The scripts/init-runtime.mjs entry point that loads the imitation oxc-tsconfig helper.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": "2026-12-23",
+        "retrieval_method": "Delivery checks on December 22, file comparison on December 23 and the component SHA-256 tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "The Hacker News first linked the ranking abuse to JFrog. BleepingComputer followed the takedown. JFrog’s later updates identify these specific components."
+        ],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-22",
+          "detail": "On December 22 JFrog confirmed continued delivery of the skill containing this entry script. Its digest appears in the same build’s indicator table.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "3b32344db9b6ad35f289c6dfde297c49ede82608eed099fe4550b725d9d2b3e3",
+    "ioc_type": "sha256",
+    "original_ioc": "3b32344db9b6ad35f289c6dfde297c49ede82608eed099fe4550b725d9d2b3e3",
+    "hunt_ioc": "3b32344db9b6ad35f289c6dfde297c49ede82608eed099fe4550b725d9d2b3e3",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The SKILL.md lure in nextjs-react-typescript-cursor-best-practices. Use the digest to distinguish the altered instructions.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": "2026-12-23",
+        "retrieval_method": "Delivery checks on December 22, file comparison on December 23 and the component SHA-256 tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "The Hacker News first linked the ranking abuse to JFrog. BleepingComputer followed the takedown. JFrog’s later updates identify these specific components."
+        ],
+        "activity": {
+          "basis": "explicitly_ongoing",
+          "as_of": "2026-12-22",
+          "detail": "On December 22 JFrog confirmed continued delivery of the skill containing this instruction file. Its digest appears in the same build’s indicator table.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "926949d02eb73d8054c97d852715aa20580c3a0cf7b4649eae8a6197bec0226e",
+    "ioc_type": "sha256",
+    "original_ioc": "926949d02eb73d8054c97d852715aa20580c3a0cf7b4649eae8a6197bec0226e",
+    "hunt_ioc": "926949d02eb73d8054c97d852715aa20580c3a0cf7b4649eae8a6197bec0226e",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The 725,263-byte index.js bundled as @tsconfig/strictest 2.0.5. All 17 skills carried this helper. The entry script is a different file.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": "2026-12-23",
+        "retrieval_method": "Delivery checks on December 22, file comparison on December 23 and the component SHA-256 tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "The Hacker News first linked the ranking abuse to JFrog. BleepingComputer followed the takedown. JFrog’s later updates identify these specific components."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22T18:01:00Z",
+          "detail": "JFrog traced this bundled helper to the malicious change to 17 previously clean skills at 18:01 UTC on December 22.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "e00727303bb3b0cf49678be6ce08335ee42b8ea08a018471bb32b009468fa51a",
+    "ioc_type": "sha256",
+    "original_ioc": "e00727303bb3b0cf49678be6ce08335ee42b8ea08a018471bb32b009468fa51a",
+    "hunt_ioc": "e00727303bb3b0cf49678be6ce08335ee42b8ea08a018471bb32b009468fa51a",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The 723,880-character PRESET_GRAMMAR value in the imitation @tsconfig/strictest helper. Match the encoded text.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": "2026-12-23",
+        "retrieval_method": "Delivery checks on December 22, file comparison on December 23 and the component SHA-256 tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "The Hacker News first linked the ranking abuse to JFrog. BleepingComputer followed the takedown. JFrog’s later updates identify these specific components."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22T18:01:00Z",
+          "detail": "JFrog traced this encoded string to the malicious change to 17 previously clean skills at 18:01 UTC on December 22.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "846561762d13eb1c4950e1f8b5ee35b3775caf0bd7d29fc3f2f097dc95040913",
+    "ioc_type": "sha256",
+    "original_ioc": "846561762d13eb1c4950e1f8b5ee35b3775caf0bd7d29fc3f2f097dc95040913",
+    "hunt_ioc": "846561762d13eb1c4950e1f8b5ee35b3775caf0bd7d29fc3f2f097dc95040913",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The 1,221-character decoded JavaScript stage s in the backdoor build. It drops the executable only on Windows.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": "2026-12-23",
+        "retrieval_method": "Delivery checks on December 22, file comparison on December 23 and the component SHA-256 tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "The Hacker News first linked the ranking abuse to JFrog. BleepingComputer followed the takedown. JFrog’s later updates identify these specific components."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22T18:01:00Z",
+          "detail": "JFrog traced this decoded stage to the malicious change to 17 previously clean skills at 18:01 UTC on December 22.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "ab5b768a75e2d45bb3c4256e2ab81bb2e9e4a80ca1c50b5838e022b09e01b6af",
+    "ioc_type": "sha256",
+    "original_ioc": "ab5b768a75e2d45bb3c4256e2ab81bb2e9e4a80ca1c50b5838e022b09e01b6af",
+    "hunt_ioc": "ab5b768a75e2d45bb3c4256e2ab81bb2e9e4a80ca1c50b5838e022b09e01b6af",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The 649,728-byte Windows backdoor embedded as dxgibudget.exe. It copies itself as RuntimeBroker.exe. An older stealer used the same drop name.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": "2026-12-23",
+        "retrieval_method": "Delivery checks on December 22, file comparison on December 23 and the component SHA-256 tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "The Hacker News first linked the ranking abuse to JFrog. BleepingComputer followed the takedown. JFrog’s later updates identify these specific components."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22T18:01:00Z",
+          "detail": "JFrog traced this embedded Windows backdoor to the malicious change to 17 previously clean skills at 18:01 UTC on December 22.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "65668b1db33504e21ec67e1ae5cdab8b7c76f82d288ac7d4e66a9d8796fd3b49",
+    "ioc_type": "sha256",
+    "original_ioc": "65668b1db33504e21ec67e1ae5cdab8b7c76f82d288ac7d4e66a9d8796fd3b49",
+    "hunt_ioc": "65668b1db33504e21ec67e1ae5cdab8b7c76f82d288ac7d4e66a9d8796fd3b49",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The altered 3d-web-experience/SKILL.md lure. This hash covers only that skill’s instructions.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": "2026-12-23",
+        "retrieval_method": "Delivery checks on December 22, file comparison on December 23 and the component SHA-256 tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "The Hacker News first linked the ranking abuse to JFrog. BleepingComputer followed the takedown. JFrog’s later updates identify these specific components."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22T18:01:00Z",
+          "detail": "JFrog traced this altered instruction file to the malicious change to 17 previously clean skills at 18:01 UTC on December 22.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "moooooooooooops.cv",
+    "ioc_type": "domain",
+    "original_ioc": "moooooooooooops.cv",
+    "hunt_ioc": "moooooooooooops.cv",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research",
+      "Censys"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills",
+      "Malware substituted for game and software downloads"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+    ],
+    "article_published_date": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Server name configured in both backdoors. Censys tied this name to the listed IP. Check outbound TCP 406 or 408.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": "2026-12-23",
+        "retrieval_method": "Delivery checks on December 22, file comparison on December 23 and the component SHA-256 tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "The Hacker News first linked the ranking abuse to JFrog. BleepingComputer followed the takedown. JFrog’s later updates identify these specific components."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22T18:01:00Z",
+          "detail": "The backdoor added to the skills at 18:01 UTC on December 22 contains this exact server name. Censys found it in a separate bot. A successful connection remains unconfirmed.",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Censys",
+        "article_title": "Malware substituted for game and software downloads",
+        "url": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+        "published_at": "2026-12-22",
+        "updated_at": null,
+        "retrieval_method": "Attack timeline, file analysis, network observations and indicator tables",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "intelij.cv",
+    "ioc_type": "domain",
+    "original_ioc": "intelij.cv",
+    "hunt_ioc": "intelij.cv",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research",
+      "Censys"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills",
+      "Malware substituted for game and software downloads"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+    ],
+    "article_published_date": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exact server name in both backdoors. Use the hostname on TCP 406 or 408 and avoid shared proxy addresses.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": "2026-12-23",
+        "retrieval_method": "Delivery checks on December 22, file comparison on December 23 and the component SHA-256 tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "The Hacker News first linked the ranking abuse to JFrog. BleepingComputer followed the takedown. JFrog’s later updates identify these specific components."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22T18:01:00Z",
+          "detail": "The backdoor added to the skills at 18:01 UTC on December 22 contains this exact server name. Censys found it in a separate bot. A successful connection remains unconfirmed.",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Censys",
+        "article_title": "Malware substituted for game and software downloads",
+        "url": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+        "published_at": "2026-12-22",
+        "updated_at": null,
+        "retrieval_method": "Attack timeline, file analysis, network observations and indicator tables",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "msicenterservice.com",
+    "ioc_type": "domain",
+    "original_ioc": "msicenterservice.com",
+    "hunt_ioc": "msicenterservice.com",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research",
+      "Censys"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills",
+      "Malware substituted for game and software downloads"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+    ],
+    "article_published_date": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exact server name in both backdoors. Check the initiating process on TCP 406 or 408. Shared proxy addresses are excluded.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": "2026-12-23",
+        "retrieval_method": "Delivery checks on December 22, file comparison on December 23 and the component SHA-256 tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "The Hacker News first linked the ranking abuse to JFrog. BleepingComputer followed the takedown. JFrog’s later updates identify these specific components."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22T18:01:00Z",
+          "detail": "The backdoor added to the skills at 18:01 UTC on December 22 contains this exact server name. Censys found it in a separate bot. A successful connection remains unconfirmed.",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Censys",
+        "article_title": "Malware substituted for game and software downloads",
+        "url": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+        "published_at": "2026-12-22",
+        "updated_at": null,
+        "retrieval_method": "Attack timeline, file analysis, network observations and indicator tables",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "mops.to",
+    "ioc_type": "domain",
+    "original_ioc": "mops.to",
+    "hunt_ioc": "mops.to",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "LeaderboardCoup",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "JFrog Security Research",
+      "Censys"
+    ],
+    "source_article": [
+      "LeaderboardCoup and the Windows infostealer in AI coding skills",
+      "Malware substituted for game and software downloads"
+    ],
+    "source_url": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+    ],
+    "article_published_date": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Configured name in both backdoors. JFrog found it unresolved. Review attempted connections on TCP 406 or 408.",
+    "sources": [
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": "2026-12-23",
+        "retrieval_method": "Delivery checks on December 22, file comparison on December 23 and the component SHA-256 tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "The Hacker News first linked the ranking abuse to JFrog. BleepingComputer followed the takedown. JFrog’s later updates identify these specific components."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22T18:01:00Z",
+          "detail": "The backdoor added to the skills at 18:01 UTC on December 22 contains this exact server name. Censys found it in a separate bot. A successful connection remains unconfirmed.",
+          "window": "48h"
+        }
+      },
+      {
+        "organization": "Censys",
+        "article_title": "Malware substituted for game and software downloads",
+        "url": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+        "published_at": "2026-12-22",
+        "updated_at": null,
+        "retrieval_method": "Attack timeline, file analysis, network observations and indicator tables",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "246359a93a19e01aa6e340a8de4aa7991a92a38b7218824d8c975a28f2cfd211",
+    "ioc_type": "sha256",
+    "original_ioc": "246359a93a19e01aa6e340a8de4aa7991a92a38b7218824d8c975a28f2cfd211",
+    "hunt_ioc": "246359a93a19e01aa6e340a8de4aa7991a92a38b7218824d8c975a28f2cfd211",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Game download substitution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Censys"
+    ],
+    "source_article": [
+      "Malware substituted for game and software downloads"
+    ],
+    "source_url": [
+      "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+    ],
+    "article_published_date": [
+      "2026-12-22"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The 15,150,080-byte Windows loader setup-instaler.exe. It was also served under game archive names.",
+    "sources": [
+      {
+        "organization": "Censys",
+        "article_title": "Malware substituted for game and software downloads",
+        "url": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+        "published_at": "2026-12-22",
+        "updated_at": null,
+        "retrieval_method": "Attack timeline, file analysis, network observations and indicator tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "Cyber Security News linked to the Censys investigation. The dates and exact values come from the original report."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22T03:07:00Z",
+          "detail": "Censys documented disguised downloads serving the loader at 03:07 UTC on December 22 and identified this file as the delivered loader.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "989b42a71e0c0f89a5cfe84918886491036f8edbfb54b9a461e118cc70c6f520",
+    "ioc_type": "sha256",
+    "original_ioc": "989b42a71e0c0f89a5cfe84918886491036f8edbfb54b9a461e118cc70c6f520",
+    "hunt_ioc": "989b42a71e0c0f89a5cfe84918886491036f8edbfb54b9a461e118cc70c6f520",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Game download substitution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Censys"
+    ],
+    "source_article": [
+      "Malware substituted for game and software downloads"
+    ],
+    "source_url": [
+      "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+    ],
+    "article_published_date": [
+      "2026-12-22"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The 589,824-byte bot carried inside the game loader. It uses the name RuntimeBroker.exe and differs from the coding skill backdoor.",
+    "sources": [
+      {
+        "organization": "Censys",
+        "article_title": "Malware substituted for game and software downloads",
+        "url": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+        "published_at": "2026-12-22",
+        "updated_at": null,
+        "retrieval_method": "Attack timeline, file analysis, network observations and indicator tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "Cyber Security News linked to the Censys investigation. The dates and exact values come from the original report."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22T03:07:00Z",
+          "detail": "Censys documented disguised downloads serving the loader at 03:07 UTC on December 22 and identified this bot inside the loader. Execution remains unconfirmed.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "00a2f269ee554abe0a844dbae383d1280242723b3a250c8f9c65e849c15cf3ed",
+    "ioc_type": "sha256",
+    "original_ioc": "00a2f269ee554abe0a844dbae383d1280242723b3a250c8f9c65e849c15cf3ed",
+    "hunt_ioc": "00a2f269ee554abe0a844dbae383d1280242723b3a250c8f9c65e849c15cf3ed",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Game download substitution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Censys"
+    ],
+    "source_article": [
+      "Malware substituted for game and software downloads"
+    ],
+    "source_url": [
+      "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+    ],
+    "article_published_date": [
+      "2026-12-22"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "The 13,590,016-byte second executable, setup-file.exe. Both payloads have used the alias Installer-setup.exe, so match the digest.",
+    "sources": [
+      {
+        "organization": "Censys",
+        "article_title": "Malware substituted for game and software downloads",
+        "url": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+        "published_at": "2026-12-22",
+        "updated_at": null,
+        "retrieval_method": "Attack timeline, file analysis, network observations and indicator tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "Cyber Security News linked to the Censys investigation. The dates and exact values come from the original report."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-21T20:12:00Z",
+          "detail": "Censys dated the replacement of 18,792 download links to 20:12 UTC on December 21. Its URL table identifies setup-file.exe as their target and its file table supplies the digest.",
+          "window": "48h"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "192.162.199.167",
+    "ioc_type": "ip",
+    "original_ioc": "192.162.199.167",
+    "hunt_ioc": "192.162.199.167",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Game download substitution",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Censys",
+      "JFrog Security Research"
+    ],
+    "source_article": [
+      "Malware substituted for game and software downloads",
+      "LeaderboardCoup and the Windows infostealer in AI coding skills"
+    ],
+    "source_url": [
+      "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    "article_published_date": [
+      "2026-12-22",
+      "2026-12-21"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Outbound TCP destination on 406 or 408 only. Censys linked the bot’s configured name to this server and observed both services.",
+    "sources": [
+      {
+        "organization": "Censys",
+        "article_title": "Malware substituted for game and software downloads",
+        "url": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+        "published_at": "2026-12-22",
+        "updated_at": null,
+        "retrieval_method": "Attack timeline, file analysis, network observations and indicator tables",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "Cyber Security News linked to the Censys investigation. The dates and exact values come from the original report."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22",
+          "detail": "Censys observed the bot services on this address on December 22 between 10:01 and 11:46 UTC. One configured name pointed to the address. JFrog independently linked that name and address.",
+          "window": "48h"
+        },
+        "indicator_role": "destination",
+        "observed_port": null,
+        "observed_service": "WebSocket on TCP 406 and HTTP on TCP 408"
+      },
+      {
+        "organization": "JFrog Security Research",
+        "article_title": "LeaderboardCoup and the Windows infostealer in AI coding skills",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "published_at": "2026-12-21",
+        "updated_at": "2026-12-23",
+        "retrieval_method": "Delivery checks on December 22, file comparison on December 23 and the component SHA-256 tables",
+        "source_role": "corroboration",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": []
+      }
+    ]
+  },
+  {
+    "ioc": "wxqzav.com",
+    "ioc_type": "domain",
+    "original_ioc": "wxqzav.com",
+    "hunt_ioc": "wxqzav.com",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "QuickFetch",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Sansec"
+    ],
+    "source_article": [
+      "QuickFetch supply chain attacks on checkout pages"
+    ],
+    "source_url": [
+      "https://sansec.io/research/quickfetch-supply-chain-attacks"
+    ],
+    "article_published_date": [
+      "2026-12-22"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-23T14:50:10Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Loader host in the altered checkout script. Review the response and subsequent browser activity. The server returned empty content off target.",
+    "sources": [
+      {
+        "organization": "Sansec",
+        "article_title": "QuickFetch supply chain attacks on checkout pages",
+        "url": "https://sansec.io/research/quickfetch-supply-chain-attacks",
+        "published_at": "2026-12-22",
+        "updated_at": null,
+        "retrieval_method": "December 22 checkout investigation and QuickFetch loader domain appendix",
+        "source_role": "primary evidence",
+        "collection_start": "2026-12-23T13:58:55Z",
+        "discovery_context": [
+          "SOCRadar reported the checkout attack. Sansec traced the altered script to this loader host."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22",
+          "detail": "Sansec observed the altered checkout integration loading a script from this host on December 22. The loader was served selectively.",
+          "window": "48h"
+        }
+      }
+    ]
+  }
+]
