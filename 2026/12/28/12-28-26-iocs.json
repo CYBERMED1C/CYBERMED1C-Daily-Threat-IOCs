@@ -1,0 +1,3747 @@
+[
+  {
+    "ioc": "http://5.253.57.231/kr4gg22/tambourinetransit.ps1",
+    "ioc_type": "url",
+    "original_ioc": "http://5.253.57.231/kr4gg22/tambourinetransit.ps1",
+    "hunt_ioc": "http://5.253.57.231/kr4gg22/tambourinetransit.ps1",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exact mayna path for the PowerShell downloader. Preserve path case.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:08:57Z",
+          "window": "48h",
+          "detail": "The network table and dated retrieval log identify the same host and path. This request returned the 478-byte PowerShell downloader with HTTP 200."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://5.253.57.231/kr4gg22/volatilityenthusiasm.ps1",
+    "ioc_type": "url",
+    "original_ioc": "http://5.253.57.231/kr4gg22/volatilityenthusiasm.ps1",
+    "hunt_ioc": "http://5.253.57.231/kr4gg22/volatilityenthusiasm.ps1",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exact mayna path for the PowerShell downloader. Preserve path case.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:10:33Z",
+          "window": "48h",
+          "detail": "The network table and dated retrieval log identify the same host and path. This request returned the 481-byte PowerShell downloader with HTTP 200."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://185.207.14.33/Ch1tK41gs/story-tellingmisreading.ps1",
+    "ioc_type": "url",
+    "original_ioc": "http://185.207.14.33/Ch1tK41gs/story-tellingmisreading.ps1",
+    "hunt_ioc": "http://185.207.14.33/Ch1tK41gs/story-tellingmisreading.ps1",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exact Bremya path for the PowerShell downloader. Preserve path case.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:10:19Z",
+          "window": "48h",
+          "detail": "The network table and dated retrieval log identify the same host and path. This request returned the 463-byte PowerShell downloader with HTTP 200."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://185.207.14.33/Ch1tK41gs/pointlessrejoice.ps1",
+    "ioc_type": "url",
+    "original_ioc": "http://185.207.14.33/Ch1tK41gs/pointlessrejoice.ps1",
+    "hunt_ioc": "http://185.207.14.33/Ch1tK41gs/pointlessrejoice.ps1",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exact Bremya path for the PowerShell downloader. Preserve path case.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:12:12Z",
+          "window": "48h",
+          "detail": "The network table and dated retrieval log identify the same host and path. This request returned the 458-byte PowerShell downloader with HTTP 200."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://5.253.57.231/kr4gg22Qt6PrintSupport.zip",
+    "ioc_type": "url",
+    "original_ioc": "http://5.253.57.231/kr4gg22Qt6PrintSupport.zip",
+    "hunt_ioc": "http://5.253.57.231/kr4gg22Qt6PrintSupport.zip",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exact mayna path for the ZIP archive containing HijackLoader. Preserve path case. Time marks the start of the request.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:18:47Z",
+          "window": "48h",
+          "detail": "The network table and dated retrieval log identify the same host and path. This request returned the 13,213,910-byte ZIP archive containing HijackLoader with HTTP 200. The timestamp marks the request start."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://185.207.14.33/Ch1tK41gshfgdfg.zip",
+    "ioc_type": "url",
+    "original_ioc": "http://185.207.14.33/Ch1tK41gshfgdfg.zip",
+    "hunt_ioc": "http://185.207.14.33/Ch1tK41gshfgdfg.zip",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exact Bremya path for the ZIP archive containing HijackLoader. Preserve path case. Time marks the start of the request.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:19:49Z",
+          "window": "48h",
+          "detail": "The network table and dated retrieval log identify the same host and path. This request returned the 13,474,759-byte ZIP archive containing HijackLoader with HTTP 200. The timestamp marks the request start."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "55686afc630fcfb28b4b1d55232dd7aa4683a40a8519ee295f46174ed2710f5d",
+    "ioc_type": "sha256",
+    "original_ioc": "55686afc630fcfb28b4b1d55232dd7aa4683a40a8519ee295f46174ed2710f5d",
+    "hunt_ioc": "55686afc630fcfb28b4b1d55232dd7aa4683a40a8519ee295f46174ed2710f5d",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "mayna PowerShell downloader, 478 bytes. The observation establishes delivery.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:08:57Z",
+          "window": "48h",
+          "detail": "The mayna evidence entry pairs this SHA-256 with a 478-byte PowerShell downloader that the investigator retrieved on December 27. The server returned HTTP 200."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "c6f8339d213c8143a3706ed5c774aab58bf3192bb105f6b2b8d326322adef127",
+    "ioc_type": "sha256",
+    "original_ioc": "c6f8339d213c8143a3706ed5c774aab58bf3192bb105f6b2b8d326322adef127",
+    "hunt_ioc": "c6f8339d213c8143a3706ed5c774aab58bf3192bb105f6b2b8d326322adef127",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "mayna PowerShell downloader, 481 bytes. The observation establishes delivery.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:10:33Z",
+          "window": "48h",
+          "detail": "The mayna evidence entry pairs this SHA-256 with a 481-byte PowerShell downloader that the investigator retrieved on December 27. The server returned HTTP 200."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "09fe2e9031587aaa2b04a985f857f1abca1aba06d81e4c124a5dec8d9686d385",
+    "ioc_type": "sha256",
+    "original_ioc": "09fe2e9031587aaa2b04a985f857f1abca1aba06d81e4c124a5dec8d9686d385",
+    "hunt_ioc": "09fe2e9031587aaa2b04a985f857f1abca1aba06d81e4c124a5dec8d9686d385",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Bremya PowerShell downloader, 463 bytes. The observation establishes delivery.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:10:19Z",
+          "window": "48h",
+          "detail": "The Bremya evidence entry pairs this SHA-256 with a 463-byte PowerShell downloader that the investigator retrieved on December 27. The server returned HTTP 200."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "a1643b1b6d5fe58ab8cd1b26c787d85246f269d73bf5bfa23347864180c61a8d",
+    "ioc_type": "sha256",
+    "original_ioc": "a1643b1b6d5fe58ab8cd1b26c787d85246f269d73bf5bfa23347864180c61a8d",
+    "hunt_ioc": "a1643b1b6d5fe58ab8cd1b26c787d85246f269d73bf5bfa23347864180c61a8d",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Bremya PowerShell downloader, 458 bytes. The observation establishes delivery.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:12:12Z",
+          "window": "48h",
+          "detail": "The Bremya evidence entry pairs this SHA-256 with a 458-byte PowerShell downloader that the investigator retrieved on December 27. The server returned HTTP 200."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "1824afac688b3b06e63f2d7ba72438097e3aa44d16e87f37869a028b71d5cd16",
+    "ioc_type": "sha256",
+    "original_ioc": "1824afac688b3b06e63f2d7ba72438097e3aa44d16e87f37869a028b71d5cd16",
+    "hunt_ioc": "1824afac688b3b06e63f2d7ba72438097e3aa44d16e87f37869a028b71d5cd16",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "mayna ZIP archive containing HijackLoader, 13,213,910 bytes. The observation establishes delivery. Time marks the start of the request.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:18:47Z",
+          "window": "48h",
+          "detail": "The mayna evidence entry pairs this SHA-256 with a 13,213,910-byte ZIP archive containing HijackLoader that the investigator requested and retrieved on December 27. The server returned HTTP 200. The timestamp marks the request start."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "2554b2475c2c8319f7cdd01724cc0830771e383b76b4fa0b5a0e24d07dc250f2",
+    "ioc_type": "sha256",
+    "original_ioc": "2554b2475c2c8319f7cdd01724cc0830771e383b76b4fa0b5a0e24d07dc250f2",
+    "hunt_ioc": "2554b2475c2c8319f7cdd01724cc0830771e383b76b4fa0b5a0e24d07dc250f2",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Bremya ZIP archive containing HijackLoader, 13,474,759 bytes. The observation establishes delivery. Time marks the start of the request.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:19:49Z",
+          "window": "48h",
+          "detail": "The Bremya evidence entry pairs this SHA-256 with a 13,474,759-byte ZIP archive containing HijackLoader that the investigator requested and retrieved on December 27. The server returned HTTP 200. The timestamp marks the request start."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "808de8f756b8370aefaba79d456b063636543f78ad5641844e96e16739cb73ba",
+    "ioc_type": "sha256",
+    "original_ioc": "808de8f756b8370aefaba79d456b063636543f78ad5641844e96e16739cb73ba",
+    "hunt_ioc": "808de8f756b8370aefaba79d456b063636543f78ad5641844e96e16739cb73ba",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Modified Qt6Core.dll. Review the process that extracted the archive.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:19:49Z",
+          "window": "48h",
+          "detail": "Both archives contain the same unsigned side-loaded DLL next to an unmodified Qt program. The component table ties this digest to the payload ZIP requested on December 27. The time describes delivery of the archive."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "02a4071f141a1d0d8a69dfa9d4d52d55ac6ce0d28126f86c3457341cbb8c8f67",
+    "ioc_type": "sha256",
+    "original_ioc": "02a4071f141a1d0d8a69dfa9d4d52d55ac6ce0d28126f86c3457341cbb8c8f67",
+    "hunt_ioc": "02a4071f141a1d0d8a69dfa9d4d52d55ac6ce0d28126f86c3457341cbb8c8f67",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "First-stage loader in worker.rc. Review the process that extracted the archive.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:19:49Z",
+          "window": "48h",
+          "detail": "The package comparison identifies identical encoded loader data in both archives. The component table ties this digest to the payload ZIP requested on December 27. The time describes delivery of the archive."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "946398cb6a3f14f57ef6d54ae8288a0b786d3d07630c1a02f8421d4d3fa79c2d",
+    "ioc_type": "sha256",
+    "original_ioc": "946398cb6a3f14f57ef6d54ae8288a0b786d3d07630c1a02f8421d4d3fa79c2d",
+    "hunt_ioc": "946398cb6a3f14f57ef6d54ae8288a0b786d3d07630c1a02f8421d4d3fa79c2d",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "HijackLoader container in the mayna archive. Review the process that extracted the archive.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:18:47Z",
+          "window": "48h",
+          "detail": "The system.json file holds the mayna loader modules and encrypted payload. The component table ties this digest to the payload ZIP requested on December 27. The time describes delivery of the archive."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "a2f486a2251bb1e860a27d378d7374700eee19d7d27e3efe5d78af7f5d69c533",
+    "ioc_type": "sha256",
+    "original_ioc": "a2f486a2251bb1e860a27d378d7374700eee19d7d27e3efe5d78af7f5d69c533",
+    "hunt_ioc": "a2f486a2251bb1e860a27d378d7374700eee19d7d27e3efe5d78af7f5d69c533",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "HijackLoader container in the Bremya archive. Review the process that extracted the archive.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:19:49Z",
+          "window": "48h",
+          "detail": "This system.json differs from the one in the mayna archive. The component table ties this digest to the payload ZIP requested on December 27. The time describes delivery of the archive."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "d1e732a527af89acfd86a7ed5c6599816e7a11a711a1273bf330f3e7ac42fb11",
+    "ioc_type": "sha256",
+    "original_ioc": "d1e732a527af89acfd86a7ed5c6599816e7a11a711a1273bf330f3e7ac42fb11",
+    "hunt_ioc": "d1e732a527af89acfd86a7ed5c6599816e7a11a711a1273bf330f3e7ac42fb11",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Unpacked mayna ZR Agent. Use this hash for recovered memory or unpacked artifacts.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:18:47Z",
+          "window": "48h",
+          "detail": "The investigator unpacked the 560,780-byte agent, build 1079366, from the mayna container. The component table ties this digest to the payload ZIP requested on December 27. The time describes delivery of the archive."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "2f51759a23a88d9b9d836390207747d3caf79a18883db81f6d33086fb6104c6e",
+    "ioc_type": "sha256",
+    "original_ioc": "2f51759a23a88d9b9d836390207747d3caf79a18883db81f6d33086fb6104c6e",
+    "hunt_ioc": "2f51759a23a88d9b9d836390207747d3caf79a18883db81f6d33086fb6104c6e",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Ukraine-themed shortcut campaign",
+    "malware_family": "ZR Agent",
+    "threat_actor": "UAC-0184 (assessed by Synaptic Security)",
+    "source_organization": [
+      "Synaptic Security"
+    ],
+    "source_article": [
+      "UAC-0184: Goodbye Remcos, Hello ZR Agent"
+    ],
+    "source_url": [
+      "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+    ],
+    "article_published_date": [
+      "2026-12-27T19:51:53Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Unpacked Bremya ZR Agent. Use this hash for recovered memory or unpacked artifacts.",
+    "sources": [
+      {
+        "organization": "Synaptic Security",
+        "article_title": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+        "url": "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/",
+        "published_at": "2026-12-27T19:51:53Z",
+        "updated_at": "2026-12-28T20:08:27Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:32Z",
+        "discovery_context": [
+          "Cyber Security News led to the dated retrieval log, file table and analysis of both HijackLoader archives."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T00:19:49Z",
+          "window": "48h",
+          "detail": "The investigator unpacked build 5055473 from the Bremya container. The component table ties this digest to the payload ZIP requested on December 27. The time describes delivery of the archive."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "holy-band-7e3d.absolutelynotmalwaresite.workers.dev",
+    "ioc_type": "domain",
+    "original_ioc": "holy-band-7e3d.absolutelynotmalwaresite.workers.dev",
+    "hunt_ioc": "holy-band-7e3d.absolutelynotmalwaresite.workers.dev",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Exact loader and data collection hostname for the compromised Python package. Date refers to package distribution.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24",
+          "window": "7d",
+          "detail": "The December 24 backdoored releases specify this host for payload retrieval or data collection. StepSecurity later observed contact during controlled execution of 1.1.9.",
+          "timezone": "UTC"
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "muddy-hat-d7ca.absolutelynotmalwaresite.workers.dev",
+    "ioc_type": "domain",
+    "original_ioc": "muddy-hat-d7ca.absolutelynotmalwaresite.workers.dev",
+    "hunt_ioc": "muddy-hat-d7ca.absolutelynotmalwaresite.workers.dev",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack"
+    ],
+    "article_published_date": [
+      "2026-12-24"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Exact loader hostname introduced in AdalFlow 1.1.13. Date refers to package distribution.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24",
+          "window": "7d",
+          "detail": "The timeline names this host in the 23:36 UTC loader change on December 24. The 1.1.13 runtime check confirmed contact.",
+          "timezone": "UTC"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "actlynotmalwaresite.ddns.net",
+    "ioc_type": "domain",
+    "original_ioc": "actlynotmalwaresite.ddns.net",
+    "hunt_ioc": "actlynotmalwaresite.ddns.net",
+    "hunt_ioc_type": "domain",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Exact fallback hostname used by the stealer on TCP 27418. Date refers to package distribution.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24",
+          "window": "7d",
+          "detail": "StepSecurity identifies this backup host in the network table and confirms a connection from the 1.1.9 test on port 27418. The date refers to distribution of the configured package.",
+          "timezone": "UTC"
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "d6f8f40b74b74a3a1f79d7e69b073b9a7b93ba6992654eb495be37b8ca623459",
+    "ioc_type": "sha256",
+    "original_ioc": "d6f8f40b74b74a3a1f79d7e69b073b9a7b93ba6992654eb495be37b8ca623459",
+    "hunt_ioc": "d6f8f40b74b74a3a1f79d7e69b073b9a7b93ba6992654eb495be37b8ca623459",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.5 wheel. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T21:48:54Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored wheel of AdalFlow 1.1.5. The original incident ticket gives the exact UTC wheel upload time."
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.5 wheel upload at 2026-12-24T21:48:54Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45679431"
+      }
+    ]
+  },
+  {
+    "ioc": "a6e808705b8fda8c9761e93d6f39deba1a48efe9322a1f880a61d932f047cbc0",
+    "ioc_type": "sha256",
+    "original_ioc": "a6e808705b8fda8c9761e93d6f39deba1a48efe9322a1f880a61d932f047cbc0",
+    "hunt_ioc": "a6e808705b8fda8c9761e93d6f39deba1a48efe9322a1f880a61d932f047cbc0",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.6 wheel. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T22:04:53Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored wheel of AdalFlow 1.1.6. The original incident ticket gives the exact UTC wheel upload time."
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.6 wheel upload at 2026-12-24T22:04:53Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45679916"
+      }
+    ]
+  },
+  {
+    "ioc": "037fb3535493f7af67ae90c93f925c37b1cf0675c5d8a83275c06041ddf3b373",
+    "ioc_type": "sha256",
+    "original_ioc": "037fb3535493f7af67ae90c93f925c37b1cf0675c5d8a83275c06041ddf3b373",
+    "hunt_ioc": "037fb3535493f7af67ae90c93f925c37b1cf0675c5d8a83275c06041ddf3b373",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.7 wheel. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T22:09:13Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored wheel of AdalFlow 1.1.7. The original incident ticket gives the exact UTC wheel upload time."
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.7 wheel upload at 2026-12-24T22:09:13Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45680051"
+      }
+    ]
+  },
+  {
+    "ioc": "d4d8c96722fb21ad52493f00de72d34d1c7ddb7fb038b2db46b348f5fd706f66",
+    "ioc_type": "sha256",
+    "original_ioc": "d4d8c96722fb21ad52493f00de72d34d1c7ddb7fb038b2db46b348f5fd706f66",
+    "hunt_ioc": "d4d8c96722fb21ad52493f00de72d34d1c7ddb7fb038b2db46b348f5fd706f66",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity",
+      "OpenSSF",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+      "MAL-2026-22343 package integrity evidence",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+      "https://osv.dev/vulnerability/MAL-2026-22343",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z",
+      "2026-12-24T23:54:20Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.8 wheel. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T22:11:58Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored wheel of AdalFlow 1.1.8. The original incident ticket gives the exact UTC wheel upload time."
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      },
+      {
+        "organization": "OpenSSF",
+        "article_title": "MAL-2026-22343 package integrity evidence",
+        "url": "https://osv.dev/vulnerability/MAL-2026-22343",
+        "published_at": "2026-12-24T23:54:20Z",
+        "updated_at": "2026-12-25T01:42:42.233753595Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public OSV advisory and OpenSSF record",
+        "collection_start": "2026-12-28T21:43:26Z",
+        "discovery_context": [
+          "The registry file name matches the package integrity entry. Both checksums identify the same file."
+        ],
+        "source_id": "MAL-2026-22343",
+        "alternate_hashes": {
+          "md5": "4f6bd311bd3ab86c3ccf522e3fb6d45a"
+        }
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.8 wheel upload at 2026-12-24T22:11:58Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45680189"
+      }
+    ]
+  },
+  {
+    "ioc": "b3a4637f448b0077ae046151b4ca04f357172934af130d6d0270e41e4227d9e8",
+    "ioc_type": "sha256",
+    "original_ioc": "b3a4637f448b0077ae046151b4ca04f357172934af130d6d0270e41e4227d9e8",
+    "hunt_ioc": "b3a4637f448b0077ae046151b4ca04f357172934af130d6d0270e41e4227d9e8",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.9 wheel. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T22:21:22Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored wheel of AdalFlow 1.1.9. The original incident ticket gives the exact UTC wheel upload time."
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.9 wheel upload at 2026-12-24T22:21:22Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45680521"
+      }
+    ]
+  },
+  {
+    "ioc": "3dd57b68be0b9ebbe40fa33d6e5ef58e6f9f4b1b6bef1c393b67b1681ae8b86f",
+    "ioc_type": "sha256",
+    "original_ioc": "3dd57b68be0b9ebbe40fa33d6e5ef58e6f9f4b1b6bef1c393b67b1681ae8b86f",
+    "hunt_ioc": "3dd57b68be0b9ebbe40fa33d6e5ef58e6f9f4b1b6bef1c393b67b1681ae8b86f",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.10 wheel. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T23:00:16Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored wheel of AdalFlow 1.1.10. The original incident ticket gives the exact UTC wheel upload time."
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.10 wheel upload at 2026-12-24T23:00:16Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45681664"
+      }
+    ]
+  },
+  {
+    "ioc": "9e98af6c07e84a29336b8ae688988b9cce2ee18aa78b7a06b28bb5b3c4b47bb1",
+    "ioc_type": "sha256",
+    "original_ioc": "9e98af6c07e84a29336b8ae688988b9cce2ee18aa78b7a06b28bb5b3c4b47bb1",
+    "hunt_ioc": "9e98af6c07e84a29336b8ae688988b9cce2ee18aa78b7a06b28bb5b3c4b47bb1",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.11 wheel. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T23:09:28Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored wheel of AdalFlow 1.1.11. The original incident ticket gives the exact UTC wheel upload time."
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.11 wheel upload at 2026-12-24T23:09:28Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45681978"
+      }
+    ]
+  },
+  {
+    "ioc": "3d76096b599e24f5dd962f569c90ebdebeabe6707a333f546990ce0767850343",
+    "ioc_type": "sha256",
+    "original_ioc": "3d76096b599e24f5dd962f569c90ebdebeabe6707a333f546990ce0767850343",
+    "hunt_ioc": "3d76096b599e24f5dd962f569c90ebdebeabe6707a333f546990ce0767850343",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.12 wheel. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T23:13:51Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored wheel of AdalFlow 1.1.12. The original incident ticket gives the exact UTC wheel upload time."
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.12 wheel upload at 2026-12-24T23:13:51Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45682107"
+      }
+    ]
+  },
+  {
+    "ioc": "febb81a26efae24a6b66b7c389f6479a6a93e7fa995ac26ff296b220964e4ab5",
+    "ioc_type": "sha256",
+    "original_ioc": "febb81a26efae24a6b66b7c389f6479a6a93e7fa995ac26ff296b220964e4ab5",
+    "hunt_ioc": "febb81a26efae24a6b66b7c389f6479a6a93e7fa995ac26ff296b220964e4ab5",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.13 wheel. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T23:36:08Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored wheel of AdalFlow 1.1.13. The updated investigation confirms the final version uses a new loader host."
+        }
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.13 wheel upload at 2026-12-24T23:36:08Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45682866"
+      }
+    ]
+  },
+  {
+    "ioc": "c8aa713d8ed6d62a348cfdee0800e17cc0ac6139023fba71f029984740cfd607",
+    "ioc_type": "sha256",
+    "original_ioc": "c8aa713d8ed6d62a348cfdee0800e17cc0ac6139023fba71f029984740cfd607",
+    "hunt_ioc": "c8aa713d8ed6d62a348cfdee0800e17cc0ac6139023fba71f029984740cfd607",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.5 source distribution. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T21:48:56Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored source distribution of AdalFlow 1.1.5. StepSecurity found the same loader code in the wheel and source archive."
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.5 source distribution upload at 2026-12-24T21:48:56Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45679432"
+      }
+    ]
+  },
+  {
+    "ioc": "733f53396d443feeb6dd3e9894e1b69127490308448d1a94b3172222b38e3423",
+    "ioc_type": "sha256",
+    "original_ioc": "733f53396d443feeb6dd3e9894e1b69127490308448d1a94b3172222b38e3423",
+    "hunt_ioc": "733f53396d443feeb6dd3e9894e1b69127490308448d1a94b3172222b38e3423",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.6 source distribution. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T22:04:55Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored source distribution of AdalFlow 1.1.6. StepSecurity found the same loader code in the wheel and source archive."
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.6 source distribution upload at 2026-12-24T22:04:55Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45679917"
+      }
+    ]
+  },
+  {
+    "ioc": "e741f5c0f7e39eeefda1868d11c3aee2d9cc526a60deac9a8f0f994f390c46d5",
+    "ioc_type": "sha256",
+    "original_ioc": "e741f5c0f7e39eeefda1868d11c3aee2d9cc526a60deac9a8f0f994f390c46d5",
+    "hunt_ioc": "e741f5c0f7e39eeefda1868d11c3aee2d9cc526a60deac9a8f0f994f390c46d5",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.7 source distribution. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T22:09:15Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored source distribution of AdalFlow 1.1.7. StepSecurity found the same loader code in the wheel and source archive."
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.7 source distribution upload at 2026-12-24T22:09:15Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45680056"
+      }
+    ]
+  },
+  {
+    "ioc": "5bb5fe6438f3e442238ba49c6f26469e84d9017f9532efbdfb5d9d51a0ff15e3",
+    "ioc_type": "sha256",
+    "original_ioc": "5bb5fe6438f3e442238ba49c6f26469e84d9017f9532efbdfb5d9d51a0ff15e3",
+    "hunt_ioc": "5bb5fe6438f3e442238ba49c6f26469e84d9017f9532efbdfb5d9d51a0ff15e3",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity",
+      "OpenSSF",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+      "MAL-2026-22343 package integrity evidence",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+      "https://osv.dev/vulnerability/MAL-2026-22343",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z",
+      "2026-12-24T23:54:20Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.8 source distribution. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T22:12:00Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored source distribution of AdalFlow 1.1.8. StepSecurity found the same loader code in the wheel and source archive."
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      },
+      {
+        "organization": "OpenSSF",
+        "article_title": "MAL-2026-22343 package integrity evidence",
+        "url": "https://osv.dev/vulnerability/MAL-2026-22343",
+        "published_at": "2026-12-24T23:54:20Z",
+        "updated_at": "2026-12-25T01:42:42.233753595Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public OSV advisory and OpenSSF record",
+        "collection_start": "2026-12-28T21:43:26Z",
+        "discovery_context": [
+          "The registry file name matches the package integrity entry. Both checksums identify the same file."
+        ],
+        "source_id": "MAL-2026-22343",
+        "alternate_hashes": {
+          "md5": "9b28a36d58b6c9ac2cd0a5c3879ba353"
+        }
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.8 source distribution upload at 2026-12-24T22:12:00Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45680192"
+      }
+    ]
+  },
+  {
+    "ioc": "ef720a878bcbf9177cceebb03bf4cb62eb5f3fb81bdbaf6f6b9873f45a5c6a97",
+    "ioc_type": "sha256",
+    "original_ioc": "ef720a878bcbf9177cceebb03bf4cb62eb5f3fb81bdbaf6f6b9873f45a5c6a97",
+    "hunt_ioc": "ef720a878bcbf9177cceebb03bf4cb62eb5f3fb81bdbaf6f6b9873f45a5c6a97",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.9 source distribution. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T22:21:26Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored source distribution of AdalFlow 1.1.9. StepSecurity found the same loader code in the wheel and source archive."
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.9 source distribution upload at 2026-12-24T22:21:26Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45680526"
+      }
+    ]
+  },
+  {
+    "ioc": "5779479c25df1d9df1cf087653b91d9534cf4c7d19c07716a36abb2aeb73aa31",
+    "ioc_type": "sha256",
+    "original_ioc": "5779479c25df1d9df1cf087653b91d9534cf4c7d19c07716a36abb2aeb73aa31",
+    "hunt_ioc": "5779479c25df1d9df1cf087653b91d9534cf4c7d19c07716a36abb2aeb73aa31",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.10 source distribution. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T23:00:18Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored source distribution of AdalFlow 1.1.10. StepSecurity found the same loader code in the wheel and source archive."
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.10 source distribution upload at 2026-12-24T23:00:18Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45681665"
+      }
+    ]
+  },
+  {
+    "ioc": "755a7166d3993e6ce55b4ae15f5c4dcaa8702434a56bf83571d13d8dcfe69de1",
+    "ioc_type": "sha256",
+    "original_ioc": "755a7166d3993e6ce55b4ae15f5c4dcaa8702434a56bf83571d13d8dcfe69de1",
+    "hunt_ioc": "755a7166d3993e6ce55b4ae15f5c4dcaa8702434a56bf83571d13d8dcfe69de1",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.11 source distribution. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T23:09:31Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored source distribution of AdalFlow 1.1.11. StepSecurity found the same loader code in the wheel and source archive."
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.11 source distribution upload at 2026-12-24T23:09:31Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45681981"
+      }
+    ]
+  },
+  {
+    "ioc": "e2686a2c705be806770f1d4821750c131e8523634c1644b27d587c1529b6e220",
+    "ioc_type": "sha256",
+    "original_ioc": "e2686a2c705be806770f1d4821750c131e8523634c1644b27d587c1529b6e220",
+    "hunt_ioc": "e2686a2c705be806770f1d4821750c131e8523634c1644b27d587c1529b6e220",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "StepSecurity",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T21:58:54Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.12 source distribution. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T23:13:54Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored source distribution of AdalFlow 1.1.12. StepSecurity found the same loader code in the wheel and source archive."
+        }
+      },
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow incident disclosure for PyPI versions 1.1.5 through 1.1.12",
+        "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+        "published_at": "2026-12-24T21:58:54Z",
+        "updated_at": "2026-12-25T00:03:56Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public project issue",
+        "collection_start": "2026-12-28T21:31:12Z",
+        "discovery_context": [
+          "The initial issue records eight releases and loader infrastructure. The later analysis covers 1.1.13."
+        ]
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.12 source distribution upload at 2026-12-24T23:13:54Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45682111"
+      }
+    ]
+  },
+  {
+    "ioc": "0d64e2c0bc2b30d4533ea45d4accc16829e8260df9c8e004bbf10828a34f2321",
+    "ioc_type": "sha256",
+    "original_ioc": "0d64e2c0bc2b30d4533ea45d4accc16829e8260df9c8e004bbf10828a34f2321",
+    "hunt_ioc": "0d64e2c0bc2b30d4533ea45d4accc16829e8260df9c8e004bbf10828a34f2321",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. AdalFlow 1.1.13 source distribution. Look for an import after the package entered a build or local environment.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T23:36:12Z",
+          "window": "7d",
+          "detail": "The December 24 release timeline and checksum table identify the backdoored source distribution of AdalFlow 1.1.13. The updated investigation confirms the final version uses a new loader host."
+        }
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 1.1.13 source distribution upload at 2026-12-24T23:36:12Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45682870"
+      }
+    ]
+  },
+  {
+    "ioc": "e422be9818c80b8f69e8688dbde64dad5196017e33a9e42991dad6baedccbb17",
+    "ioc_type": "sha256",
+    "original_ioc": "e422be9818c80b8f69e8688dbde64dad5196017e33a9e42991dad6baedccbb17",
+    "hunt_ioc": "e422be9818c80b8f69e8688dbde64dad5196017e33a9e42991dad6baedccbb17",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "OpenSSF",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "MAL-2026-22344 package integrity evidence",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://osv.dev/vulnerability/MAL-2026-22344",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T23:53:04Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. The adalflow-common 0.1798155361.0 wheel stored the fallback stealer in project metadata for 1.1.13.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T23:36:05Z",
+          "window": "7d",
+          "detail": "StepSecurity dates the fallback release to 23:36 UTC on December 24. Its wheel digest matches the OpenSSF integrity entry and the PyPI file-add event."
+        }
+      },
+      {
+        "organization": "OpenSSF",
+        "article_title": "MAL-2026-22344 package integrity evidence",
+        "url": "https://osv.dev/vulnerability/MAL-2026-22344",
+        "published_at": "2026-12-24T23:53:04Z",
+        "updated_at": "2026-12-25T01:42:42.236822990Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public OSV advisory and OpenSSF record",
+        "collection_start": "2026-12-28T21:43:25Z",
+        "discovery_context": [
+          "The registry file name matches the package integrity entry. Both checksums identify the same file."
+        ],
+        "source_id": "MAL-2026-22344",
+        "alternate_hashes": {
+          "md5": "09dd3ce183e8865a14abcd5bb7408755"
+        }
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 0.1798155361.0 wheel upload at 2026-12-24T23:36:05Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45682860"
+      }
+    ]
+  },
+  {
+    "ioc": "3185737618e3dc22fedc6889500846f2da0138190895075a6145f99b5c1e6394",
+    "ioc_type": "sha256",
+    "original_ioc": "3185737618e3dc22fedc6889500846f2da0138190895075a6145f99b5c1e6394",
+    "hunt_ioc": "3185737618e3dc22fedc6889500846f2da0138190895075a6145f99b5c1e6394",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AdalFlow supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "StepSecurity",
+      "OpenSSF",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "MAL-2026-22344 package integrity evidence",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://osv.dev/vulnerability/MAL-2026-22344",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "2026-12-24",
+      "2026-12-24T23:53:04Z",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. The adalflow-common 0.1798155361.0 source distribution stored the fallback stealer in project metadata for 1.1.13.",
+    "sources": [
+      {
+        "organization": "StepSecurity",
+        "article_title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "published_at": "2026-12-24",
+        "updated_at": "2026-12-25",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:18:33Z",
+        "discovery_context": [
+          "The Hacker News led to the original package analysis, release timeline and controlled execution results."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-24T23:36:06Z",
+          "window": "7d",
+          "detail": "StepSecurity dates the fallback release to 23:36 UTC on December 24. Its source distribution digest matches the OpenSSF integrity entry and the PyPI file-add event."
+        }
+      },
+      {
+        "organization": "OpenSSF",
+        "article_title": "MAL-2026-22344 package integrity evidence",
+        "url": "https://osv.dev/vulnerability/MAL-2026-22344",
+        "published_at": "2026-12-24T23:53:04Z",
+        "updated_at": "2026-12-25T01:42:42.236822990Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public OSV advisory and OpenSSF record",
+        "collection_start": "2026-12-28T21:43:25Z",
+        "discovery_context": [
+          "The registry file name matches the package integrity entry. Both checksums identify the same file."
+        ],
+        "source_id": "MAL-2026-22344",
+        "alternate_hashes": {
+          "md5": "04beeff53feeff7725f946affe082706"
+        }
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 0.1798155361.0 source distribution upload at 2026-12-24T23:36:06Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45682862"
+      }
+    ]
+  },
+  {
+    "ioc": "6474498073d57dca2fb1c43aa11a30b9299ab0b6197087ec820b7743efa35fd8",
+    "ioc_type": "sha256",
+    "original_ioc": "6474498073d57dca2fb1c43aa11a30b9299ab0b6197087ec820b7743efa35fd8",
+    "hunt_ioc": "6474498073d57dca2fb1c43aa11a30b9299ab0b6197087ec820b7743efa35fd8",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AmcaStealer Windows installers",
+    "malware_family": "AmcaStealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "ThreatMon"
+    ],
+    "source_article": [
+      "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass"
+    ],
+    "source_url": [
+      "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/"
+    ],
+    "article_published_date": [
+      "2026-12-26T18:28:17Z"
+    ],
+    "ioc_first_seen": "2026-12-23T21:52Z",
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Build 4 installer for Windows. Check the process tree for execution after download.",
+    "sources": [
+      {
+        "organization": "ThreatMon",
+        "article_title": "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass",
+        "url": "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/",
+        "published_at": "2026-12-26T18:28:17Z",
+        "updated_at": "2026-12-26T18:48:53Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:31Z",
+        "discovery_context": [
+          "Cyber Security News led to the installer timeline and the separate component table for build 4."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-23T21:52Z",
+          "window": "7d",
+          "detail": "ThreatMon pairs installer 4 with this digest in its indicator table and dates its first sighting in the build comparison to the reported UTC minute."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "43d211c6e217ae423e6084b2d7ad814717126058a21695bfd80ef55ccbfdec7d",
+    "ioc_type": "sha256",
+    "original_ioc": "43d211c6e217ae423e6084b2d7ad814717126058a21695bfd80ef55ccbfdec7d",
+    "hunt_ioc": "43d211c6e217ae423e6084b2d7ad814717126058a21695bfd80ef55ccbfdec7d",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AmcaStealer Windows installers",
+    "malware_family": "AmcaStealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "ThreatMon"
+    ],
+    "source_article": [
+      "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass"
+    ],
+    "source_url": [
+      "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/"
+    ],
+    "article_published_date": [
+      "2026-12-26T18:28:17Z"
+    ],
+    "ioc_first_seen": "2026-12-22T21:34Z",
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Build 3 installer for Windows. Check the process tree for execution after download.",
+    "sources": [
+      {
+        "organization": "ThreatMon",
+        "article_title": "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass",
+        "url": "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/",
+        "published_at": "2026-12-26T18:28:17Z",
+        "updated_at": "2026-12-26T18:48:53Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:31Z",
+        "discovery_context": [
+          "Cyber Security News led to the installer timeline and the separate component table for build 4."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22T21:34Z",
+          "window": "7d",
+          "detail": "ThreatMon pairs installer 3 with this digest in its indicator table and dates its first sighting in the build comparison to the reported UTC minute."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "e4befd3eed0ce1d7f6f3614bfd8a9bce060413287727f37b0d5ddcf76c6815ad",
+    "ioc_type": "sha256",
+    "original_ioc": "e4befd3eed0ce1d7f6f3614bfd8a9bce060413287727f37b0d5ddcf76c6815ad",
+    "hunt_ioc": "e4befd3eed0ce1d7f6f3614bfd8a9bce060413287727f37b0d5ddcf76c6815ad",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AmcaStealer Windows installers",
+    "malware_family": "AmcaStealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "ThreatMon"
+    ],
+    "source_article": [
+      "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass"
+    ],
+    "source_url": [
+      "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/"
+    ],
+    "article_published_date": [
+      "2026-12-26T18:28:17Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. app.asar containing the malicious loader in build 4. Dated by the parent installer.",
+    "sources": [
+      {
+        "organization": "ThreatMon",
+        "article_title": "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass",
+        "url": "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/",
+        "published_at": "2026-12-26T18:28:17Z",
+        "updated_at": "2026-12-26T18:48:53Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:31Z",
+        "discovery_context": [
+          "Cyber Security News led to the installer timeline and the separate component table for build 4."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-23T21:52Z",
+          "window": "7d",
+          "detail": "The build 4 component table identifies the app.asar containing the malicious loader by its SHA-256. The time is the parent installer’s first sighting, to the minute."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "4fa4829577e4bb23e5d36d6c0a558abb03fc7dcf402333bcf592afa447c15fd7",
+    "ioc_type": "sha256",
+    "original_ioc": "4fa4829577e4bb23e5d36d6c0a558abb03fc7dcf402333bcf592afa447c15fd7",
+    "hunt_ioc": "4fa4829577e4bb23e5d36d6c0a558abb03fc7dcf402333bcf592afa447c15fd7",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AmcaStealer Windows installers",
+    "malware_family": "AmcaStealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "ThreatMon"
+    ],
+    "source_article": [
+      "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass"
+    ],
+    "source_url": [
+      "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/"
+    ],
+    "article_published_date": [
+      "2026-12-26T18:28:17Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Obfuscated JavaScript loader in build 4. Dated by the parent installer.",
+    "sources": [
+      {
+        "organization": "ThreatMon",
+        "article_title": "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass",
+        "url": "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/",
+        "published_at": "2026-12-26T18:28:17Z",
+        "updated_at": "2026-12-26T18:48:53Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:31Z",
+        "discovery_context": [
+          "Cyber Security News led to the installer timeline and the separate component table for build 4."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-23T21:52Z",
+          "window": "7d",
+          "detail": "The build 4 component table identifies the obfuscated JavaScript loader by its SHA-256. The time is the parent installer’s first sighting, to the minute."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "e87c93b927b639e3df361ea6e01edf1d999f2d2ce46bb2526f4ffe5a1d666ca6",
+    "ioc_type": "sha256",
+    "original_ioc": "e87c93b927b639e3df361ea6e01edf1d999f2d2ce46bb2526f4ffe5a1d666ca6",
+    "hunt_ioc": "e87c93b927b639e3df361ea6e01edf1d999f2d2ce46bb2526f4ffe5a1d666ca6",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AmcaStealer Windows installers",
+    "malware_family": "AmcaStealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "ThreatMon"
+    ],
+    "source_article": [
+      "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass"
+    ],
+    "source_url": [
+      "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/"
+    ],
+    "article_published_date": [
+      "2026-12-26T18:28:17Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Encrypted extractor container in build 4. Dated by the parent installer.",
+    "sources": [
+      {
+        "organization": "ThreatMon",
+        "article_title": "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass",
+        "url": "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/",
+        "published_at": "2026-12-26T18:28:17Z",
+        "updated_at": "2026-12-26T18:48:53Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:31Z",
+        "discovery_context": [
+          "Cyber Security News led to the installer timeline and the separate component table for build 4."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-23T21:52Z",
+          "window": "7d",
+          "detail": "The build 4 component table identifies the encrypted extractor container by its SHA-256. The time is the parent installer’s first sighting, to the minute."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "d1b4f4317e9919eca4239d0956af969b8ef10c6ee785e2fa1ba20fa1145772bc",
+    "ioc_type": "sha256",
+    "original_ioc": "d1b4f4317e9919eca4239d0956af969b8ef10c6ee785e2fa1ba20fa1145772bc",
+    "hunt_ioc": "d1b4f4317e9919eca4239d0956af969b8ef10c6ee785e2fa1ba20fa1145772bc",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AmcaStealer Windows installers",
+    "malware_family": "AmcaStealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "ThreatMon"
+    ],
+    "source_article": [
+      "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass"
+    ],
+    "source_url": [
+      "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/"
+    ],
+    "article_published_date": [
+      "2026-12-26T18:28:17Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Decrypted extractor bytecode in build 4. This digest applies after decoding. Dated by the parent installer.",
+    "sources": [
+      {
+        "organization": "ThreatMon",
+        "article_title": "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass",
+        "url": "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/",
+        "published_at": "2026-12-26T18:28:17Z",
+        "updated_at": "2026-12-26T18:48:53Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:31Z",
+        "discovery_context": [
+          "Cyber Security News led to the installer timeline and the separate component table for build 4."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-23T21:52Z",
+          "window": "7d",
+          "detail": "The build 4 component table identifies the decrypted extractor bytecode by its SHA-256. The time is the parent installer’s first sighting, to the minute."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "25da78b2397a2fb8c5e0a9cfea8b02ed5000679bedd018a40252b8c4ef3a82f6",
+    "ioc_type": "sha256",
+    "original_ioc": "25da78b2397a2fb8c5e0a9cfea8b02ed5000679bedd018a40252b8c4ef3a82f6",
+    "hunt_ioc": "25da78b2397a2fb8c5e0a9cfea8b02ed5000679bedd018a40252b8c4ef3a82f6",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AmcaStealer Windows installers",
+    "malware_family": "AmcaStealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "ThreatMon"
+    ],
+    "source_article": [
+      "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass"
+    ],
+    "source_url": [
+      "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/"
+    ],
+    "article_published_date": [
+      "2026-12-26T18:28:17Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Encoded Python payload container in build 4. Dated by the parent installer.",
+    "sources": [
+      {
+        "organization": "ThreatMon",
+        "article_title": "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass",
+        "url": "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/",
+        "published_at": "2026-12-26T18:28:17Z",
+        "updated_at": "2026-12-26T18:48:53Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:31Z",
+        "discovery_context": [
+          "Cyber Security News led to the installer timeline and the separate component table for build 4."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-23T21:52Z",
+          "window": "7d",
+          "detail": "The build 4 component table identifies the encoded Python payload container by its SHA-256. The time is the parent installer’s first sighting, to the minute."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "66ef0bdf9093456d761ea9eaa91471b6e4d91e1b78b6107fe6033526ebc0dcb1",
+    "ioc_type": "sha256",
+    "original_ioc": "66ef0bdf9093456d761ea9eaa91471b6e4d91e1b78b6107fe6033526ebc0dcb1",
+    "hunt_ioc": "66ef0bdf9093456d761ea9eaa91471b6e4d91e1b78b6107fe6033526ebc0dcb1",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AmcaStealer Windows installers",
+    "malware_family": "AmcaStealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "ThreatMon"
+    ],
+    "source_article": [
+      "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass"
+    ],
+    "source_url": [
+      "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/"
+    ],
+    "article_published_date": [
+      "2026-12-26T18:28:17Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Decoded 144,335-byte Python credential stealer in build 4. Match after decoding. Dated by the parent installer.",
+    "sources": [
+      {
+        "organization": "ThreatMon",
+        "article_title": "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass",
+        "url": "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/",
+        "published_at": "2026-12-26T18:28:17Z",
+        "updated_at": "2026-12-26T18:48:53Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:31Z",
+        "discovery_context": [
+          "Cyber Security News led to the installer timeline and the separate component table for build 4."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-23T21:52Z",
+          "window": "7d",
+          "detail": "The build 4 component table identifies the decoded 144,335-byte Python credential stealer by its SHA-256. The time is the parent installer’s first sighting, to the minute."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "fa41e9479a82742cbcb8a43c94f86384c74eec54edaf417ee5e1eaf629b4f506",
+    "ioc_type": "sha256",
+    "original_ioc": "fa41e9479a82742cbcb8a43c94f86384c74eec54edaf417ee5e1eaf629b4f506",
+    "hunt_ioc": "fa41e9479a82742cbcb8a43c94f86384c74eec54edaf417ee5e1eaf629b4f506",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AmcaStealer Windows installers",
+    "malware_family": "AmcaStealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "ThreatMon"
+    ],
+    "source_article": [
+      "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass"
+    ],
+    "source_url": [
+      "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/"
+    ],
+    "article_published_date": [
+      "2026-12-26T18:28:17Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Browser injection DLL in build 4. Dated by the parent installer.",
+    "sources": [
+      {
+        "organization": "ThreatMon",
+        "article_title": "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass",
+        "url": "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/",
+        "published_at": "2026-12-26T18:28:17Z",
+        "updated_at": "2026-12-26T18:48:53Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:31Z",
+        "discovery_context": [
+          "Cyber Security News led to the installer timeline and the separate component table for build 4."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-23T21:52Z",
+          "window": "7d",
+          "detail": "The build 4 component table identifies the browser injection DLL by its SHA-256. The time is the parent installer’s first sighting, to the minute."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "5a3ac8f041b5e5b1a920db18235aff42d4551ec7edf98cb2ca55a054017fbefb",
+    "ioc_type": "sha256",
+    "original_ioc": "5a3ac8f041b5e5b1a920db18235aff42d4551ec7edf98cb2ca55a054017fbefb",
+    "hunt_ioc": "5a3ac8f041b5e5b1a920db18235aff42d4551ec7edf98cb2ca55a054017fbefb",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "AmcaStealer Windows installers",
+    "malware_family": "AmcaStealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "ThreatMon"
+    ],
+    "source_article": [
+      "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass"
+    ],
+    "source_url": [
+      "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/"
+    ],
+    "article_published_date": [
+      "2026-12-26T18:28:17Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. Discord injection script in build 4. Dated by the parent installer.",
+    "sources": [
+      {
+        "organization": "ThreatMon",
+        "article_title": "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass",
+        "url": "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/",
+        "published_at": "2026-12-26T18:28:17Z",
+        "updated_at": "2026-12-26T18:48:53Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:19:31Z",
+        "discovery_context": [
+          "Cyber Security News led to the installer timeline and the separate component table for build 4."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-23T21:52Z",
+          "window": "7d",
+          "detail": "The build 4 component table identifies the Discord injection script by its SHA-256. The time is the parent installer’s first sighting, to the minute."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "cb09b05151f251c0daa552122b8e9a61922ff305102dc9ffdd46d9973daaed8d",
+    "ioc_type": "sha256",
+    "original_ioc": "cb09b05151f251c0daa552122b8e9a61922ff305102dc9ffdd46d9973daaed8d",
+    "hunt_ioc": "cb09b05151f251c0daa552122b8e9a61922ff305102dc9ffdd46d9973daaed8d",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "PyMilvus supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Upwind",
+      "Milvus",
+      "Aikido Security",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "PyMilvus 3.0.6 Supply Chain Attack: The Credential Stealer That Crashes Before It Sends",
+      "Security Advisory: PyMilvus 3.0.6 and 3.1.0rc122",
+      "Swing and miss, twice: the official Milvus SDK ships a broken stealer",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.upwind.io/blog/mdr/pymilvus-3-0-6-supply-chain-attack-the-credential-stealer-that-crashes-before-it-sends",
+      "https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md",
+      "https://www.aikido.dev/blog/pymilvus-compromised",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      "2026-12-22",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. PyMilvus 3.0.6 wheel from PyPI. Check caches and build inputs before assessing execution.",
+    "sources": [
+      {
+        "organization": "Upwind",
+        "article_title": "PyMilvus 3.0.6 Supply Chain Attack: The Credential Stealer That Crashes Before It Sends",
+        "url": "https://www.upwind.io/blog/mdr/pymilvus-3-0-6-supply-chain-attack-the-credential-stealer-that-crashes-before-it-sends",
+        "published_at": null,
+        "updated_at": "2026-12-22",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:46:51Z",
+        "discovery_context": [
+          "The Milvus advisory led to the analysis of the four affected files and the altered initialization module."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22T07:24:25Z",
+          "window": "7d",
+          "detail": "Upwind lists the 3.0.6 wheel digest for the December 22 PyPI release. The registry journal dates the matching file addition."
+        }
+      },
+      {
+        "organization": "Milvus",
+        "article_title": "Security Advisory: PyMilvus 3.0.6 and 3.1.0rc122",
+        "url": "https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md",
+        "published_at": null,
+        "updated_at": "2026-12-24",
+        "source_role": "corroboration",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:43:16Z",
+        "discovery_context": [
+          "The project confirms the affected versions and initializer hash. Its 3.0.7 verification hashes apply to the repaired release."
+        ]
+      },
+      {
+        "organization": "Aikido Security",
+        "article_title": "Swing and miss, twice: the official Milvus SDK ships a broken stealer",
+        "url": "https://www.aikido.dev/blog/pymilvus-compromised",
+        "published_at": "2026-12-22",
+        "updated_at": "2026-12-22",
+        "source_role": "corroboration",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:34:49Z",
+        "discovery_context": [
+          "The file checksum matches the corresponding package version and distribution format."
+        ]
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 3.0.6 wheel upload at 2026-12-22T07:24:25Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45513606"
+      }
+    ]
+  },
+  {
+    "ioc": "c85afda291f2f942f4d6972b7085cfd04837abcb6c377c01f8c2f8b5096d98ab",
+    "ioc_type": "sha256",
+    "original_ioc": "c85afda291f2f942f4d6972b7085cfd04837abcb6c377c01f8c2f8b5096d98ab",
+    "hunt_ioc": "c85afda291f2f942f4d6972b7085cfd04837abcb6c377c01f8c2f8b5096d98ab",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "PyMilvus supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Upwind",
+      "Milvus",
+      "Aikido Security",
+      "Python Package Index"
+    ],
+    "source_article": [
+      "PyMilvus 3.0.6 Supply Chain Attack: The Credential Stealer That Crashes Before It Sends",
+      "Security Advisory: PyMilvus 3.0.6 and 3.1.0rc122",
+      "Swing and miss, twice: the official Milvus SDK ships a broken stealer",
+      "Public file addition journal"
+    ],
+    "source_url": [
+      "https://www.upwind.io/blog/mdr/pymilvus-3-0-6-supply-chain-attack-the-credential-stealer-that-crashes-before-it-sends",
+      "https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md",
+      "https://www.aikido.dev/blog/pymilvus-compromised",
+      "https://pypi.org/pypi"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      "2026-12-22",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. PyMilvus 3.0.6 source distribution from PyPI. Check caches and build inputs before assessing execution.",
+    "sources": [
+      {
+        "organization": "Upwind",
+        "article_title": "PyMilvus 3.0.6 Supply Chain Attack: The Credential Stealer That Crashes Before It Sends",
+        "url": "https://www.upwind.io/blog/mdr/pymilvus-3-0-6-supply-chain-attack-the-credential-stealer-that-crashes-before-it-sends",
+        "published_at": null,
+        "updated_at": "2026-12-22",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:46:51Z",
+        "discovery_context": [
+          "The Milvus advisory led to the analysis of the four affected files and the altered initialization module."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22T07:24:24Z",
+          "window": "7d",
+          "detail": "Upwind lists the 3.0.6 source distribution digest for the December 22 PyPI release. The registry journal dates the matching file addition."
+        }
+      },
+      {
+        "organization": "Milvus",
+        "article_title": "Security Advisory: PyMilvus 3.0.6 and 3.1.0rc122",
+        "url": "https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md",
+        "published_at": null,
+        "updated_at": "2026-12-24",
+        "source_role": "corroboration",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:43:16Z",
+        "discovery_context": [
+          "The project confirms the affected versions and initializer hash. Its 3.0.7 verification hashes apply to the repaired release."
+        ]
+      },
+      {
+        "organization": "Aikido Security",
+        "article_title": "Swing and miss, twice: the official Milvus SDK ships a broken stealer",
+        "url": "https://www.aikido.dev/blog/pymilvus-compromised",
+        "published_at": "2026-12-22",
+        "updated_at": "2026-12-22",
+        "source_role": "corroboration",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:34:49Z",
+        "discovery_context": [
+          "The file checksum matches the corresponding package version and distribution format."
+        ]
+      },
+      {
+        "organization": "Python Package Index",
+        "article_title": "Public file addition journal",
+        "url": "https://pypi.org/pypi",
+        "published_at": null,
+        "updated_at": null,
+        "source_role": "corroboration",
+        "retrieval_method": "Public changelog_since_serial metadata",
+        "collection_start": "2026-12-28T21:39:16.951801+00:00",
+        "discovery_context": [
+          "The registry recorded the 3.0.6 source distribution upload at 2026-12-22T07:24:24Z. The analysis supplies the malicious role."
+        ],
+        "source_id": "45513604"
+      }
+    ]
+  },
+  {
+    "ioc": "cb2b3a5202adb4697b5ec2b85310af81c3b7a9b9d92d815ec238005eefe99fc3",
+    "ioc_type": "sha256",
+    "original_ioc": "cb2b3a5202adb4697b5ec2b85310af81c3b7a9b9d92d815ec238005eefe99fc3",
+    "hunt_ioc": "cb2b3a5202adb4697b5ec2b85310af81c3b7a9b9d92d815ec238005eefe99fc3",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "PyMilvus supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Upwind",
+      "Milvus",
+      "Aikido Security"
+    ],
+    "source_article": [
+      "PyMilvus 3.0.6 Supply Chain Attack: The Credential Stealer That Crashes Before It Sends",
+      "Security Advisory: PyMilvus 3.0.6 and 3.1.0rc122",
+      "Swing and miss, twice: the official Milvus SDK ships a broken stealer"
+    ],
+    "source_url": [
+      "https://www.upwind.io/blog/mdr/pymilvus-3-0-6-supply-chain-attack-the-credential-stealer-that-crashes-before-it-sends",
+      "https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md",
+      "https://www.aikido.dev/blog/pymilvus-compromised"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      "2026-12-22"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. PyMilvus 3.1.0rc122 wheel from TestPyPI. Check caches and build inputs before assessing execution.",
+    "sources": [
+      {
+        "organization": "Upwind",
+        "article_title": "PyMilvus 3.0.6 Supply Chain Attack: The Credential Stealer That Crashes Before It Sends",
+        "url": "https://www.upwind.io/blog/mdr/pymilvus-3-0-6-supply-chain-attack-the-credential-stealer-that-crashes-before-it-sends",
+        "published_at": null,
+        "updated_at": "2026-12-22",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:46:51Z",
+        "discovery_context": [
+          "The Milvus advisory led to the analysis of the four affected files and the altered initialization module."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22",
+          "window": "7d",
+          "detail": "Upwind lists the 3.1.0rc122 wheel digest for the December 22 TestPyPI release. Aikido reports the same file hash.",
+          "timezone": "UTC"
+        }
+      },
+      {
+        "organization": "Milvus",
+        "article_title": "Security Advisory: PyMilvus 3.0.6 and 3.1.0rc122",
+        "url": "https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md",
+        "published_at": null,
+        "updated_at": "2026-12-24",
+        "source_role": "corroboration",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:43:16Z",
+        "discovery_context": [
+          "The project confirms the affected versions and initializer hash. Its 3.0.7 verification hashes apply to the repaired release."
+        ]
+      },
+      {
+        "organization": "Aikido Security",
+        "article_title": "Swing and miss, twice: the official Milvus SDK ships a broken stealer",
+        "url": "https://www.aikido.dev/blog/pymilvus-compromised",
+        "published_at": "2026-12-22",
+        "updated_at": "2026-12-22",
+        "source_role": "corroboration",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:34:49Z",
+        "discovery_context": [
+          "The file checksum matches the corresponding package version and distribution format."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "cf5bc9b43dd522ab3daa7034a44003d08ca86b3e5ac217dbd1afbe562c30f607",
+    "ioc_type": "sha256",
+    "original_ioc": "cf5bc9b43dd522ab3daa7034a44003d08ca86b3e5ac217dbd1afbe562c30f607",
+    "hunt_ioc": "cf5bc9b43dd522ab3daa7034a44003d08ca86b3e5ac217dbd1afbe562c30f607",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "PyMilvus supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Upwind",
+      "Milvus",
+      "Aikido Security"
+    ],
+    "source_article": [
+      "PyMilvus 3.0.6 Supply Chain Attack: The Credential Stealer That Crashes Before It Sends",
+      "Security Advisory: PyMilvus 3.0.6 and 3.1.0rc122",
+      "Swing and miss, twice: the official Milvus SDK ships a broken stealer"
+    ],
+    "source_url": [
+      "https://www.upwind.io/blog/mdr/pymilvus-3-0-6-supply-chain-attack-the-credential-stealer-that-crashes-before-it-sends",
+      "https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md",
+      "https://www.aikido.dev/blog/pymilvus-compromised"
+    ],
+    "article_published_date": [
+      "",
+      "",
+      "2026-12-22"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. PyMilvus 3.1.0rc122 source distribution from TestPyPI. Check caches and build inputs before assessing execution.",
+    "sources": [
+      {
+        "organization": "Upwind",
+        "article_title": "PyMilvus 3.0.6 Supply Chain Attack: The Credential Stealer That Crashes Before It Sends",
+        "url": "https://www.upwind.io/blog/mdr/pymilvus-3-0-6-supply-chain-attack-the-credential-stealer-that-crashes-before-it-sends",
+        "published_at": null,
+        "updated_at": "2026-12-22",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:46:51Z",
+        "discovery_context": [
+          "The Milvus advisory led to the analysis of the four affected files and the altered initialization module."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22",
+          "window": "7d",
+          "detail": "Upwind lists the 3.1.0rc122 source distribution digest for the December 22 TestPyPI release. Aikido reports the same file hash.",
+          "timezone": "UTC"
+        }
+      },
+      {
+        "organization": "Milvus",
+        "article_title": "Security Advisory: PyMilvus 3.0.6 and 3.1.0rc122",
+        "url": "https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md",
+        "published_at": null,
+        "updated_at": "2026-12-24",
+        "source_role": "corroboration",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:43:16Z",
+        "discovery_context": [
+          "The project confirms the affected versions and initializer hash. Its 3.0.7 verification hashes apply to the repaired release."
+        ]
+      },
+      {
+        "organization": "Aikido Security",
+        "article_title": "Swing and miss, twice: the official Milvus SDK ships a broken stealer",
+        "url": "https://www.aikido.dev/blog/pymilvus-compromised",
+        "published_at": "2026-12-22",
+        "updated_at": "2026-12-22",
+        "source_role": "corroboration",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:34:49Z",
+        "discovery_context": [
+          "The file checksum matches the corresponding package version and distribution format."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "4a15afd2e627763b22d9ccba980d8a48a32ed7169dad4df7148dab0f1e5b8bef",
+    "ioc_type": "sha256",
+    "original_ioc": "4a15afd2e627763b22d9ccba980d8a48a32ed7169dad4df7148dab0f1e5b8bef",
+    "hunt_ioc": "4a15afd2e627763b22d9ccba980d8a48a32ed7169dad4df7148dab0f1e5b8bef",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "PyMilvus supply chain compromise",
+    "malware_family": "Python credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Upwind",
+      "Milvus"
+    ],
+    "source_article": [
+      "PyMilvus 3.0.6 Supply Chain Attack: The Credential Stealer That Crashes Before It Sends",
+      "Security Advisory: PyMilvus 3.0.6 and 3.1.0rc122"
+    ],
+    "source_url": [
+      "https://www.upwind.io/blog/mdr/pymilvus-3-0-6-supply-chain-attack-the-credential-stealer-that-crashes-before-it-sends",
+      "https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md"
+    ],
+    "article_published_date": [
+      "",
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-28T21:55:59Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Extended window. PyMilvus shared initialization module in all four archives. The module attempted credential collection on import.",
+    "sources": [
+      {
+        "organization": "Upwind",
+        "article_title": "PyMilvus 3.0.6 Supply Chain Attack: The Credential Stealer That Crashes Before It Sends",
+        "url": "https://www.upwind.io/blog/mdr/pymilvus-3-0-6-supply-chain-attack-the-credential-stealer-that-crashes-before-it-sends",
+        "published_at": null,
+        "updated_at": "2026-12-22",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:46:51Z",
+        "discovery_context": [
+          "The Milvus advisory led to the analysis of the four affected files and the altered initialization module."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-22",
+          "window": "7d",
+          "detail": "Upwind identified the same modified initializer in the four distributions released on December 22. The Milvus advisory separately identifies this module by SHA-256.",
+          "timezone": "UTC"
+        }
+      },
+      {
+        "organization": "Milvus",
+        "article_title": "Security Advisory: PyMilvus 3.0.6 and 3.1.0rc122",
+        "url": "https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md",
+        "published_at": null,
+        "updated_at": "2026-12-24",
+        "source_role": "corroboration",
+        "retrieval_method": "Public article and evidence tables",
+        "collection_start": "2026-12-28T21:43:16Z",
+        "discovery_context": [
+          "The project confirms the affected versions and initializer hash. Its 3.0.7 verification hashes apply to the repaired release."
+        ]
+      }
+    ]
+  }
+]
