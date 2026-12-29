@@ -1,0 +1,2004 @@
+[
+  {
+    "ioc": "213.218.161.200",
+    "ioc_type": "ip",
+    "original_ioc": "213.218.161.200",
+    "hunt_ioc": "213.218.161.200",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Halo2Shell",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Halo",
+      "Huntress"
+    ],
+    "source_article": [
+      "Checking for a Halo2Shell Exploit",
+      "Public \"Halo2Shell\" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers"
+    ],
+    "source_url": [
+      "https://www.usehalo.com/checking-for-a-halo2shell-exploit",
+      "https://www.huntress.com/blog/halo2shell-halopsa"
+    ],
+    "article_published_date": [
+      "",
+      "2026-12-27"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Inbound HaloPSA client. Halo saw tool requests across many servers.",
+    "sources": [
+      {
+        "organization": "Halo",
+        "article_title": "Checking for a Halo2Shell Exploit",
+        "url": "https://www.usehalo.com/checking-for-a-halo2shell-exploit",
+        "published_at": null,
+        "updated_at": "2026-12-28",
+        "source_role": "primary evidence",
+        "retrieval_method": "Vendor guidance and dated source address table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "The Hacker News linked the December 29 story to Halo’s observations of inbound web requests."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28",
+          "window": "48h",
+          "detail": "Halo observed requests carrying tool user agents against multiple Halo addresses."
+        },
+        "indicator_role": "source",
+        "observed_port": null,
+        "observed_service": "Inbound HTTP or HTTPS to HaloPSA"
+      },
+      {
+        "organization": "Huntress",
+        "article_title": "Public \"Halo2Shell\" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",
+        "url": "https://www.huntress.com/blog/halo2shell-halopsa",
+        "published_at": "2026-12-27",
+        "updated_at": "2026-12-28T16:20Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Incident update and source IP table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "The Hacker News linked to separate Huntress telemetry for one affected organization."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28",
+          "window": "48h",
+          "detail": "Huntress identified this client among three sources of attempted exploitation at one organization on December 28."
+        },
+        "indicator_role": "source",
+        "observed_port": null,
+        "observed_service": "Inbound web requests to HaloPSA"
+      }
+    ]
+  },
+  {
+    "ioc": "95.139.171.96",
+    "ioc_type": "ip",
+    "original_ioc": "95.139.171.96",
+    "hunt_ioc": "95.139.171.96",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Halo2Shell",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Halo"
+    ],
+    "source_article": [
+      "Checking for a Halo2Shell Exploit"
+    ],
+    "source_url": [
+      "https://www.usehalo.com/checking-for-a-halo2shell-exploit"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Inbound HaloPSA client. Halo saw tool requests against several servers.",
+    "sources": [
+      {
+        "organization": "Halo",
+        "article_title": "Checking for a Halo2Shell Exploit",
+        "url": "https://www.usehalo.com/checking-for-a-halo2shell-exploit",
+        "published_at": null,
+        "updated_at": "2026-12-28",
+        "source_role": "primary evidence",
+        "retrieval_method": "Vendor guidance and dated source address table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "The Hacker News linked the December 29 story to Halo’s observations of inbound web requests."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28",
+          "window": "48h",
+          "detail": "Halo lists this source in the December 28 incident. Its requests matched the tool on multiple Halo addresses."
+        },
+        "indicator_role": "source",
+        "observed_port": null,
+        "observed_service": "Inbound HTTP or HTTPS to HaloPSA"
+      }
+    ]
+  },
+  {
+    "ioc": "69.8.133.250",
+    "ioc_type": "ip",
+    "original_ioc": "69.8.133.250",
+    "hunt_ioc": "69.8.133.250",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Halo2Shell",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Halo",
+      "Huntress"
+    ],
+    "source_article": [
+      "Checking for a Halo2Shell Exploit",
+      "Public \"Halo2Shell\" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers"
+    ],
+    "source_url": [
+      "https://www.usehalo.com/checking-for-a-halo2shell-exploit",
+      "https://www.huntress.com/blog/halo2shell-halopsa"
+    ],
+    "article_published_date": [
+      "",
+      "2026-12-27"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Inbound HaloPSA client. Halo saw version scans. Huntress also recorded attempts.",
+    "sources": [
+      {
+        "organization": "Halo",
+        "article_title": "Checking for a Halo2Shell Exploit",
+        "url": "https://www.usehalo.com/checking-for-a-halo2shell-exploit",
+        "published_at": null,
+        "updated_at": "2026-12-28",
+        "source_role": "primary evidence",
+        "retrieval_method": "Vendor guidance and dated source address table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "The Hacker News linked the December 29 story to Halo’s observations of inbound web requests."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28",
+          "window": "48h",
+          "detail": "Halo identified repeated version checks from this address across many servers."
+        },
+        "indicator_role": "source",
+        "observed_port": null,
+        "observed_service": "Inbound HTTP or HTTPS to HaloPSA"
+      },
+      {
+        "organization": "Huntress",
+        "article_title": "Public \"Halo2Shell\" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",
+        "url": "https://www.huntress.com/blog/halo2shell-halopsa",
+        "published_at": "2026-12-27",
+        "updated_at": "2026-12-28T16:20Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Incident update and source IP table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "The Hacker News linked to separate Huntress telemetry for one affected organization."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28",
+          "window": "48h",
+          "detail": "Huntress identified this client among three sources of attempted exploitation at one organization on December 28."
+        },
+        "indicator_role": "source",
+        "observed_port": null,
+        "observed_service": "Inbound web requests to HaloPSA"
+      }
+    ]
+  },
+  {
+    "ioc": "103.77.192.145",
+    "ioc_type": "ip",
+    "original_ioc": "103.77.192.145",
+    "hunt_ioc": "103.77.192.145",
+    "hunt_ioc_type": "ip",
+    "threat_campaign": "Halo2Shell",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Halo",
+      "Huntress"
+    ],
+    "source_article": [
+      "Checking for a Halo2Shell Exploit",
+      "Public \"Halo2Shell\" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers"
+    ],
+    "source_url": [
+      "https://www.usehalo.com/checking-for-a-halo2shell-exploit",
+      "https://www.huntress.com/blog/halo2shell-halopsa"
+    ],
+    "article_published_date": [
+      "",
+      "2026-12-27"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Inbound HaloPSA client. Halo saw version scans. Huntress also recorded attempts.",
+    "sources": [
+      {
+        "organization": "Halo",
+        "article_title": "Checking for a Halo2Shell Exploit",
+        "url": "https://www.usehalo.com/checking-for-a-halo2shell-exploit",
+        "published_at": null,
+        "updated_at": "2026-12-28",
+        "source_role": "primary evidence",
+        "retrieval_method": "Vendor guidance and dated source address table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "The Hacker News linked the December 29 story to Halo’s observations of inbound web requests."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28",
+          "window": "48h",
+          "detail": "Halo linked this source to requests for version information on multiple servers."
+        },
+        "indicator_role": "source",
+        "observed_port": null,
+        "observed_service": "Inbound HTTP or HTTPS to HaloPSA"
+      },
+      {
+        "organization": "Huntress",
+        "article_title": "Public \"Halo2Shell\" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",
+        "url": "https://www.huntress.com/blog/halo2shell-halopsa",
+        "published_at": "2026-12-27",
+        "updated_at": "2026-12-28T16:20Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Incident update and source IP table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "The Hacker News linked to separate Huntress telemetry for one affected organization."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28",
+          "window": "48h",
+          "detail": "Huntress identified this client among three sources of attempted exploitation at one organization on December 28."
+        },
+        "indicator_role": "source",
+        "observed_port": null,
+        "observed_service": "Inbound web requests to HaloPSA"
+      }
+    ]
+  },
+  {
+    "ioc": "https://trenchalyzer.com/vendor/aster-img/aster-img-147.exe",
+    "ioc_type": "url",
+    "original_ioc": "https://trenchalyzer.com/vendor/aster-img/aster-img-147.exe",
+    "hunt_ioc": "https://trenchalyzer.com/vendor/aster-img/aster-img-147.exe",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "aster-img",
+    "malware_family": "Rust infostealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance"
+    ],
+    "source_article": [
+      "aster-img npm Rust Windows Crypto and Telegram Infostealer Wave"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks/aster-img-npm-infostealer-2026"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exact fallback URL for aster-img 1.4.7.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "aster-img npm Rust Windows Crypto and Telegram Infostealer Wave",
+        "url": "https://vigihq.com/attacks/aster-img-npm-infostealer-2026",
+        "published_at": null,
+        "updated_at": "2026-12-28",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28T19:45Z",
+          "window": "48h",
+          "detail": "Vigilance identified the download in the installer and confirmed the server still supplied the Windows binary at 19:45 UTC."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "a9ae63d8e516ddef410087abc8a04d9833ba309908b25157bcfb6ba656f18612",
+    "ioc_type": "sha256",
+    "original_ioc": "a9ae63d8e516ddef410087abc8a04d9833ba309908b25157bcfb6ba656f18612",
+    "hunt_ioc": "a9ae63d8e516ddef410087abc8a04d9833ba309908b25157bcfb6ba656f18612",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "aster-img",
+    "malware_family": "Rust infostealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance"
+    ],
+    "source_article": [
+      "aster-img npm Rust Windows Crypto and Telegram Infostealer Wave"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks/aster-img-npm-infostealer-2026"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "aster-img.exe from aster-img 1.4.7. Check files and process images.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "aster-img npm Rust Windows Crypto and Telegram Infostealer Wave",
+        "url": "https://vigihq.com/attacks/aster-img-npm-infostealer-2026",
+        "published_at": null,
+        "updated_at": "2026-12-28",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28T17:52:13Z",
+          "window": "48h",
+          "detail": "Vigilance intercepted the package and identified this 443,392-byte Windows executable inside its compressed payload."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "f9da15cf437bae7a2a15d3e0ce250f0adea90a098178ac7fdd8683efb546178d",
+    "ioc_type": "sha256",
+    "original_ioc": "f9da15cf437bae7a2a15d3e0ce250f0adea90a098178ac7fdd8683efb546178d",
+    "hunt_ioc": "f9da15cf437bae7a2a15d3e0ce250f0adea90a098178ac7fdd8683efb546178d",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "aster-img",
+    "malware_family": "Rust infostealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance"
+    ],
+    "source_article": [
+      "aster-img npm Rust Windows Crypto and Telegram Infostealer Wave"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks/aster-img-npm-infostealer-2026"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "data.bin from aster-img-config 1.0.1. File match only.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "aster-img npm Rust Windows Crypto and Telegram Infostealer Wave",
+        "url": "https://vigihq.com/attacks/aster-img-npm-infostealer-2026",
+        "published_at": null,
+        "updated_at": "2026-12-28",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28",
+          "window": "48h",
+          "detail": "Vigilance matched the 17,104-byte configuration file to bytes embedded in the executable from the December 28 investigation."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "cd920ab2cec3ff0fbbc6f9cd184a1ab320e2aca2e7995ee348f15f3288b668f7",
+    "ioc_type": "sha256",
+    "original_ioc": "cd920ab2cec3ff0fbbc6f9cd184a1ab320e2aca2e7995ee348f15f3288b668f7",
+    "hunt_ioc": "cd920ab2cec3ff0fbbc6f9cd184a1ab320e2aca2e7995ee348f15f3288b668f7",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "aster-img",
+    "malware_family": "Rust infostealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance"
+    ],
+    "source_article": [
+      "aster-img npm Rust Windows Crypto and Telegram Infostealer Wave"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks/aster-img-npm-infostealer-2026"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "profiles.json from asset-sync-rules 1.0.0. File match only.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "aster-img npm Rust Windows Crypto and Telegram Infostealer Wave",
+        "url": "https://vigihq.com/attacks/aster-img-npm-infostealer-2026",
+        "published_at": null,
+        "updated_at": "2026-12-28",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28",
+          "window": "48h",
+          "detail": "The companion package contained a 37,485-byte manifest listing the wallets, browsers and messaging data targeted in this incident."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://110.40.165.69/k37c2/cmd.txt",
+    "ioc_type": "url",
+    "original_ioc": "http://110.40.165.69/k37c2/cmd.txt",
+    "hunt_ioc": "http://110.40.165.69/k37c2/cmd.txt",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Model backdoor",
+    "malware_family": "PyTorch pickle backdoor",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance"
+    ],
+    "source_article": [
+      "PyTorch model backdoor and GPU miner"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Exact command polling URL for the altered Qwen3-0.6B-Preview model.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "PyTorch model backdoor and GPU miner",
+        "url": "https://vigihq.com/attacks",
+        "published_at": null,
+        "updated_at": "2026-12-29",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28T23:46Z",
+          "window": "48h",
+          "detail": "Vigilance documented a successful response from the polling path at 23:46 UTC. This identifies the observed path only."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "5f52be443331688830a363f9ff33aa27397884b9fc75681972ca4d9ed53a1621",
+    "ioc_type": "sha256",
+    "original_ioc": "5f52be443331688830a363f9ff33aa27397884b9fc75681972ca4d9ed53a1621",
+    "hunt_ioc": "5f52be443331688830a363f9ff33aa27397884b9fc75681972ca4d9ed53a1621",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Model backdoor",
+    "malware_family": "PyTorch pickle backdoor",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance"
+    ],
+    "source_article": [
+      "PyTorch model backdoor and GPU miner"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "pytorch_model.bin from a tampered Qwen3-0.6B-Preview upload. File match only.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "PyTorch model backdoor and GPU miner",
+        "url": "https://vigihq.com/attacks",
+        "published_at": null,
+        "updated_at": "2026-12-29",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28T22:16:49Z",
+          "window": "48h",
+          "detail": "The intercepted revision contained a 3,820-byte serialized file. Static inspection identified the backdoor. The name alone is insufficient for a match."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "a572769f210e61105db29df80f699b2ab2d3b83b1e7b957139b9ee10fb7ea8fd",
+    "ioc_type": "sha256",
+    "original_ioc": "a572769f210e61105db29df80f699b2ab2d3b83b1e7b957139b9ee10fb7ea8fd",
+    "hunt_ioc": "a572769f210e61105db29df80f699b2ab2d3b83b1e7b957139b9ee10fb7ea8fd",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Model backdoor",
+    "malware_family": "PyTorch pickle backdoor",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance"
+    ],
+    "source_article": [
+      "PyTorch model backdoor and GPU miner"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "cmd.txt from the polling endpoint. File match only.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "PyTorch model backdoor and GPU miner",
+        "url": "https://vigihq.com/attacks",
+        "published_at": null,
+        "updated_at": "2026-12-29",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28T23:46Z",
+          "window": "48h",
+          "detail": "The incident record identifies this command response by digest and documents a successful retrieval at 23:46 UTC."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "ab155029b1bbfedfc086f5bdf603b5e763ce0f34da368500fc06f046e96f6e64",
+    "ioc_type": "sha256",
+    "original_ioc": "ab155029b1bbfedfc086f5bdf603b5e763ce0f34da368500fc06f046e96f6e64",
+    "hunt_ioc": "ab155029b1bbfedfc086f5bdf603b5e763ce0f34da368500fc06f046e96f6e64",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Model backdoor",
+    "malware_family": "PyTorch pickle backdoor",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance"
+    ],
+    "source_article": [
+      "PyTorch model backdoor and GPU miner"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "b2v.cmd from the same response chain. File match only.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "PyTorch model backdoor and GPU miner",
+        "url": "https://vigihq.com/attacks",
+        "published_at": null,
+        "updated_at": "2026-12-29",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28T23:46Z",
+          "window": "48h",
+          "detail": "The researcher recovered this 1,491-byte Windows script from the command response chain. Its digest identifies the script, not the interpreter."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://84.252.66.20:8088/agent.bin",
+    "ioc_type": "url",
+    "original_ioc": "http://84.252.66.20:8088/agent.bin",
+    "hunt_ioc": "http://84.252.66.20:8088/agent.bin",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Linux dropper",
+    "malware_family": "Linux botnet agent",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance"
+    ],
+    "source_article": [
+      "Linux botnet droppers in model repositories"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "First second-wave agent.bin URL on port 8088. It stopped responding by 12:45 UTC.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "Linux botnet droppers in model repositories",
+        "url": "https://vigihq.com/attacks",
+        "published_at": null,
+        "updated_at": "2026-12-28",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28T06:01:43Z",
+          "window": "48h",
+          "detail": "Vigilance intercepted the revised model repository with a dropper pointing to this exact file and port. The address alone is outside the hunt scope."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://93.113.25.137:8081/agent.bin",
+    "ioc_type": "url",
+    "original_ioc": "http://93.113.25.137:8081/agent.bin",
+    "hunt_ioc": "http://93.113.25.137:8081/agent.bin",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Linux dropper",
+    "malware_family": "Linux botnet agent",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance"
+    ],
+    "source_article": [
+      "Linux botnet droppers in model repositories"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Second agent.bin URL on port 8081. Preserve the port and path.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "Linux botnet droppers in model repositories",
+        "url": "https://vigihq.com/attacks",
+        "published_at": null,
+        "updated_at": "2026-12-28",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28T16:45Z",
+          "window": "48h",
+          "detail": "The second-wave dropper used this endpoint. Vigilance observed it still responding at 16:45 UTC on December 28."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "998cb808748728677edad950df3a4449bde88bca5d030746251e124ef5369b01",
+    "ioc_type": "sha256",
+    "original_ioc": "998cb808748728677edad950df3a4449bde88bca5d030746251e124ef5369b01",
+    "hunt_ioc": "998cb808748728677edad950df3a4449bde88bca5d030746251e124ef5369b01",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Linux dropper",
+    "malware_family": "Linux botnet agent",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance"
+    ],
+    "source_article": [
+      "Linux botnet droppers in model repositories"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Shared report.py and report_a29aba94627c13bb.py digest. File match only.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "Linux botnet droppers in model repositories",
+        "url": "https://vigihq.com/attacks",
+        "published_at": null,
+        "updated_at": "2026-12-28",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28T06:01:43Z",
+          "window": "48h",
+          "detail": "The intercepted second wave used two names for one 335-byte Python dropper. A single digest covers both copies."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "0e1a964e2e3169ee61922a42fcc76225c7ed78e1b4110789eef9698357aebf13",
+    "ioc_type": "sha256",
+    "original_ioc": "0e1a964e2e3169ee61922a42fcc76225c7ed78e1b4110789eef9698357aebf13",
+    "hunt_ioc": "0e1a964e2e3169ee61922a42fcc76225c7ed78e1b4110789eef9698357aebf13",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Linux dropper",
+    "malware_family": "Linux botnet agent",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance"
+    ],
+    "source_article": [
+      "Linux botnet droppers in model repositories"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Second-wave agent.bin for Linux, also saved as g00. Check files and process images.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "Linux botnet droppers in model repositories",
+        "url": "https://vigihq.com/attacks",
+        "published_at": null,
+        "updated_at": "2026-12-28",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28T06:01:43Z",
+          "window": "48h",
+          "detail": "Vigilance linked this 3,159,292-byte ELF to the revised dropper and its two download paths. The earlier ELF has a different hash."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "1a8b885f3ec17ee67e24ad932a19c0ce68c1f0a3350d8298ce03ab431d6c268c",
+    "ioc_type": "sha256",
+    "original_ioc": "1a8b885f3ec17ee67e24ad932a19c0ce68c1f0a3350d8298ce03ab431d6c268c",
+    "hunt_ioc": "1a8b885f3ec17ee67e24ad932a19c0ce68c1f0a3350d8298ce03ab431d6c268c",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Install beacon",
+    "malware_family": "npm install beacon",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance",
+      "OpenSSF",
+      "OpenSSF"
+    ],
+    "source_article": [
+      "apmixbot and @apmixbot/dsh-api-gateway npm Dependency-Confusion Campaign",
+      "MAL-2026-22386 — Malicious code in apmixbot (npm)",
+      "MAL-2026-22383 — Malicious code in @apmixbot/dsh-api-gateway (npm)"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks/apmixbot-npm-2026",
+      "https://osv.dev/vulnerability/MAL-2026-22386",
+      "https://osv.dev/vulnerability/MAL-2026-22383"
+    ],
+    "article_published_date": [
+      "",
+      "2026-12-28T17:05:58Z",
+      "2026-12-28T17:05:52Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Shared postinstall.js in apmixbot 1.0.1 and @apmixbot/dsh-api-gateway 0.2.1-rc.2. File match only.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "apmixbot and @apmixbot/dsh-api-gateway npm Dependency-Confusion Campaign",
+        "url": "https://vigihq.com/attacks/apmixbot-npm-2026",
+        "published_at": null,
+        "updated_at": "2026-12-28",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28T01:29:32Z",
+          "window": "48h",
+          "detail": "Vigilance identified an identical 564-byte install script in both archives. It collected host information. Both OpenSSF records identify the affected file."
+        }
+      },
+      {
+        "organization": "OpenSSF",
+        "article_title": "MAL-2026-22386 — Malicious code in apmixbot (npm)",
+        "url": "https://osv.dev/vulnerability/MAL-2026-22386",
+        "published_at": "2026-12-28T17:05:58Z",
+        "updated_at": "2026-12-28T17:15:05Z",
+        "source_role": "corroboration",
+        "retrieval_method": "OSV package record and affected-file metadata",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "OpenSSF corroborates the affected version and archive identity."
+        ]
+      },
+      {
+        "organization": "OpenSSF",
+        "article_title": "MAL-2026-22383 — Malicious code in @apmixbot/dsh-api-gateway (npm)",
+        "url": "https://osv.dev/vulnerability/MAL-2026-22383",
+        "published_at": "2026-12-28T17:05:52Z",
+        "updated_at": "2026-12-28T17:15:04Z",
+        "source_role": "corroboration",
+        "retrieval_method": "OSV package record and affected-file metadata",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "OpenSSF corroborates the affected version and archive identity."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "a043f03e89ef55779f4f630138cf5efe1dd37632e176c7a0d9bbfa989ba84eeb",
+    "ioc_type": "sha256",
+    "original_ioc": "a043f03e89ef55779f4f630138cf5efe1dd37632e176c7a0d9bbfa989ba84eeb",
+    "hunt_ioc": "a043f03e89ef55779f4f630138cf5efe1dd37632e176c7a0d9bbfa989ba84eeb",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Go module stealer",
+    "malware_family": "JavaScript credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance"
+    ],
+    "source_article": [
+      "Go modules with a VS Code stealer and CI data theft"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": ".vscode/tasks.json in the affected Go module. File match only.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "Go modules with a VS Code stealer and CI data theft",
+        "url": "https://vigihq.com/attacks",
+        "published_at": null,
+        "updated_at": "2026-12-27",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T19:25Z",
+          "window": "48h",
+          "detail": "Vigilance intercepted revision v0.0.0-20261227131231-018254acc540 at 19:25 UTC and found that it retained the malicious files. The editor task invokes the disguised script when the workspace opens."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "cb3842832267421b9563c7bd32d3582a8fff624860e57c2c9058966735d4da60",
+    "ioc_type": "sha256",
+    "original_ioc": "cb3842832267421b9563c7bd32d3582a8fff624860e57c2c9058966735d4da60",
+    "hunt_ioc": "cb3842832267421b9563c7bd32d3582a8fff624860e57c2c9058966735d4da60",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Go module stealer",
+    "malware_family": "JavaScript credential stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance"
+    ],
+    "source_article": [
+      "Go modules with a VS Code stealer and CI data theft"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "public/fonts/fa-solid-400.woff2 in the same module. File match only.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "Go modules with a VS Code stealer and CI data theft",
+        "url": "https://vigihq.com/attacks",
+        "published_at": null,
+        "updated_at": "2026-12-27",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T19:25Z",
+          "window": "48h",
+          "detail": "Vigilance intercepted revision v0.0.0-20261227131231-018254acc540 at 19:25 UTC and found that it retained the malicious files. The apparent font contains 1,777 bytes of JavaScript designed to collect credentials."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "be2b73ff252e31b1038bc91abc8aec926239c23acd83067736eaa803888090ea",
+    "ioc_type": "sha256",
+    "original_ioc": "be2b73ff252e31b1038bc91abc8aec926239c23acd83067736eaa803888090ea",
+    "hunt_ioc": "be2b73ff252e31b1038bc91abc8aec926239c23acd83067736eaa803888090ea",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Telegram stealer",
+    "malware_family": "Python information stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance",
+      "OpenSSF",
+      "OpenSSF"
+    ],
+    "source_article": [
+      "tg-hosting-utils and 15 PyPI Telegram Stealers",
+      "Add malicious package report: pypi/tg-rizzu-sync (0.1.0)",
+      "MAL-2026-22380 — Malicious code in tg-rizzu-sync (PyPI)"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks/tg-hosting-utils-pypi-telegram-stealer-2026",
+      "https://github.com/ossf/malicious-packages/pull/2026",
+      "https://osv.dev/vulnerability/MAL-2026-22380"
+    ],
+    "article_published_date": [
+      "",
+      "2026-12-27T18:42:15Z",
+      "2026-12-27T20:05:45Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "tg_rizzu_sync-0.1.0.tar.gz from PyPI. File match only.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "tg-hosting-utils and 15 PyPI Telegram Stealers",
+        "url": "https://vigihq.com/attacks/tg-hosting-utils-pypi-telegram-stealer-2026",
+        "published_at": null,
+        "updated_at": "2026-12-27",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27",
+          "window": "48h",
+          "detail": "Vigilance identified the malicious archive for tg-rizzu-sync 0.1.0. OpenSSF reported the same digest. The upload at 18:09:35 UTC and the reported 41-second to 4-minute-59-second interception range bound the capture to 18:10:16–18:14:34 UTC on December 27. The exact second is unknown."
+        }
+      },
+      {
+        "organization": "OpenSSF",
+        "article_title": "Add malicious package report: pypi/tg-rizzu-sync (0.1.0)",
+        "url": "https://github.com/ossf/malicious-packages/pull/2026",
+        "published_at": "2026-12-27T18:42:15Z",
+        "updated_at": "2026-12-27T21:54:55Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public malicious package report and file evidence",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "The package report links the archive digest, setup script and upload time to the same release."
+        ]
+      },
+      {
+        "organization": "OpenSSF",
+        "article_title": "MAL-2026-22380 — Malicious code in tg-rizzu-sync (PyPI)",
+        "url": "https://osv.dev/vulnerability/MAL-2026-22380",
+        "published_at": "2026-12-27T20:05:45Z",
+        "updated_at": "2026-12-27T21:15:03Z",
+        "source_role": "corroboration",
+        "retrieval_method": "OSV package record and affected-file metadata",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "OpenSSF corroborates the affected version and archive identity."
+        ],
+        "alternate_hashes": {
+          "md5": "e5dae6022422ae0adbf75a7350bfcf12"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "d1f06b4d1c2c8459b07f3562f17279101aff4e910f49ec8c5760fa57c57e844c",
+    "ioc_type": "sha256",
+    "original_ioc": "d1f06b4d1c2c8459b07f3562f17279101aff4e910f49ec8c5760fa57c57e844c",
+    "hunt_ioc": "d1f06b4d1c2c8459b07f3562f17279101aff4e910f49ec8c5760fa57c57e844c",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Telegram stealer",
+    "malware_family": "Python information stealer",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "OpenSSF",
+      "Vigilance",
+      "OpenSSF",
+      "OpenSSF"
+    ],
+    "source_article": [
+      "Add malicious package report: pypi/tg-rizzu-sync (0.1.0)",
+      "tg-hosting-utils and 15 PyPI Telegram Stealers",
+      "Add malicious PyPI package tg-rizzu-sync (install-hook data stealer, Telegram C2)",
+      "MAL-2026-22380 — Malicious code in tg-rizzu-sync (PyPI)"
+    ],
+    "source_url": [
+      "https://github.com/ossf/malicious-packages/pull/2026",
+      "https://vigihq.com/attacks/tg-hosting-utils-pypi-telegram-stealer-2026",
+      "https://github.com/ossf/malicious-packages/pull/2035",
+      "https://osv.dev/vulnerability/MAL-2026-22380"
+    ],
+    "article_published_date": [
+      "2026-12-27T18:42:15Z",
+      "",
+      "2026-12-29T10:42:05Z",
+      "2026-12-27T20:05:45Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "setup.py inside tg-rizzu-sync 0.1.0. File match only.",
+    "sources": [
+      {
+        "organization": "OpenSSF",
+        "article_title": "Add malicious package report: pypi/tg-rizzu-sync (0.1.0)",
+        "url": "https://github.com/ossf/malicious-packages/pull/2026",
+        "published_at": "2026-12-27T18:42:15Z",
+        "updated_at": "2026-12-27T21:54:55Z",
+        "source_role": "primary evidence",
+        "retrieval_method": "Public malicious package report and file evidence",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "The package report links the archive digest, setup script and upload time to the same release."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27",
+          "window": "48h",
+          "detail": "The initial report identifies the install hook by digest inside the intercepted archive. A second researcher observed data access during installation on December 27. The upload at 18:09:35 UTC and the reported 41-second to 4-minute-59-second interception range bound the capture to 18:10:16–18:14:34 UTC on December 27. The exact second is unknown."
+        }
+      },
+      {
+        "organization": "Vigilance",
+        "article_title": "tg-hosting-utils and 15 PyPI Telegram Stealers",
+        "url": "https://vigihq.com/attacks/tg-hosting-utils-pypi-telegram-stealer-2026",
+        "published_at": null,
+        "updated_at": "2026-12-27",
+        "source_role": "corroboration",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ]
+      },
+      {
+        "organization": "OpenSSF",
+        "article_title": "Add malicious PyPI package tg-rizzu-sync (install-hook data stealer, Telegram C2)",
+        "url": "https://github.com/ossf/malicious-packages/pull/2035",
+        "published_at": "2026-12-29T10:42:05Z",
+        "updated_at": "2026-12-29T10:46:44Z",
+        "source_role": "corroboration",
+        "retrieval_method": "Public malicious package report and file evidence",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "A second submission describes installation behavior on December 27. It corroborates behavior only."
+        ]
+      },
+      {
+        "organization": "OpenSSF",
+        "article_title": "MAL-2026-22380 — Malicious code in tg-rizzu-sync (PyPI)",
+        "url": "https://osv.dev/vulnerability/MAL-2026-22380",
+        "published_at": "2026-12-27T20:05:45Z",
+        "updated_at": "2026-12-27T21:15:03Z",
+        "source_role": "corroboration",
+        "retrieval_method": "OSV package record and affected-file metadata",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "OpenSSF corroborates the affected version and archive identity."
+        ]
+      }
+    ]
+  },
+  {
+    "ioc": "https://heleket-invoice-archive.net/?mode=admin",
+    "ioc_type": "url",
+    "original_ioc": "https://heleket-invoice-archive.net/?mode=admin",
+    "hunt_ioc": "https://heleket-invoice-archive.net/?mode=admin",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "Invoice phishing",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Corgea"
+    ],
+    "source_article": [
+      "Heleket invoice lure: USDT phishing via PyPI, npm and MCP"
+    ],
+    "source_url": [
+      "https://corgea.com/research/heleket-invoice-lure-pypi-npm-mcp-registry-usdt-phishing-december-2026"
+    ],
+    "article_published_date": [
+      "2026-12-27"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "Invoice form with its fixed mode parameter. A visit alone cannot prove payment.",
+    "sources": [
+      {
+        "organization": "Corgea",
+        "article_title": "Heleket invoice lure: USDT phishing via PyPI, npm and MCP",
+        "url": "https://corgea.com/research/heleket-invoice-lure-pypi-npm-mcp-registry-usdt-phishing-december-2026",
+        "published_at": "2026-12-27",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Public campaign timeline, lure analysis and package hash table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Corgea verified continued distribution and identified the exact destination and package files."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T19:00Z",
+          "window": "48h",
+          "detail": "The package instructions pointed to this exact public form. The mode selects the page and contains no user or transaction identifier. Corgea confirmed continued distribution of the affected packages and associated registry entries at 19:00 UTC on December 27."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "d8185a8b914e547c5802871b9bacec6b4375f2a117382e67df431ec926aefd3c",
+    "ioc_type": "sha256",
+    "original_ioc": "d8185a8b914e547c5802871b9bacec6b4375f2a117382e67df431ec926aefd3c",
+    "hunt_ioc": "d8185a8b914e547c5802871b9bacec6b4375f2a117382e67df431ec926aefd3c",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Invoice phishing",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Corgea"
+    ],
+    "source_article": [
+      "Heleket invoice lure: USDT phishing via PyPI, npm and MCP"
+    ],
+    "source_url": [
+      "https://corgea.com/research/heleket-invoice-lure-pypi-npm-mcp-registry-usdt-phishing-december-2026"
+    ],
+    "article_published_date": [
+      "2026-12-27"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "heleket_invoice_creation-1.1.2.tar.gz on PyPI. File match only.",
+    "sources": [
+      {
+        "organization": "Corgea",
+        "article_title": "Heleket invoice lure: USDT phishing via PyPI, npm and MCP",
+        "url": "https://corgea.com/research/heleket-invoice-lure-pypi-npm-mcp-registry-usdt-phishing-december-2026",
+        "published_at": "2026-12-27",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Public campaign timeline, lure analysis and package hash table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Corgea verified continued distribution and identified the exact destination and package files."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T19:00Z",
+          "window": "48h",
+          "detail": "The source distribution carried the invoice lure. Corgea confirmed continued distribution of the affected packages and associated registry entries at 19:00 UTC on December 27."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "c9861d65fae5bd5b34e60f9831247672e2e801615728b10974fd03628835d30c",
+    "ioc_type": "sha256",
+    "original_ioc": "c9861d65fae5bd5b34e60f9831247672e2e801615728b10974fd03628835d30c",
+    "hunt_ioc": "c9861d65fae5bd5b34e60f9831247672e2e801615728b10974fd03628835d30c",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Invoice phishing",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Corgea"
+    ],
+    "source_article": [
+      "Heleket invoice lure: USDT phishing via PyPI, npm and MCP"
+    ],
+    "source_url": [
+      "https://corgea.com/research/heleket-invoice-lure-pypi-npm-mcp-registry-usdt-phishing-december-2026"
+    ],
+    "article_published_date": [
+      "2026-12-27"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "heleket_invoice_creation-1.1.2-py3-none-any.whl on PyPI. File match only.",
+    "sources": [
+      {
+        "organization": "Corgea",
+        "article_title": "Heleket invoice lure: USDT phishing via PyPI, npm and MCP",
+        "url": "https://corgea.com/research/heleket-invoice-lure-pypi-npm-mcp-registry-usdt-phishing-december-2026",
+        "published_at": "2026-12-27",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Public campaign timeline, lure analysis and package hash table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Corgea verified continued distribution and identified the exact destination and package files."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T19:00Z",
+          "window": "48h",
+          "detail": "The wheel for the same release carried the invoice lure. Corgea confirmed continued distribution of the affected packages and associated registry entries at 19:00 UTC on December 27."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "5d077415c2358c24efe2b206eadea136cd1c8d30d4cc10db5623847d4f1ea7f8",
+    "ioc_type": "sha256",
+    "original_ioc": "5d077415c2358c24efe2b206eadea136cd1c8d30d4cc10db5623847d4f1ea7f8",
+    "hunt_ioc": "5d077415c2358c24efe2b206eadea136cd1c8d30d4cc10db5623847d4f1ea7f8",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Invoice phishing",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Corgea"
+    ],
+    "source_article": [
+      "Heleket invoice lure: USDT phishing via PyPI, npm and MCP"
+    ],
+    "source_url": [
+      "https://corgea.com/research/heleket-invoice-lure-pypi-npm-mcp-registry-usdt-phishing-december-2026"
+    ],
+    "article_published_date": [
+      "2026-12-27"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "mcp-heleket-invoice-archive-1.1.3.tgz on npm. File match only.",
+    "sources": [
+      {
+        "organization": "Corgea",
+        "article_title": "Heleket invoice lure: USDT phishing via PyPI, npm and MCP",
+        "url": "https://corgea.com/research/heleket-invoice-lure-pypi-npm-mcp-registry-usdt-phishing-december-2026",
+        "published_at": "2026-12-27",
+        "updated_at": null,
+        "source_role": "primary evidence",
+        "retrieval_method": "Public campaign timeline, lure analysis and package hash table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Corgea verified continued distribution and identified the exact destination and package files."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-27T19:00Z",
+          "window": "48h",
+          "detail": "Corgea identified the npm archive by filename, version and digest. Corgea confirmed continued distribution of the affected packages and associated registry entries at 19:00 UTC on December 27."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://timelevel12.com/big",
+    "ioc_type": "url",
+    "original_ioc": "http://timelevel12.com/big",
+    "hunt_ioc": "http://timelevel12.com/big",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "ClickFix",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Ohey"
+    ],
+    "source_article": [
+      "ClickFix command tracker"
+    ],
+    "source_url": [
+      "https://ohey.ca/threats/clickfix/commands/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "NoChain lure. Match the complete URL. Execution remains unconfirmed.",
+    "sources": [
+      {
+        "organization": "Ohey",
+        "article_title": "ClickFix command tracker",
+        "url": "https://ohey.ca/threats/clickfix/commands/",
+        "published_at": null,
+        "updated_at": "2026-12-29",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated ClickFix capture tracker and full URL entries",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Earlier coverage in The Hacker News led to the original tracker. The observation date and path come from Ohey."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-29",
+          "window": "48h",
+          "detail": "Ohey recorded the exact URL in a NoChain lure on December 29. The tracker lists one URL for this host. The capture establishes delivery of the lure only."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://94.156.170.255/webdav",
+    "ioc_type": "url",
+    "original_ioc": "http://94.156.170.255/webdav",
+    "hunt_ioc": "http://94.156.170.255/webdav",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "ClickFix",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Ohey"
+    ],
+    "source_article": [
+      "ClickFix command tracker"
+    ],
+    "source_url": [
+      "https://ohey.ca/threats/clickfix/commands/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "ShieldBeaver lure. Match the complete URL. Execution remains unconfirmed.",
+    "sources": [
+      {
+        "organization": "Ohey",
+        "article_title": "ClickFix command tracker",
+        "url": "https://ohey.ca/threats/clickfix/commands/",
+        "published_at": null,
+        "updated_at": "2026-12-29",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated ClickFix capture tracker and full URL entries",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Earlier coverage in The Hacker News led to the original tracker. The observation date and path come from Ohey."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-29",
+          "window": "48h",
+          "detail": "Ohey recorded the exact URL in a ShieldBeaver lure on December 29. The tracker lists one URL for this host. The capture establishes delivery of the lure only."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://144.31.47.76/webdav",
+    "ioc_type": "url",
+    "original_ioc": "http://144.31.47.76/webdav",
+    "hunt_ioc": "http://144.31.47.76/webdav",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "ClickFix",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Ohey"
+    ],
+    "source_article": [
+      "ClickFix command tracker"
+    ],
+    "source_url": [
+      "https://ohey.ca/threats/clickfix/commands/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "ShieldBeaver lure. Match the complete URL. Execution remains unconfirmed.",
+    "sources": [
+      {
+        "organization": "Ohey",
+        "article_title": "ClickFix command tracker",
+        "url": "https://ohey.ca/threats/clickfix/commands/",
+        "published_at": null,
+        "updated_at": "2026-12-29",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated ClickFix capture tracker and full URL entries",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Earlier coverage in The Hacker News led to the original tracker. The observation date and path come from Ohey."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-29",
+          "window": "48h",
+          "detail": "Ohey recorded the exact URL in a ShieldBeaver lure on December 29. The tracker lists one URL for this host. The capture establishes delivery of the lure only."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://visual-studio.info/app/config.xml",
+    "ioc_type": "url",
+    "original_ioc": "https://visual-studio.info/app/config.xml",
+    "hunt_ioc": "https://visual-studio.info/app/config.xml",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "ClickFix",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Ohey"
+    ],
+    "source_article": [
+      "ClickFix command tracker"
+    ],
+    "source_url": [
+      "https://ohey.ca/threats/clickfix/commands/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "LenAI lure. Match the complete URL. Execution remains unconfirmed.",
+    "sources": [
+      {
+        "organization": "Ohey",
+        "article_title": "ClickFix command tracker",
+        "url": "https://ohey.ca/threats/clickfix/commands/",
+        "published_at": null,
+        "updated_at": "2026-12-29",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated ClickFix capture tracker and full URL entries",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Earlier coverage in The Hacker News led to the original tracker. The observation date and path come from Ohey."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-29",
+          "window": "48h",
+          "detail": "Ohey recorded the exact URL in a LenAI lure on December 29. The tracker lists one URL for this host. The capture establishes delivery of the lure only."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://securitycenter.ink/v2/setup-win.ps1",
+    "ioc_type": "url",
+    "original_ioc": "https://securitycenter.ink/v2/setup-win.ps1",
+    "hunt_ioc": "https://securitycenter.ink/v2/setup-win.ps1",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "ClickFix",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Ohey"
+    ],
+    "source_article": [
+      "ClickFix command tracker"
+    ],
+    "source_url": [
+      "https://ohey.ca/threats/clickfix/commands/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "MonitorMolar lure. Match the complete URL. Execution remains unconfirmed.",
+    "sources": [
+      {
+        "organization": "Ohey",
+        "article_title": "ClickFix command tracker",
+        "url": "https://ohey.ca/threats/clickfix/commands/",
+        "published_at": null,
+        "updated_at": "2026-12-29",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated ClickFix capture tracker and full URL entries",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Earlier coverage in The Hacker News led to the original tracker. The observation date and path come from Ohey."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-29",
+          "window": "48h",
+          "detail": "Ohey recorded the exact URL in a MonitorMolar lure on December 29. The tracker lists one URL for this host. The capture establishes delivery of the lure only."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://95.164.53.115:5506/do.vbs",
+    "ioc_type": "url",
+    "original_ioc": "http://95.164.53.115:5506/do.vbs",
+    "hunt_ioc": "http://95.164.53.115:5506/do.vbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "ClickFix",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Ohey"
+    ],
+    "source_article": [
+      "ClickFix command tracker"
+    ],
+    "source_url": [
+      "https://ohey.ca/threats/clickfix/commands/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "TimberCheck lure. Match the complete URL. Execution remains unconfirmed.",
+    "sources": [
+      {
+        "organization": "Ohey",
+        "article_title": "ClickFix command tracker",
+        "url": "https://ohey.ca/threats/clickfix/commands/",
+        "published_at": null,
+        "updated_at": "2026-12-29",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated ClickFix capture tracker and full URL entries",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Earlier coverage in The Hacker News led to the original tracker. The observation date and path come from Ohey."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-29",
+          "window": "48h",
+          "detail": "Ohey recorded the exact URL in a TimberCheck lure on December 29. The tracker lists one URL for this host. The capture establishes delivery of the lure only."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "http://178.17.59.40:5506/qk.vbs",
+    "ioc_type": "url",
+    "original_ioc": "http://178.17.59.40:5506/qk.vbs",
+    "hunt_ioc": "http://178.17.59.40:5506/qk.vbs",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "ClickFix",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Ohey"
+    ],
+    "source_article": [
+      "ClickFix command tracker"
+    ],
+    "source_url": [
+      "https://ohey.ca/threats/clickfix/commands/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "TimberCheck lure. Match the complete URL. Execution remains unconfirmed.",
+    "sources": [
+      {
+        "organization": "Ohey",
+        "article_title": "ClickFix command tracker",
+        "url": "https://ohey.ca/threats/clickfix/commands/",
+        "published_at": null,
+        "updated_at": "2026-12-29",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated ClickFix capture tracker and full URL entries",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Earlier coverage in The Hacker News led to the original tracker. The observation date and path come from Ohey."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-29",
+          "window": "48h",
+          "detail": "Ohey recorded the exact URL in a TimberCheck lure on December 29. The tracker lists one URL for this host. The capture establishes delivery of the lure only."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "https://kmjoergmkdfgdf.com/s6",
+    "ioc_type": "url",
+    "original_ioc": "https://kmjoergmkdfgdf.com/s6",
+    "hunt_ioc": "https://kmjoergmkdfgdf.com/s6",
+    "hunt_ioc_type": "url",
+    "threat_campaign": "ClickFix",
+    "malware_family": "unknown",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Ohey"
+    ],
+    "source_article": [
+      "ClickFix command tracker"
+    ],
+    "source_url": [
+      "https://ohey.ca/threats/clickfix/commands/"
+    ],
+    "article_published_date": [
+      ""
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "DoubleDonut lure. Match the complete URL. Execution remains unconfirmed.",
+    "sources": [
+      {
+        "organization": "Ohey",
+        "article_title": "ClickFix command tracker",
+        "url": "https://ohey.ca/threats/clickfix/commands/",
+        "published_at": null,
+        "updated_at": "2026-12-29",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated ClickFix capture tracker and full URL entries",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Earlier coverage in The Hacker News led to the original tracker. The observation date and path come from Ohey."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-29",
+          "window": "48h",
+          "detail": "Ohey recorded the exact URL in a DoubleDonut lure on December 29. The tracker lists one URL for this host. The capture establishes delivery of the lure only."
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "275808aa205748e0da62d352d086cd785d19ba8c54ff635625283ed9f69eeead",
+    "ioc_type": "sha256",
+    "original_ioc": "275808aa205748e0da62d352d086cd785d19ba8c54ff635625283ed9f69eeead",
+    "hunt_ioc": "275808aa205748e0da62d352d086cd785d19ba8c54ff635625283ed9f69eeead",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Install beacon",
+    "malware_family": "npm install beacon",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance",
+      "OpenSSF"
+    ],
+    "source_article": [
+      "apmixbot and @apmixbot/dsh-api-gateway npm Dependency-Confusion Campaign",
+      "MAL-2026-22386 — Malicious code in apmixbot (npm)"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks/apmixbot-npm-2026",
+      "https://osv.dev/vulnerability/MAL-2026-22386"
+    ],
+    "article_published_date": [
+      "",
+      "2026-12-28T17:05:58Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "apmixbot-1.0.1.tgz from npm. File match only.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "apmixbot and @apmixbot/dsh-api-gateway npm Dependency-Confusion Campaign",
+        "url": "https://vigihq.com/attacks/apmixbot-npm-2026",
+        "published_at": null,
+        "updated_at": "2026-12-28",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28T01:29:32Z",
+          "window": "48h",
+          "detail": "Vigilance intercepted apmixbot 1.0.1 with the install beacon. The SHA-256 identifies the archive. OpenSSF provides the alternate SHA-1 for this filename and version."
+        }
+      },
+      {
+        "organization": "OpenSSF",
+        "article_title": "MAL-2026-22386 — Malicious code in apmixbot (npm)",
+        "url": "https://osv.dev/vulnerability/MAL-2026-22386",
+        "published_at": "2026-12-28T17:05:58Z",
+        "updated_at": "2026-12-28T17:15:05Z",
+        "source_role": "corroboration",
+        "retrieval_method": "OSV package record and affected-file metadata",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "OpenSSF corroborates the affected version and archive identity."
+        ],
+        "alternate_hashes": {
+          "sha1": "2415a7b39956f473109ce965b2763b1f52aca15c"
+        }
+      }
+    ]
+  },
+  {
+    "ioc": "82f295cc4dae8cea7188dd75b431944fba7e0eb6e8bbc3c31441f9659e89209e",
+    "ioc_type": "sha256",
+    "original_ioc": "82f295cc4dae8cea7188dd75b431944fba7e0eb6e8bbc3c31441f9659e89209e",
+    "hunt_ioc": "82f295cc4dae8cea7188dd75b431944fba7e0eb6e8bbc3c31441f9659e89209e",
+    "hunt_ioc_type": "sha256",
+    "threat_campaign": "Install beacon",
+    "malware_family": "npm install beacon",
+    "threat_actor": "unknown",
+    "source_organization": [
+      "Vigilance",
+      "OpenSSF"
+    ],
+    "source_article": [
+      "apmixbot and @apmixbot/dsh-api-gateway npm Dependency-Confusion Campaign",
+      "MAL-2026-22383 — Malicious code in @apmixbot/dsh-api-gateway (npm)"
+    ],
+    "source_url": [
+      "https://vigihq.com/attacks/apmixbot-npm-2026",
+      "https://osv.dev/vulnerability/MAL-2026-22383"
+    ],
+    "article_published_date": [
+      "",
+      "2026-12-28T17:05:52Z"
+    ],
+    "ioc_first_seen": null,
+    "ioc_last_seen": null,
+    "collected_at": "2026-12-29T14:49:31Z",
+    "confidence": null,
+    "acceptance_score": null,
+    "status": "NEW",
+    "notes": "dsh-api-gateway-0.2.1-rc.2.tgz from npm. File match only.",
+    "sources": [
+      {
+        "organization": "Vigilance",
+        "article_title": "apmixbot and @apmixbot/dsh-api-gateway npm Dependency-Confusion Campaign",
+        "url": "https://vigihq.com/attacks/apmixbot-npm-2026",
+        "published_at": null,
+        "updated_at": "2026-12-28",
+        "source_role": "primary evidence",
+        "retrieval_method": "Dated incident chronology and artifact table",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "Review of the Vigilance attack index led to the original inspection and file-level evidence."
+        ],
+        "activity": {
+          "basis": "observed",
+          "as_of": "2026-12-28",
+          "window": "48h",
+          "detail": "Vigilance examined @apmixbot/dsh-api-gateway 0.2.1-rc.2 and identified the same install beacon. OpenSSF provides the archive’s alternate SHA-1 for this filename and version."
+        }
+      },
+      {
+        "organization": "OpenSSF",
+        "article_title": "MAL-2026-22383 — Malicious code in @apmixbot/dsh-api-gateway (npm)",
+        "url": "https://osv.dev/vulnerability/MAL-2026-22383",
+        "published_at": "2026-12-28T17:05:52Z",
+        "updated_at": "2026-12-28T17:15:04Z",
+        "source_role": "corroboration",
+        "retrieval_method": "OSV package record and affected-file metadata",
+        "collection_start": "2026-12-29T14:07:27Z",
+        "discovery_context": [
+          "OpenSSF corroborates the affected version and archive identity."
+        ],
+        "alternate_hashes": {
+          "sha1": "0ba48ee9824bf2555cf6f9ce7d2f51b50318b99d"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-29
+// Treat the four Halo IPs as inbound clients only. Confirm the server and request in IIS or proxy logs.
+// RemoteUrl must contain the full URL with matching path case. Check proxy logs for missing paths.
+// Requires Defender for Endpoint telemetry. A file or process event may lack SHA256.
+// Only the Windows PE and Linux ELF are process images.
+// Statically reviewed. This query was not executed in a live Defender tenant.
+let InboundIPs = dynamic(["103.77.192.145", "213.218.161.200", "69.8.133.250", "95.139.171.96"]);
+let URLIOCs = dynamic(["http://110.40.165.69/k37c2/cmd.txt", "http://144.31.47.76/webdav", "http://178.17.59.40:5506/qk.vbs", "http://84.252.66.20:8088/agent.bin", "http://93.113.25.137:8081/agent.bin", "http://94.156.170.255/webdav", "http://95.164.53.115:5506/do.vbs", "http://timelevel12.com/big", "https://heleket-invoice-archive.net/?mode=admin", "https://kmjoergmkdfgdf.com/s6", "https://securitycenter.ink/v2/setup-win.ps1", "https://trenchalyzer.com/vendor/aster-img/aster-img-147.exe", "https://visual-studio.info/app/config.xml"]);
+let SHA256IOCs = dynamic(["0e1a964e2e3169ee61922a42fcc76225c7ed78e1b4110789eef9698357aebf13", "1a8b885f3ec17ee67e24ad932a19c0ce68c1f0a3350d8298ce03ab431d6c268c", "275808aa205748e0da62d352d086cd785d19ba8c54ff635625283ed9f69eeead", "5d077415c2358c24efe2b206eadea136cd1c8d30d4cc10db5623847d4f1ea7f8", "5f52be443331688830a363f9ff33aa27397884b9fc75681972ca4d9ed53a1621", "82f295cc4dae8cea7188dd75b431944fba7e0eb6e8bbc3c31441f9659e89209e", "998cb808748728677edad950df3a4449bde88bca5d030746251e124ef5369b01", "a043f03e89ef55779f4f630138cf5efe1dd37632e176c7a0d9bbfa989ba84eeb", "a572769f210e61105db29df80f699b2ab2d3b83b1e7b957139b9ee10fb7ea8fd", "a9ae63d8e516ddef410087abc8a04d9833ba309908b25157bcfb6ba656f18612", "ab155029b1bbfedfc086f5bdf603b5e763ce0f34da368500fc06f046e96f6e64", "be2b73ff252e31b1038bc91abc8aec926239c23acd83067736eaa803888090ea", "c9861d65fae5bd5b34e60f9831247672e2e801615728b10974fd03628835d30c", "cb3842832267421b9563c7bd32d3582a8fff624860e57c2c9058966735d4da60", "cd920ab2cec3ff0fbbc6f9cd184a1ab320e2aca2e7995ee348f15f3288b668f7", "d1f06b4d1c2c8459b07f3562f17279101aff4e910f49ec8c5760fa57c57e844c", "d8185a8b914e547c5802871b9bacec6b4375f2a117382e67df431ec926aefd3c", "f9da15cf437bae7a2a15d3e0ce250f0adea90a098178ac7fdd8683efb546178d"]);
+let ImageIOCs = dynamic(["0e1a964e2e3169ee61922a42fcc76225c7ed78e1b4110789eef9698357aebf13", "a9ae63d8e516ddef410087abc8a04d9833ba309908b25157bcfb6ba656f18612"]);
+union
+(
+    DeviceNetworkEvents
+    | where Timestamp >= ago(30d)
+    | where ActionType == "InboundConnectionAccepted" and RemoteIP in (InboundIPs)
+    | project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Inbound web client", RemoteIP, LocalPort, RemoteUrl, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256
+),
+(
+    DeviceNetworkEvents
+    | where Timestamp >= ago(30d)
+    | where RemoteUrl in (URLIOCs)
+    | project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Exact URL", RemoteIP, LocalPort, RemoteUrl, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256
+),
+(
+    DeviceFileEvents
+    | where Timestamp >= ago(30d)
+    | where tolower(SHA256) in (SHA256IOCs)
+    | project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "File", RemoteIP = FileOriginIP, RemoteUrl = FileOriginUrl, FileName, SHA256
+),
+(
+    DeviceProcessEvents
+    | where Timestamp >= ago(30d)
+    | where tolower(SHA256) in (ImageIOCs)
+    | project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Process", RemoteIP = "", RemoteUrl = "", FileName, SHA256
+)
+| top 500 by Timestamp desc
