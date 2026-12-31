@@ -1,0 +1,37 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2026-12-31
+// Match the Hermes destination on TCP 8700 only. Confirm the service and direction.
+// Exact URLs require the full path and original case. Check proxy logs when paths are unavailable.
+// All hashes match files. Only report_log.exe also matches process images.
+// A match warrants investigation. Static review only.
+// Requires Defender for Endpoint. Some file events lack SHA256.
+let URLIOCs = dynamic(["https://rghtjhgf.site/", "https://serviceverifcaptcho.com/tos2.js", "https://mnbfgnbfb.online/", "https://tripallmaljok.com/pos", "https://workaem.eth.limo/x.txt", "https://herocrime.com/yncfapagg/"]);
+let SHA256IOCs = dynamic(["b96063eeb414db17970a40c7de110d3393531aadacecc3b409f5f98347dd397c", "8b61542cf09241b26c145d2b18a3bfed9f85c284b601a91eb966ae222ddfd262", "276fa34df9648a39f44f9e9dbcf9b6220ba4f0dc231d4e40b0eda6ab5379e97c", "d4497df2be800f35b4722028dd53c784fd65951b27f13725d5906413ce467e62", "af9a9b9fb809170eeb3afd8d2cb20c37fa1ee1178fae9210243ffc08328fe717", "c14f58b48acb4e7dbbdbe86b85a575781a2142297717a9bfd04ccc81eb1c8eea", "0f946f8a6f37061140e6bea4b81661d8ff75f62333fb3a5dd0c519f5ec667349", "f311f51c61bd70a750ae36d58bf67e8667265b0bcbb75bbd26fcb8432fbebb2d", "d1e02015df4c5417c491dd78be3390643c70eff12db98cc3aaa5c3e9df337739", "4709139bb9d2e576b2622af95a1b4979bae5b54bdeb59a3b66a33afddef791d5", "465885989503972976a9701d44c0d057725f3f09b25e9d5aa63ab8d6325485a9", "2ade5605256a158310f934e8774584c322952bbe0dec50786391a83e8916a2f0", "fb2003e8735b845fe56a9163f5dffa5984f5ccb5ea846fc8b8561d52e846756f", "0d9503444d48f95954bf9ef58aed97b95784a5fbf7dd9d3087113fa33e7f6a8c", "34369f485561c0a32e4f7ae30f3a55759c40e5c2ae8d71da5344b661afabfbf8", "00555079adadafb7b536fa75c4cb7616726e0fef743bfd0c94b3c24bf9e5cfc2", "fd1d75013984358d3821d7742ecde68803f1748358cbb1026e404cfdd9582a7a", "e04a9022e53d5ce5da9c84c61ad4d87e6553c1da35be2be1a7887ed73d1a96c0", "5171d0fff59d8951c4919c0495c714ff5158f07e2c313b421ba528a16631685f", "a5a03da6a0ee46f13a870b264c4e0e2409c49179c9867032f537474f9b4a0551", "b3ad7cfe51a76cf3295587791fb3d264687fe3824ebb4a2774d1cc505e98ff5e", "00192e3f14599c7ffa974297727f01e69cd9b17187765e932d66ffe1851f36fb", "e942f39f6501e92153a1a466ab1491e8fa51ee9024aba477371ec9b7463829b0", "115a66d4ec9fe9c2c12f460d9cfe995ae693a554b1ad327ec2384880a57dbae1", "7136027be912fce777ebc927a6d05394a381d29855f09bc414e6088e0ec5594a", "8bc57f9d3d02443e090b18d6d4c25fcafe5a7851e580982426a5498293e73963", "f9be84c096df24b440199dfaef11db63ea9984f6d13efdb33d5decdd7f4fab74", "af746373b41385168571140c7edb530c3c73f04358681647d2d2d792512144a3", "eb935c6175434739f92c11b91aa7137a21f4c4cb456ef71f11e2067d6106f9a2", "16fcbdab77b41fc7a32bbc9112301a4e02452b27a2b9bb741eaf4fbb9de3a6e7", "4eeb4120e13a586a2a006d46bfee171c973a3bcec5d8f5309bf37ed3c8e907cf", "d04e617868bce1ba5fe1a036d24540a0749cc7d09af8d066b411059038a22a11", "41a343b3016426bbd4e8fa728f7bfe12d9f4c8094e934804ac215498e37c483b", "747de78449134c48fdfbbdea27a53c3aa4cf77be9b4ba4333766038b37b57234", "08d42b5a2e89eeeae9a0f6b29aadfc39a1e0beae461ed3d5a5cee4c1a3835f52", "41a7b41c3ec58f2cbb1a4e5c3f5a3f9ff409909c22100bab8d2757b0e0af67d6", "f1da78016277637372c44e481aaba0c0b16662cea3c91bdf1076e48fa7d7cb8e", "b14cc563656ca4dadaf1cc0636966ab9de9719945fbc5a1bbe8449264cb996da", "8b069f676910f607862f56d0d9e12713f1978a08b50c3af7c2cffaf82ddd5eb7", "30af5bc9f67dcbb9c4efa44832ab45d2d07a6367cb362ebe8804493356ff919d", "697f660b9f8a1ca734cdd029d85a431c51c18e251cd53baa106ab59d0ab2a590", "271ea831d22afce731fe98f372fd83b327c59d3a3b48b255ace6ef29c227df22", "65f31d432db2c2ea11ac573662a68489e79ef2af54b8bcf3cfa67debbc815457", "af120bca5428722290ddfac363692af78312f0a7cc1ecb7d5c3a8f34789a0a76", "83b941292266726f8b450872b2850f6850a64410efe37812000e0b6724573f75", "b03ad4f8a3e8c63de24e0cc84e06f78d90ccbf903df8aa8953cb5e47308040a0", "e40c2a3b68bb485d121992bb8a9ab9e28ad4955b54ddb96ec142feca371ee539", "233a098c4acd75a50f9e9a2bac7460368ca84e735df7581e4ca6297fe1186e79", "3031ba4f62c66cac80a7bc0e159e5a6592837912a367346c042480c92954d1b6", "e19ddfeb78e2e003a5f2ad71dc1f20e37fa6009152bd44d468457295af1b244e", "ffefb46db4e03aa9d5fc9fa2c05fd8aa61266d583b008389b8a3229edd619ee7", "c7c8d262436b9410a14eb73a289c7848222f1d75c2367c8d3fedf6ce9709eeaa", "4d0a63e75b0499a21f92ddfc1445dcb50a1a9308a3c867d63b0a9878c8dbe6b4", "ce5c7d421eb2f165545942b00dfd50b41f9297e152179b1540d544aa955e2692"]);
+let SHA1IOCs = dynamic(["5e41ec79c36de42045e33fef0a940d513df689fe", "e47aefc5490ce2af64076741ffac9dd6b0685048", "f942c0656c50b900315acf52335510c4f81d151f", "cb158b0ef359df85682ab162495875c2583cc503", "000e89d429383e9d9a6915fbc9679d9cae18d8ba", "02ae995658de7017d01a83f15053002e645dd0c0", "ac44224abdb7025e808d34cc1e0a00e1a6f179e2", "d1b95f9adfd92b38f8cd6bc53472a55f0f2ba2d5"]);
+let ImageIOCs = dynamic(["3031ba4f62c66cac80a7bc0e159e5a6592837912a367346c042480c92954d1b6"]);
+union
+(
+    DeviceNetworkEvents
+    | where Timestamp >= ago(30d)
+    | where ActionType in ("ConnectionSuccess", "ConnectionFailed") and Protocol =~ "Tcp"
+    | where (RemoteIP == "103.114.43.152" and RemotePort == 8700)
+    | project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Outbound controller", RemoteIP, RemotePort, LocalPort, RemoteUrl, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256, SHA1 = InitiatingProcessSHA1
+),
+(
+    DeviceNetworkEvents
+    | where Timestamp >= ago(30d)
+    | where RemoteUrl in (URLIOCs)
+    | project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Exact URL", RemoteIP, RemotePort, LocalPort, RemoteUrl, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256, SHA1 = InitiatingProcessSHA1
+),
+(
+    DeviceFileEvents
+    | where Timestamp >= ago(30d)
+    | where tolower(SHA256) in (SHA256IOCs) or tolower(SHA1) in (SHA1IOCs)
+    | project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "File", RemoteIP = FileOriginIP, RemoteUrl = FileOriginUrl, FileName, SHA256, SHA1
+),
+(
+    DeviceProcessEvents
+    | where Timestamp >= ago(30d)
+    | where tolower(SHA256) in (ImageIOCs)
+    | project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Process", RemoteIP = "", RemoteUrl = "", FileName, SHA256, SHA1
+)
+| top 500 by Timestamp desc

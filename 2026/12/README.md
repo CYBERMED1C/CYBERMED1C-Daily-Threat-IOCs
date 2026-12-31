@@ -26,5 +26,6 @@
 - [28 — December 28, 2026](28/)
 - [29 — December 29, 2026](29/)
 - [30 — December 30, 2026](30/)
+- [31 — December 31, 2026](31/)
 
 [2026 archive](../README.md)
