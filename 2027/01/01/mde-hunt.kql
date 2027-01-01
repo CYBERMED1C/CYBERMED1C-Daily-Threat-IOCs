@@ -1,0 +1,49 @@
+// CYBERMEDIC Daily-Threat-IOCs v2.1.4 hunt — 2027-01-01
+// Preserve each destination and port pair. Identity traffic uses the service principal sign-in source only.
+// Exact URLs require the full path and original case. Check proxy logs when paths are unavailable.
+// All hashes match files. Only the LaofuMiner loader and the counterfeit Broadcast installer also match process images.
+// A match warrants investigation. Static review only.
+// Requires Defender for Endpoint and Entra ID P2 sign-in telemetry. Some events lack hashes.
+let URLIOCs = dynamic(["http://64.188.79.242/installerr/pages/login.php", "http://77.221.157.236:8080/", "http://177.202.75.15:18080/login", "http://appbols.vivoios.com:8587/smb2.exe", "https://gta6download.club/", "https://gta6download.club/GTA6_ZIP_1.0.0.4.zip", "https://www.nvidbroadcast.com/nvidia_broadcast_4.05.12.zip", "http://checkingadverf.com/secfer", "http://185.246.223.71/webdav", "https://activityof.com/datei", "https://mhw.codes/check", "https://espirevox.com/next", "https://167.17.32.80/verify.sh", "https://govcertatapp.com/index.php?action=program", "https://am5n28e.clearsale-cdn.com:8443/v1/linux-amd64.gz", "https://am5n28e.clearsale-cdn.com:8443/v1/asset-stamp.tar", "https://fortrana-update.com/images/SafeJson.png"]);
+let SHA256IOCs = dynamic(["71fcc69b0976c4f29767a595474f0857c5eac31fe5fe1b5ec1cb1c29daa9a862", "dbe411ec611ffa03d04c31e825e9ab67376ac6b742f8620aece4cd3990e2f42b", "aa48bbdf71e194322d220bc6631964c2278a9c345785d9687a2ae59bdbe31642", "134c5c2a557ca9a59377b9a64fe2e74a41d9a60ae6168c75a92c64a2e5b5d6e9", "c7f194b57b024cf51bd1aeb317285aed4367f1ae38be0232dfcf03e45e0d4114", "35549374ac770ef291bc06bac57c06535f15cd817f8636b0135ed97f85d54a74", "5c0c5ffed7219b0992b25cc4084f978b0b5d9f8786a9126e5e1a04e9a3be030c", "ca59d047fbd94c0bf73696dd9c5f2fc34638a6e1a008d59cdd1305f1deb7915b", "7dea11b426a5a1ff0e457a545d44459b1b2b7f0603ff334a648b8df1b5f07698", "bfd253ef5957bd2a9905dd4b5f8fb049d5f2d51620bf165c59eac196aec24d35", "4c9366a99155948c52b778cac53ff44c670825718e12b473a58d107b11f82a20", "502dae525a95e80e7bdba49fb95eabb017ca4de2fbef88ff971c9c1d5926d965", "7bd6c3cad2083dc9dc9d5fb1114229fbe6b8636fcd8c860bc3f6daa7182b64ed", "4cd9f2bf3c23d4d9cd1bc6d9a0d0d54a65d3554f8c2bc5b568eafb1eaa0936c7", "c07211104deb7ccd644cb8bc4fbb45062231a85091926c58a95bd2ce964de00e", "67266a6aa249beb96edcf06aaf20b37aa6955a15efc0a02b4889e5d751af423d", "ec3c06726d91dbfa4c16992c64282dc5fe3df5889ea6d116d0bd4bdbe2f9622c", "9243851cdd8518ebcfe1ac9e42d8d925676958336256852e9edd03588fcf40e3", "48ee39deb726a96c5715b76be163ab55e1758615793cbbf1d9e51dfa8026406b", "6e08c6ec697793f339c41af13f6e31b93c1e11b1829abaa2f4935669bebabc0a", "3f6df462b2d0a69d8edce7d2b2d7e41a733b4c1cd7bd1a1aeeb7a082b7b311f3", "4aa6a17facf2cc0ea7fc898942e9e975a2ab057ec4805ffaff7e4863b05d5c26", "dc279368c7e863ffbdcbeb5875b1df29693dec2a0015151fce517a3aa92ea016", "c0f8097c5ee97f51fefd05f995639826d4022d79ad3cadb3143fca9c75c86e72", "b7ebd07e4999801f43b3633e9a1552ad6fd66a60ff25a1a809755e19139cd54f", "0ae9b285ba515c3ed1b565bbaff439a2bb5c664d25d6c57a0e41bd2ccc950bba", "54e28ae90fecc9de13e30096e52027f328f1536720f163f7eb1e937f4c62b55a", "7bafdec2cdc89930973d674911ed5397d533a364e07fc39e58bdbc1c0ebf2bc2", "4068bcdc0685368e40ae3771c57d25f19037ada169b9c7a9079cd7a467e542fd", "d35fbd669d6ee0fc06b85d0415821cbbecd03a84d12496cbba02691e2009b1f1", "49d873894a9e50b10ac1a7457efc433c4dfb69dcd93696b18c2da7c110f7c24e", "7ef0c9ba2ab3acfc344e486415ef7e934657516d1f7ad4513c871a030f7b785e", "20a79459f61be930752845d331170ae35915659c27da09872cdaedcd080e653d", "4684ca5fbf8d8f5fe35f107054bbb303de4218d1528b755a92cee3a9b8a82669", "982b3426f5d22f0bb1798ab63b0e9dc88858544800a680bc9b52be3d96f7045a", "756320b58266ba94185c0d702a18e083d6327f59c63f0412c6453d0f2e9797db", "418ce234dfc9208b27bab70d3a023a3637b876a6ad53c8864904f27c48d69b18", "d6d77331933832a9cf03c2fba743e6500a9230047f20033c7aa497a41450a2b9", "442f691dae93371c35957db80313939bfc8143ba410f7a6638cf263035199b26", "349ce9857e6387e105ac50844c780fd57a0372e74a7de9a7f55c581b67b1fd5a", "ebe8f8ca9acc5320d86bd653d0e17f6b2269a1456ed5c6e1070066ec0eb0ca53", "c9edfbc2a30c6ce357f6b73abf7dc37fba332f56578dce461ee816787bceb604", "5d6a3731af81d668dcc357069656bc434d9c4ecf11f268da755eee247dfe1c56", "1aaa88d30c823b45e50d848155019d52c37f2d36d551f70d7cb32d6703d5dace", "c3138e2e86cd330f7d74ec67f4473ff34ddf8041b12e1052a1ef21ab21e4b0a0", "372940372af47467defbb80b1d7d016dc3425a24a6060ce046cb2c3fba867c6d", "dd89c97a6c011480db857bb65bf157a02b23a9ef0eaae11dd8b1d893ec6f6469", "82b9f007a38e67bd7a67d2fd8e81a62339d7642e250d58a002991554927e0814"]);
+let SHA1IOCs = dynamic(["2053e22894ff24034331a882e93bbe611bcae9b3", "4dcd26cb40a7bf8827b5dd9032041a9ac863f4bd", "8ebdb418b389fe17125f1f8ab927ee1dc51f781d", "8c7ef6edec4188c364026a13d4d07ee7d55ac8ad", "d12bc4b928c0b7cb7a606f673c27f7c7b44c8c6f", "685df112674a00f418f1352121fa63b8f5653f0b", "7e2ff3606b28fb3076fc56fdc13447f89f0f1a60", "ba4736e95439bd69868a994a06f35b9370d1dff7", "5c80bc03e1358bd2652625aabb92c27c2baafbfc", "f1a556be52f1537d00051cbb0ec62b8c16469641", "a4fefd1653113315ee83f34c63a9a7c72cd6908c", "f67c5bf4737f6b6c34231d82345b3f0bd1ad6dee", "12a05c564e69e0f27d97d2a798ddfc5bdd21d622", "5d8e9fd633a3f0d20c5023de7d5643bf707717a0", "a91efd064e1c53ffcd242cb760441cad3ca7df1e", "5c4f4a774964e770a27592729fd1617b0853bf1c", "a97dd36ef47e9f57b0cfc10b69c666c009aa628a", "aa4b458c35a10b62ff70f07d1eebe93901b30aa4", "807fd1c7a4eef7998c7bb7ff404361fee176ad11", "5f117f28ecde35c0ca340beb1ef27bc93c3c8883"]);
+let MD5IOCs = dynamic(["5b3ae5b6d7fdb3688535e08329dfe959", "15d271a79f4781d9dd352e1ea50b8fd0", "9d3ac3600b3c406a3d137b7966198cb6", "3b37ccce34fcb09cd9a6d359a0092c41", "0a1f4e81fb2b6f9016f4711043d88a62", "c3b605bf1224f4c55d82a1f6523834a4", "9ad2eb6d782d79d9d423935a3ecab78f", "d07afdf90236de6cfc9a1fd8b14e8eb2", "e8fa16ac84a65218eb9c46471ea22982", "35475dd12b7704ff9fe39de42a670c93", "d63d84f4d538662e0462b94cd385c354", "a83ae0a08076d91fb9711d5ca59f0967", "a954e950e84a17232f093e63a8b797b0", "f2e1321c0d8c8771a074266464fde009", "4aa7b1b4a5195a819809f821740587d6", "4c42dc8b3305a114a51d63f2a6310c8e", "085479efdcad5e957c7d7503a4edac70", "64c33892e9ffb8713e86ac0e3011e33b", "e27e5feec7231f573033a1eda33a7a20", "c369a5a17aa48f7d5e76116d6663e350"]);
+let ImageIOCs = dynamic(["71fcc69b0976c4f29767a595474f0857c5eac31fe5fe1b5ec1cb1c29daa9a862", "134c5c2a557ca9a59377b9a64fe2e74a41d9a60ae6168c75a92c64a2e5b5d6e9"]);
+union
+(
+    DeviceNetworkEvents
+    | where Timestamp >= ago(30d)
+    | where ActionType in ("ConnectionSuccess", "ConnectionFailed")
+    | where (RemoteUrl in~ ("dokumenten-zustellung.com", "axprivategate.world", "www.nvidbroadcast.com", "furni-works.cc", "govcertatapp.com") and Protocol =~ "Tcp" and RemotePort in (443))
+        or (RemoteUrl in~ ("contr.netmows.com") and Protocol =~ "Tcp" and RemotePort in (8686, 8786))
+        or (RemoteUrl in~ ("hostanalytics.cc") and Protocol =~ "Tcp" and RemotePort in (3333, 3334))
+        or (RemoteIP in ("31.7.63.250") and Protocol =~ "Tcp" and RemotePort in (3333, 3334))
+        or (RemoteIP in ("151.236.5.38") and Protocol =~ "Tcp" and RemotePort in (7070, 7071))
+        or (RemoteUrl in~ ("mpharma.top", "asdho.vip", "minishotx.top", "app.dqmsk.top"))
+    | project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Outbound destination", RemoteIP, RemotePort, LocalPort, RemoteUrl, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256, SHA1 = InitiatingProcessSHA1, MD5 = InitiatingProcessMD5, ReportId = tostring(ReportId)
+),
+(
+    DeviceNetworkEvents
+    | where Timestamp >= ago(30d)
+    | where RemoteUrl in (URLIOCs)
+    | project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Exact URL", RemoteIP, RemotePort, LocalPort, RemoteUrl, FileName = InitiatingProcessFileName, SHA256 = InitiatingProcessSHA256, SHA1 = InitiatingProcessSHA1, MD5 = InitiatingProcessMD5, ReportId = tostring(ReportId)
+),
+(
+    DeviceFileEvents
+    | where Timestamp >= ago(30d)
+    | where tolower(SHA256) in (SHA256IOCs) or tolower(SHA1) in (SHA1IOCs) or tolower(MD5) in (MD5IOCs)
+    | project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "File", RemoteIP = FileOriginIP, RemoteUrl = FileOriginUrl, FileName, FolderPath, SHA256, SHA1, MD5, ReportId = tostring(ReportId)
+),
+(
+    DeviceProcessEvents
+    | where Timestamp >= ago(30d)
+    | where tolower(SHA256) in (ImageIOCs)
+    | project Timestamp, DeviceId, DeviceName, ActionType, EventKind = "Process", FileName, FolderPath, SHA256, SHA1, MD5, ReportId = tostring(ReportId)
+),
+(
+    EntraIdSpnSignInEvents
+    | where Timestamp >= ago(30d)
+    | where IsManagedIdentity == false and IPAddress == "149.88.98.71"
+    | project Timestamp, EventKind = "Service principal sign-in", SignInSourceIP = IPAddress, Application, ServicePrincipalName, ResourceDisplayName, ErrorCode, UserAgent, ReportId = tostring(ReportId)
+)
+| top 500 by Timestamp desc
